@@ -1,6 +1,6 @@
-# PubMed Research Feed — 2026-11-28 06:07:56 +0000
+# PubMed Research Feed — 2026-11-29 05:27:36 +0000
 
-共 **30** 篇文章（Toxoplasma 10 · Plasmodium 21 · Malaria parasite 6）
+共 **31** 篇文章（Toxoplasma 10 · Plasmodium 23 · Malaria parasite 5）
 
 ---
 
@@ -9,6 +9,9 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Pathology and diseases of free-ranging New World primates from the Brazilian Atlantic Forest.](https://pubmed.ncbi.nlm.nih.gov/43102277/) | Veterinary pathology | Toxoplasma | [10.1177/03009858261505115](https://doi.org/10.1177/03009858261505115) |
+| 2 | [Molecular Surveillance of the Hidden Malaria Reservoir: From Elimination Gaps to Reintroduction Risk.](https://pubmed.ncbi.nlm.nih.gov/43105320/) | Journal of tropical medicine | Plasmodium | [10.1155/jotm/7304805](https://doi.org/10.1155/jotm/7304805) |
+| 3 | [Rethinking community-level avian-haemosporidian studies: gaps and frontiers.](https://pubmed.ncbi.nlm.nih.gov/43103881/) | Trends in parasitology | Plasmodium | [10.1016/j.pt.2026.11.004](https://doi.org/10.1016/j.pt.2026.11.004) |
+| 4 | [Unlocking Plasmodium falciparum's Vulnerabilities: Essential and Hypothetical Protein Targets with Plant-Derived Therapeutics.](https://pubmed.ncbi.nlm.nih.gov/43103634/) | Molecular and biochemical parasitology | Plasmodium | [10.1016/j.molbiopara.2026.111797](https://doi.org/10.1016/j.molbiopara.2026.111797) |
 
 ## 2026-11-26
 
@@ -57,13 +60,6 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development.](https://pubmed.ncbi.nlm.nih.gov/43100745/) | bioRxiv : the preprint server for biology | Plasmodium · Malaria parasite | [10.64898/2026.11.19.767835](https://doi.org/10.64898/2026.11.19.767835) |
-
-## 2026-11-21
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Challenges and opportunities in global malaria control: Highlights from the Malaria in Melbourne 2025 conference.](https://pubmed.ncbi.nlm.nih.gov/43067425/) | Molecular and biochemical parasitology | Malaria parasite | [10.1016/j.molbiopara.2026.111796](https://doi.org/10.1016/j.molbiopara.2026.111796) |
-| 2 | [Rhabdomyolysis in Ugandan children with severe malaria.](https://pubmed.ncbi.nlm.nih.gov/43065302/) | Clinical infectious diseases : an official publication of the Infectious Diseases Society of America | Plasmodium | [10.1093/cid/ciag748](https://doi.org/10.1093/cid/ciag748) |
 
 ## 2026-11-17
 
