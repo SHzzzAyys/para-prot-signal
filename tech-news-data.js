@@ -1,5 +1,77 @@
-window.techNewsLastUpdated = "2026-11-28 08:16:42 +0000";
+window.techNewsLastUpdated = "2026-11-29 07:49:51 +0000";
 window.techNewsItems = [
+  {
+    "title": "Best Cyber Monday 2026 3D Printer deals live",
+    "link": "https://www.tomshardware.com/live/news/best-cyber-monday-3d-printer-deals",
+    "description": "The best Cyber Monday 3D printer deals you can already buy.",
+    "pub_date": "2026-11-29",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Best Cyber Monday Gaming laptop deals live",
+    "link": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals",
+    "description": "The best Cyber Monday gaming laptops you can already buy ahead of Monday's sales.",
+    "pub_date": "2026-11-29",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
+    "link": "https://www.tomshardware.com/live/news/cyber-monday-deals-2026",
+    "description": "The best Cyber Monday deals available on tech and PC gaming hardware.",
+    "pub_date": "2026-11-29",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Windows 11 Has A Built-In Wi-Fi Drop Log That Most Users Never Open, And One Command Unlocks It To Help Troubleshoot Random Disconnects",
+    "link": "https://wccftech.com/windows-11-built-in-wi-fi-drop-log-command-troubleshoot-disconnects/",
+    "description": "Laptop or desktop PC owners incessantly dealing with unexplained wireless dropouts on Windows 10 or Windows 11 do not necessarily need third-party network utilities to diagnose the culprit giving them the headache, because Microsoft has already handled the hard part for you. In its operating systems, the company has included a built-in diagnostic command that compiles three days of detailed wireless activity into an interactive browser report, but you’ll have to manually enable it. Generating th",
+    "pub_date": "2026-11-29",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Apple’s Most Affordable Notebook, The MacBook Neo, Is Now $100 Cheaper Thanks To Amazon’s Cyber Monday 2026; Get Yours From $599 Onwards",
+    "link": "https://wccftech.com/apple-2026-macbook-neo-13-a18-pro-cyber-monday-deal/",
+    "description": "The MacBook Neo was forced to become $100 more expensive thanks to the DRAM crisis, but Amazon’s Cyber Monday sale has a welcome surprise for you, as the online retailer has slashed $100 off the 256GB and 512GB SSD configurations. In short, Apple’s entry-level portable Mac can be yours from $599, courtesy of a 14 percent discount, with the 512GB SSD variant that’s paired with Touch ID falling to $699. Despite having an all-aluminum construction, the MacBook Neo boasts an all-time-low price while",
+    "pub_date": "2026-11-29",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "pub_date": "2026-11-28",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "pub_date": "2026-11-28",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "pub_date": "2026-11-28",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+    "pub_date": "2026-11-28",
+    "source": "The Verge AI",
+    "category": "AI 产业"
+  },
   {
     "title": "GTA: Grand Three Assumptions",
     "link": "https://www.eetimes.com/gta-grand-three-assumptions/",
@@ -9,27 +81,227 @@ window.techNewsItems = [
     "category": "半导体"
   },
   {
-    "title": "Best Black Friday Gaming laptop deals live",
-    "link": "https://www.tomshardware.com/live/news/best-black-friday-gaming-laptop-deals-day-two",
-    "description": "The best Black Friday gaming laptops still live this weekend.",
+    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+    "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+    "description": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
     "pub_date": "2026-11-28",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
   },
   {
-    "title": "Best Black Friday Gaming PC Deals live",
+    "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
+    "link": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
+    "description": "The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right now, and at $160 off, it's a deal that's unlikely to stick around for long.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+    "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+    "description": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday — Odyssey G5 hits a historic low",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
+    "description": "Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your setup at 36% off. Jason and Lucia will thank you.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+    "description": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+    "description": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
+    "link": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
+    "description": "PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to build the best bang-for-the-buck PC we could in 2026 — and it's pretty sweet.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+    "description": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Save $400 on this RTX 5070 Ti gaming laptop",
+    "link": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+    "description": "You'll get 20% off on this RTX 5070 Ti gaming laptop from Newegg if you act quickly.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+    "link": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+    "description": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
+    "link": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
+    "description": "The Samsung 9100 Pro 2TB SSD is half price this Black Friday weekend.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "This itch.io game has you stealing RAM as RAM Altman",
+    "link": "https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement",
+    "description": "The RAM Altman meme has been turned into a game where you can steal RAM from households to \"increase quarterly numbers.\"",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
+    "link": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
+    "description": "This is a great chance to pick up a 6TB WD My Passport external drive for just $239.99 and add tons of fast, portable storage to your computer for years to come.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+    "description": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
+    "link": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+    "description": "Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "This nifty $35 dual hard drive dock can support up to 64TB of storage for your PC",
+    "link": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
+    "description": "Pick up this dual-bay docking station and hook up two 3.5-inch or 2.5-inch drives simultaneously. It even has a built-in offline duplicator and cloning function.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Hair dye that turns your head into a brain-computer interface",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
+    "description": "eHAIR is claimed to transform hair 'from a barrier into a functional bioelectronic interface.'",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
+    "link": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
+    "description": "Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Corsair's Xeneon Edge PC touchscreen is $50 off in all colors",
+    "link": "https://www.tomshardware.com/pc-components/corsairs-xeneon-edge-pc-touchscreen-is-usd50-off-in-all-colors-tiny-14-5-inch-under-monitor-display-is-just-usd200",
+    "description": "Corsair's 14.5-inch touchscreen is $50 off in all five colors for Black Friday.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Onkyo's incredible Creator Series desktop PC speakers are almost 50% off — great sound and plenty of connections",
+    "link": "https://www.tomshardware.com/speakers/onkyos-incredible-creator-series-desktop-pc-speakers-are-almost-50-percent-off-great-sound-and-plenty-of-connections",
+    "description": "Both Onkyo's Creator GX-10DB and Creator GX-30ARC desktop speakers are on a pretty decent sale at Amazon for Black Friday.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Best Cyber Monday 2026 3D Printer deals live",
+    "link": "https://www.tomshardware.com/live/news/best-black-friday-3d-printer-deals-day-two",
+    "description": "The best Cyber Monday 3D printer deals that you can still buy this weekend.",
+    "pub_date": "2026-11-28",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Best Cyber Monday Gaming PC Deals live",
     "link": "https://www.tomshardware.com/live/news/black-friday-gaming-pc-deals-2026-day-two",
-    "description": "All the best Black Friday gaming PC deals you can still buy this weekend.",
+    "description": "All the best Cyber Monday gaming PC deals you can still buy this weekend.",
     "pub_date": "2026-11-28",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
   },
   {
-    "title": "Best Black Friday 2026 tech deals live",
-    "link": "https://www.tomshardware.com/live/news/black-friday-2026-day-four",
-    "description": "All the best Black Friday deals for tech and PC hardware you can still buy this weekend.",
+    "title": "Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More",
+    "link": "https://wccftech.com/silent-hill-3-gets-free-fan-made-definitive-edition-with-ray-tracing-nvidia-dlss-amd-fsr-frame-generation-and-more/",
+    "description": "Just days after we covered a new native PC port of the original Silent Hill featuring ray tracing and other modern rendering technologies, another entry in Konami's legendary survival horror franchise is receiving an ambitious community-driven overhaul. Dubbed Silent Hill 3: Definitive Edition, the fan-made remaster breathes new life into the 2003 PC release through static recompilation, a native 64-bit DirectX 12 runtime, and an impressive selection of modern graphics technologies. Silent Hill ",
     "pub_date": "2026-11-28",
-    "source": "Tom's Hardware",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billion in Its First Week, According to Alinea Analytics Estimates",
+    "link": "https://wccftech.com/grand-theft-auto-vi-53-million-units-4-7-billion-first-week-alinea-analytics/",
+    "description": "A full week has passed since the launch of Grand Theft Auto VI, and Alinea Analytics is back with updated sales estimates, following their initial report on the massive debut weekend. According to data gathered by the analyst firm, Rockstar's latest masterpiece has already sold over 53 million units, generating $4.7 billion in gross revenue. The list of astounding figures goes on: almost 7 million players have already spent over 50 hours in Leonida, and 250K of them have surpassed the 100-hour m",
+    "pub_date": "2026-11-28",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX",
+    "link": "https://wccftech.com/elon-musk-brands-rival-cloud-giants-slowpokes-and-hyposcalers-while-saying-google-could-join-anthropic-in-renting-more-compute-from-spacex/",
+    "description": "Over the past few days, Elon Musk has repeatedly claimed that Anthropic is eyeing more compute from SpaceX — a projection directly challenged by a recent note from SemiAnalysis's institutional desk. Now, Musk is doubling down. The SpaceX chief says Google is also looking to expand the compute it rents from the company, while dismissing rival hyperscalers as \"slowpokes\" who would be better described as \"hyposcalers.\" Despite a purported pushback from SemiAnalysis over his Anthropic claims, Elon M",
+    "pub_date": "2026-11-28",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Windows Update Is Still Pushing A Vulnerable Intel Driver That Microsoft’s Own Defender Flags As A Security Threat",
+    "link": "https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/",
+    "description": "In yet another rather ironic episode involving Windows 11, Microsoft is reportedly continuing to distribute an outdated Intel driver through Windows Update, despite its own antivirus software, Microsoft Defender, identifying an associated component as a legitimate security threat. Even removing the offending driver apparently doesn't stop Windows Update from offering it again. Windows Update Continues To Offer A Nearly Four-Year-Old Intel Driver Containing A Component With A Known Security Vulne",
+    "pub_date": "2026-11-28",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+    "link": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/",
+    "description": "The leaks around Intel Razor Lake are getting interesting as now a prominent leaker claims that one of the SKUs will feature a P-Core configuration with no E cores and will feature a good 120 MB of bLLC cache. Leaker Claims Intel is Reportedly Preparing a 12 P-Core Razor Lake-S Design, With Up To 120 MB of bLLC Cache Alongside 28-Core SKU Things are getting interesting when it comes to the Nova Lake successor. Despite Nova Lake-S being the first-ever family to feature Big Last Level Cache, or bL",
+    "pub_date": "2026-11-28",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "WOLFBOX’s MF500Pro Cordless Leaf Blower Hits Its 90 Day Low Price Of $143.98 On Amazon, Get Hurricane-Level Power In The Palm Of Yours Hands",
+    "link": "https://wccftech.com/wolfbox-mf500pro-cordless-leaf-blower-for-less-than-150/",
+    "description": "We’ve mentioned WOLFBOX’s flagship MF500Pro cordless leaf blower from time to time, and the only reason we’re all praise about it is because of the power it brings to the table and the price customers have to pay for it right now. Typically, high-powered handheld air blowers capable of drying an entire car or clearing wet patio debris without dragging extension cords usually carry steep price tags, but Amazon’s Cyber Monday has discounted the item from $179.99 to a 90-day low of $143.98, saving ",
+    "pub_date": "2026-11-28",
+    "source": "Wccftech",
     "category": "芯片/市场"
   },
   {
@@ -177,9 +449,9 @@ window.techNewsItems = [
     "category": "芯片/市场"
   },
   {
-    "title": "Best Black Friday deals on tools for building PCs",
+    "title": "Best Cyber Monday deals on tools for building PCs",
     "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/best-pc-building-tool-deals-screwdrivers-blowers",
-    "description": "We've scoured the internet and found the best Black Friday deals on tools.",
+    "description": "We've scoured the internet and found the best Cyber Monday deals on tools.",
     "pub_date": "2026-11-27",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
@@ -233,9 +505,9 @@ window.techNewsItems = [
     "category": "芯片/市场"
   },
   {
-    "title": "Best Black Friday gaming monitor deals 2026",
+    "title": "Best Cyber Monday gaming monitor deals 2026",
     "link": "https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled",
-    "description": "Save big with one of these great Black Friday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers.",
+    "description": "Save big with one of these great Cyber Monday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers.",
     "pub_date": "2026-11-27",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
@@ -281,153 +553,9 @@ window.techNewsItems = [
     "category": "芯片/市场"
   },
   {
-    "title": "Best motherboard deals 2026",
+    "title": "Best Cyber Monday motherboard deals 2026",
     "link": "https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-amd-intel",
-    "description": "Here are the best Black Friday motherboard deals available right now. We're constantly updating this list with the best deals across all your favorite retailers.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Upgrade to Wi-Fi 7 with these stellar savings",
-    "link": "https://www.tomshardware.com/networking/routers/upgrade-to-wi-fi-7-with-these-stellar-deals-tp-link-and-netgear-wi-fi-7-routers-get-big-black-friday-discounts",
-    "description": "Black Friday means that it's now a great time to get a new Wi-Fi 7 router.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Best Black Friday Gaming laptop deals live",
-    "link": "https://www.tomshardware.com/live/news/best-black-friday-gaming-laptop-deals-live",
-    "description": "Grab a gaming laptop this Black Friday.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Beijing’s AI ambitions are under threat as models may fall behind by up to nine months versus competitors — Chinese AI labs are under heavy fire from export controls, maturing chip stacks and a distillation crackdown",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown",
-    "description": "This week, several reports have detailed how closing GPU rental loopholes across Asia may have had an impact on the development of Chinese AI models.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "The ultimate Black Friday 3D printer gift guide",
-    "link": "https://www.tomshardware.com/3d-printing/the-ultimate-black-friday-3d-printer-gift-guide-bargains-from-bambu-lab-prusa-research-and-elegoo-plus-usd199-kid-friendly-printers",
-    "description": "We’ve got our sights set on Black Friday sales, and the bargains for some of the best 3D printers are hot!",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Best Black Friday SSD deals 2026",
-    "link": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026",
-    "description": "We've rounded up the best Black Friday SSD deals to help you expand your PC's storage without breaking the bank.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Best Black Friday 2026 3D Printer deals live",
-    "link": "https://www.tomshardware.com/live/news/best-black-friday-2026-3d-printer-deals-day-two",
-    "description": "Here are some of the best 3D printer deals we've found for you this Black Friday.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "The Swiss Army knife of USB docking DVD drives is on sale, also available with a built-in M.2 SSD slot or SATA hard drive dock",
-    "link": "https://www.tomshardware.com/desktops/pc-building/the-swiss-army-knife-of-dvd-drives-is-back-on-sale-usb-docking-hybrid-also-available-with-a-built-in-m-2-ssd-slot-or-sata-hard-drive-dock-usd28-for-the-dvd-writer-and-hub-usd37-gets-an-added-sata-dock-or-pay-usd39-for-the-m-2-version",
-    "description": "Portable DVD writers with flash media reading, M.2, and SATA drive docking abilities are great Black Friday Deals with 20% off every model.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "TSMC gives a sneap peak at AI Design Kit: Agentic AI with foundry expertise",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise",
-    "description": "TSMC brings agentic AI to chip design as A14 design rule count hits 3.6X that of N5 while customers demand 33% shorter development cycle.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Handy TP-Link 5-port gigabit ethernet switch returns to all-time low of $8 at Amazon — perfect for homelabbers, office setups and IoT networking",
-    "link": "https://www.tomshardware.com/networking/network-switches/handy-tp-link-5-port-gigabit-ethernet-switch-returns-to-all-time-low-of-usd8-at-amazon-perfect-for-homelabbers-office-setups-and-iot-networking",
-    "description": "The TP-Link LS1005G Lightwave 5-port unmanaged Ethernet switch is back down to its lowest-ever price at just $7.99 on Amazon as a part of their Black Friday sale. At over 53% off, an unmanaged switch buys you freedom and, crucially, more Ethernet ports to play around with.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "AMD and Winbond vulnerabilities let attackers brute-force BitLocker PINs on millions of PCs",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days",
-    "description": "AMD and Winbond vulnerabilities let hacks let malfeasants guess Bitlocker PINs on millions of machines — brute-forcing a six-digit PIN takes 20 days instead of 19 years, at most.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Hoto’s incredible 25-piece electric screwdriver kit for PC builders and DIYers crashes to all-time low price",
-    "link": "https://www.tomshardware.com/desktops/pc-building/hotos-incredible-25-piece-electric-screwdriver-kit-for-pc-builders-and-diyers-crashes-to-all-time-low-price-equip-yourself-with-the-essential-cordless-kit-for-less-than-usd30",
-    "description": "Hoto's magnetic electronic screwdriver kit is on sale at Amazon for less than $30, its lowest price ever, with 43% off in this slobberknocker of a deal.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Kioxia's 3rd-gen XL-Flash hits Optane-class 3-microsecond read latency with 70% higher density",
-    "link": "https://www.tomshardware.com/pc-components/ssds/kioxias-3rd-gen-xl-flash-hits-optane-class-3-microsecond-read-latency-with-70-percent-higher-density-samples-march-2027-ahead-of-18-million-iops-gp2-ssds",
-    "description": "Kioxia showed an XL-Flash Generation 3 prototype at KIOXIA Forum in Tokyo and named the upcoming GP2 SSD as its first product.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Nvidia agrees to $290 million settlement over 2018 crypto mining GPU sales",
-    "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing",
-    "description": "Nvidia agrees to pay $290 million settlement for class action allegedly misleading investors that much of gaming GPU sales were actually driven by cryptocurrency mining demand.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
-    "description": "After pausing the approval of new data center building permits in August, Texas has now reversed the decision and has once again begun approving applications as builders rush to get the go-ahead before Democratic governor Gina Hinojosa's January arrival.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "20TB WD Elements external HDD is at its lowest price this year",
-    "link": "https://www.tomshardware.com/pc-components/external-hdds/20tb-wd-elements-external-hdd-is-at-its-lowest-price-this-year-usd549-storage-drive-is-2-75-cents-per-gb",
-    "description": "WD's 20TB storage drive is at its lowest price this year at $549, just 2.75 cents per gigabyte on Amazon.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over recursive AI self-improvement",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
-    "description": "Anti-RSI activists go into third day of hunger strike at Anthropic offices — acceleration of AI development creates growing concerns",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Ukrainian 11th-grader builds AI-powered, GPS-free drone autopilot to beat frontline jamming",
-    "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
-    "description": "Yaroslav Sheiko's innovation allows drones to fly accurately even if they don't have a GPS signal or encounter GPS jamming.",
-    "pub_date": "2026-11-27",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Save a huge $1,020 on a 240Hz OLED gaming laptop from Lenovo with an RTX 5070 Ti, now just $1,999",
-    "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-a-huge-usd1-020-on-a-240hz-oled-gaming-laptop-from-lenovo-with-an-rtx-5070-ti-now-just-usd1-999-portable-legion-5i-rig-features-an-18-core-intel-cpu-and-a-1tb-ssd",
-    "description": "Grab a 16-inch OLED gaming laptop with an RTX 5070 Ti from Lenovo for just $1,999.99 right now.",
+    "description": "Here are the best Cyber Monday motherboard deals available right now. We're constantly updating this list with the best deals across all your favorite retailers.",
     "pub_date": "2026-11-27",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
@@ -502,158 +630,6 @@ window.techNewsItems = [
     "description": "Intel's Razor Lake-AX SoCs could feature impressive graphics performance with up to 32 Xe3P GPU cores. Intel Goes Big on Razor Lake-AX SoCs With Up To 32 Xe3P GPU Cores, Reportedly Comparable To NVIDIA's Laptop-Class 5070 Ti Well, a lot of information on the Intel Razor Lake-AX SoCs seems to be appearing at the moment. We just covered the first visual shots of the chip itself and the configurations of the MoP & MoB parts. Now, we have new information on the preliminary performance targets with r",
     "pub_date": "2026-11-27",
     "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Intel Lists Raptor Lake-S NEXT In Its Own Windows Zero Copy Driver Documentation, Putting The Refreshed LGA 1700 Desktop Family On Record",
-    "link": "https://wccftech.com/new-intel-driver-documentation-explicitly-mentions-raptor-lake-s-next/",
-    "description": "Intel appears to be preparing support for the upcoming Raptor Lake-S NEXT PV, as spotted on the official website. New Intel Driver Documentation Explicitly Mentions Raptor Lake-S NEXT Alongside Bartlett lake-S Platform Phases Multiple reports have indicated that Intel is preparing for a new Raptor Lake NEXT processor series, which vendors like GIGABYTE also confirmed indirectly recently. Intel has now quietly confirmed that such a processor series does exist ahead of the launch, and it's called ",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Intel Core Ultra 7 270K Plus Drops From $339 To $232 On Amazon For Black Friday, Making It The Cheapest 24-Core CPU On The Market",
-    "link": "https://wccftech.com/intel-core-ultra-7-270k-plus-drops-from-339-to-232-on-amazon/",
-    "description": "The fastest Intel gaming/productivity processor is now the cheapest 24-core CPU on the market at a price tag of $232. Amazon Slashes $100 Off Intel Core Ultra 7 270K Plus for a Limited Time, Giving You Solid 8+16 Core Configuration With Up To 5.5 GHz Turbo Boost Black Friday is here, and we have some excellent hardware deals at major retailers, particularly on Amazon. If you were waiting for a substantial upgrade for your PC, then you will be tempted by this deal that will save you over $100. Fo",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Elon Musk Struggles To Get Chips As Tesla’s First AI5 Chips Will Reportedly Go To Optimus Humanoid Robots, With Scarce TSMC Capacity Allocated To Microsoft And Google",
-    "link": "https://wccftech.com/elon-musk-struggles-to-get-chips-as-teslas-first-ai5-chips-will-reportedly-go-to-optimus-humanoid-robots-with-scarce-tsmc-capacity-allocated-to-microsoft-and-google/",
-    "description": "Tesla's next-generation artificial intelligence (AI) computing chip, the AI5, is unlikely to enter mass shipping in 2027, says a report from the Taiwanese media. The AI5 is slated to be Tesla's latest AI chip, and recent statements from Elon Musk have shared that the firm will use it primarily for the Optimus humanoid robot. The report suggests that Tesla's AI5 design partner, Global Unichip Corporation (GUC), is allocating limited manufacturing capacity from TSMC to products from Microsoft and ",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "ASRock Taichi AQUA 360 LCD AIO Launches With Dual Pumps And G1/4-inch Expansion Ports To Extend Cooling To GPUs",
-    "link": "https://wccftech.com/asrock-launches-taichi-aqua-360-lcd/",
-    "description": "ASRock reveals its new flagship Taichi AQUA 360 LCD AIO that combines a transparent, ARGB-lit coolant channel with dual pumps. ASRock Debuts Taichi AQUA 360 LCD AIO With a Detachable 3.4-inch LCD and Dual Pumps, Backed With a 6-Year Warranty Popular hardware maker ASRock has debuted its first Taichi series AIO cooler with the launch of Taichi AQUA 360 LCD, which now sits at the top of the tier list. The company has previously introduced several AIOs under the Challenger and Pro series, but with ",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "NVIDIA DLSS 5 Costs Red Dead Redemption 2 31% of Its 4K Performance, Yet It Almost Turns the Game Into A Movie With Natural Lighting",
-    "link": "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/",
-    "description": "In the past few weeks, we have seen plenty of examples of how NVIDIA DLSS 5 Neural Rendering can significantly improve a game's visuals, regardless of the aesthetic employed. Although we have also seen examples of how games with stylized visuals such as Astral Chain and Mario Kart World work well with Neural Rendering, games such as Rockstar Games' Red Dead Redemption 2 continue to benefit the most from it, as a single pass with a modded implementation delivers such natural lighting that the gam",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Supply Chain Source Confirms MSI Will Have Limited Inventory For RTX 50 Series Cards This Month",
-    "link": "https://wccftech.com/supply-chain-source-confirms-msi-will-have-limited-inventory-for-rtx-50-series-cards-this-month/",
-    "description": "Another report suggests one of the major NVIDIA board partners will have limited RTX 50 inventory for this month, and this could further result in higher prices. MSI Reportedly Has Limited RTX 50 Series Supply and Distributors Will Likely Receive Little or No Stock This Month With a recent report suggesting NVIDIA is cutting nearly 20-30% of the supply for its RTX 50 series GPUs, it was obvious that vendors would struggle in the coming days. Supply chain source ChannelGate has published its late",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "ASRock Taichi TCO27QXB 27″ QHD Gaming Monitor Review: WOLED Combined With An Ultra-Fast Refresh Rate of 540Hz",
-    "link": "https://wccftech.com/review/asrock-taichi-tco27qxb-27-qhd-gaming-monitor-review-woled-combined-with-an-ultra-fast-refresh-rate-of-540hz/",
-    "description": "ASRock's journey into the gaming monitor segment has been very recent. They introduced their first gaming monitor with the \"Phantom Gaming\" lineup in 2022, and since then, they have been really aggressive in this space, introducing new designs with the latest technologies and at very competitive price points. Since the first launch, the company has introduced several monitors, featuring OLED, IPS, and VA panels. These range from 24.5, 27, 32, and 34-inch designs with refresh rates starting at 10",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Grand Theft Auto VI Can Hit Stable 40 FPS on PlayStation 5 With Unlocked Framerate Mod, Yet High Temperatures Risk Damaging the System",
-    "link": "https://wccftech.com/grand-theft-auto-vi-40-fps-playstation-5-unlocked-framerate/",
-    "description": "If you are following the PlayStation 5 jailbreak and modding scene, you are probably already aware that an unofficial Grand Theft Auto VI patch that can only run on jailbroken systems unlocks the game's framerate (like an Xbox Series X Quick Resume glitch does), pushing it beyond the vanilla 30 FPS cap. Early tests only confirmed that the game cannot hit a stable 60 FPS even on PlayStation 5 Pro, but another revealed how stable 40 FPS could have been within reach with a resolution compromise and",
-    "pub_date": "2026-11-27",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "pub_date": "2026-11-26",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "pub_date": "2026-11-26",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
-    "pub_date": "2026-11-26",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Siemens Adds SoC Verification and Software Debug with Two Planned Deals",
-    "link": "https://www.eetimes.com/siemens-adds-soc-verification-and-software-debug-with-two-planned-deals/",
-    "description": "The planned Breker and Lauterbach acquisitions would expand Siemens’s development tools, but an analyst expects integration benefits to take time. The post Siemens Adds SoC Verification and Software Debug with Two Planned Deals appeared first on EE Times.",
-    "pub_date": "2026-11-26",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
-    "link": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/",
-    "description": "Quantum computing, sovereign AI, ocean electronics, and advanced materials: six stories on how Canada is connecting its technology strengths—and confronting the challenge of scale. The post Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry appeared first on EE Times.",
-    "pub_date": "2026-11-26",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "EU Rules Bring New Safety Requirements for Farm Robots",
-    "link": "https://www.eetimes.com/eu-rules-bring-new-safety-requirements-for-farm-robots/",
-    "description": "New EU regulations will tighten safety and compliance requirements for farms deploying AI-powered robots and autonomous machinery. The post EU Rules Bring New Safety Requirements for Farm Robots appeared first on EE Times.",
-    "pub_date": "2026-11-26",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Unikey Electronics Named RECOM Global Authorized Distributor at electronica 2026",
-    "link": "https://www.eetimes.com/unikey-electronics-named-recom-global-authorized-distributor-at-electronica-2026/",
-    "description": "Unikey signs a distribution agreement with RECOM, launching an online sourcing platform, and starting an industry interview series. The post Unikey Electronics Named RECOM Global Authorized Distributor at electronica 2026 appeared first on EE Times.",
-    "pub_date": "2026-11-26",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Denny’s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
-    "link": "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu",
-    "description": "Denny's, the diner where Jensen Huang came up with the idea for Nvidia, has posted a 200-word statement to X in which it expressed its delight at his return to Nvidia after he initially resigned and admitted to an affair with a suspected Chinese spy.",
-    "pub_date": "2026-11-26",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Black Friday is the perfect time to pick up a new 3D Printer",
-    "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/black-friday-is-the-perfect-time-to-pick-up-a-new-3d-printer-these-are-the-best-deals-weve-spotted-so-far",
-    "description": "Black Friday is the perfect time to find an amazing deal on a new 3D printer. Check out our favorite listings so far.",
-    "pub_date": "2026-11-26",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "The best Black Friday soldering iron deals for hobbyists and makers right now",
-    "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-best-black-friday-soldering-iron-deals-for-hobbyists-and-makers-right-now-limited-time-sale-discounts-on-digital-irons-premium-solder-and-heat-proof-accessories",
-    "description": "Grab a new soldiering iron or accessories during this Black Friday sales week, with the best recommendations included here.",
-    "pub_date": "2026-11-26",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Two Californian Nvidia AI chip customers are really Chinese-owned",
-    "link": "https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls",
-    "description": "Nvidia sells its advanced AI chips to two Californian companies with links to Chinese parent companies, including one that has already been blacklisted. Nvidia is only allowed to sell to specific companies, with export controls intended to prevent these chips from falling into the wrong hands in China.",
-    "pub_date": "2026-11-26",
-    "source": "Tom's Hardware",
     "category": "芯片/市场"
   }
 ];
