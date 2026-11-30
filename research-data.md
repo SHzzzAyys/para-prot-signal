@@ -1,17 +1,25 @@
-# PubMed Research Feed — 2026-11-29 05:27:36 +0000
+# PubMed Research Feed — 2026-11-30 05:58:43 +0000
 
-共 **31** 篇文章（Toxoplasma 10 · Plasmodium 23 · Malaria parasite 5）
+共 **33** 篇文章（Plasmodium 24 · Toxoplasma 10 · Malaria parasite 5）
 
 ---
+
+## 2026-11-29
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Bridging the African Natural Products Database and ChEMBL: a chain of evidence framework for representation-bias-corrected cheminformatic analysis.](https://pubmed.ncbi.nlm.nih.gov/43107599/) | Molecular diversity | Plasmodium | [10.1007/s11030-026-11792-z](https://doi.org/10.1007/s11030-026-11792-z) |
+| 2 | [Modeling investigation bias in LOTUS-ChEMBL cheminformatics of antiplasmodial natural products.](https://pubmed.ncbi.nlm.nih.gov/43107573/) | Molecular diversity | Plasmodium | [10.1007/s11030-026-11789-8](https://doi.org/10.1007/s11030-026-11789-8) |
 
 ## 2026-11-27
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Pathology and diseases of free-ranging New World primates from the Brazilian Atlantic Forest.](https://pubmed.ncbi.nlm.nih.gov/43102277/) | Veterinary pathology | Toxoplasma | [10.1177/03009858261505115](https://doi.org/10.1177/03009858261505115) |
-| 2 | [Molecular Surveillance of the Hidden Malaria Reservoir: From Elimination Gaps to Reintroduction Risk.](https://pubmed.ncbi.nlm.nih.gov/43105320/) | Journal of tropical medicine | Plasmodium | [10.1155/jotm/7304805](https://doi.org/10.1155/jotm/7304805) |
-| 3 | [Rethinking community-level avian-haemosporidian studies: gaps and frontiers.](https://pubmed.ncbi.nlm.nih.gov/43103881/) | Trends in parasitology | Plasmodium | [10.1016/j.pt.2026.11.004](https://doi.org/10.1016/j.pt.2026.11.004) |
-| 4 | [Unlocking Plasmodium falciparum's Vulnerabilities: Essential and Hypothetical Protein Targets with Plant-Derived Therapeutics.](https://pubmed.ncbi.nlm.nih.gov/43103634/) | Molecular and biochemical parasitology | Plasmodium | [10.1016/j.molbiopara.2026.111797](https://doi.org/10.1016/j.molbiopara.2026.111797) |
+| 2 | [Prevalence and Risk Factors for Congenital Malaria in Babies Delivered at Federal Medical Centre Owerri.](https://pubmed.ncbi.nlm.nih.gov/43106745/) | West African journal of medicine | Malaria parasite | — |
+| 3 | [Molecular Surveillance of the Hidden Malaria Reservoir: From Elimination Gaps to Reintroduction Risk.](https://pubmed.ncbi.nlm.nih.gov/43105320/) | Journal of tropical medicine | Plasmodium | [10.1155/jotm/7304805](https://doi.org/10.1155/jotm/7304805) |
+| 4 | [Rethinking community-level avian-haemosporidian studies: gaps and frontiers.](https://pubmed.ncbi.nlm.nih.gov/43103881/) | Trends in parasitology | Plasmodium | [10.1016/j.pt.2026.11.004](https://doi.org/10.1016/j.pt.2026.11.004) |
+| 5 | [Unlocking Plasmodium falciparum's Vulnerabilities: Essential and Hypothetical Protein Targets with Plant-Derived Therapeutics.](https://pubmed.ncbi.nlm.nih.gov/43103634/) | Molecular and biochemical parasitology | Plasmodium | [10.1016/j.molbiopara.2026.111797](https://doi.org/10.1016/j.molbiopara.2026.111797) |
 
 ## 2026-11-26
 
@@ -54,12 +62,6 @@
 | 4 | [Malaria and the Coagulation System: A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43072727/) | Hamostaseologie | Plasmodium | [10.1055/a-3002-1611](https://doi.org/10.1055/a-3002-1611) |
 | 5 | [A One Health investigation of malaria infections in critically endangered eastern gorillas (Gorilla beringei) and national park employees in the highlands of the Democratic Republic of the Congo.](https://pubmed.ncbi.nlm.nih.gov/43072441/) | Acta tropica | Plasmodium | [10.1016/j.actatropica.2026.108417](https://doi.org/10.1016/j.actatropica.2026.108417) |
 | 6 | [Dynamics of parasitemia, symptoms and biomarkers during growth phase in malaria volunteer infection studies: implications for the development of highly sensitive Rapid Diagnostic Tests.](https://pubmed.ncbi.nlm.nih.gov/43071548/) | The Journal of infectious diseases | Plasmodium | [10.1093/infdis/jiag571](https://doi.org/10.1093/infdis/jiag571) |
-
-## 2026-11-22
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development.](https://pubmed.ncbi.nlm.nih.gov/43100745/) | bioRxiv : the preprint server for biology | Plasmodium · Malaria parasite | [10.64898/2026.11.19.767835](https://doi.org/10.64898/2026.11.19.767835) |
 
 ## 2026-11-17
 
