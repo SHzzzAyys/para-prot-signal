@@ -1,29 +1,39 @@
-# PubMed Research Feed — 2026-12-01 14:04:33 +0000
+# PubMed Research Feed — 2026-12-02 19:56:45 +0000
 
-共 **68** 篇文章（Plasmodium 25 · Malaria parasite 23 · Toxoplasma 25）
+共 **68** 篇文章（Toxoplasma 25 · Plasmodium 25 · Malaria parasite 23）
 
 ---
+
+## 2026-12-02
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Space-Occupying Central Nervous System Infections.](https://pubmed.ncbi.nlm.nih.gov/43122801/) | Continuum (Minneapolis, Minn.) | Toxoplasma | [10.1212/cont.0000000000001770](https://doi.org/10.1212/cont.0000000000001770) |
+| 2 | [Tropical Central Nervous System Infections.](https://pubmed.ncbi.nlm.nih.gov/43122817/) | Continuum (Minneapolis, Minn.) | Plasmodium | [10.1212/cont.0000000000001785](https://doi.org/10.1212/cont.0000000000001785) |
+| 3 | [TGIF is a golgin-like protein required for Golgi structural maintenance and function in Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/42910591/) | Journal of cell science | Toxoplasma | [10.1242/jcs.265051](https://doi.org/10.1242/jcs.265051) |
 
 ## 2026-12-01
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Host-Parasite Interactions of an Avian Blood Parasite Elucidated by Single-Cell Transcriptomics.](https://pubmed.ncbi.nlm.nih.gov/43104810/) | Molecular ecology | Plasmodium · Malaria parasite | [10.1111/mec.70682](https://doi.org/10.1111/mec.70682) |
-| 2 | [The many faces of malaria parasites.](https://pubmed.ncbi.nlm.nih.gov/42760392/) | Nature reviews. Genetics | Malaria parasite | [10.1038/s41576-026-01013-6](https://doi.org/10.1038/s41576-026-01013-6) |
-| 3 | [Manilkara salzmannii (A.DC.) H.J.Lam. (Sapotaceae) a Native Species From Restinga Ecosystem: Chemical Profile and Antimalarial Potential.](https://pubmed.ncbi.nlm.nih.gov/43104624/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.71975](https://doi.org/10.1002/cbdv.71975) |
-| 4 | [Estimated Illness Linked to Animal Contact for 7 Pathogens, United States, 2019.](https://pubmed.ncbi.nlm.nih.gov/43052060/) | Emerging infectious diseases | Toxoplasma | [10.3201/eid3212.260787](https://doi.org/10.3201/eid3212.260787) |
+| 1 | [Estimating Plasmodium falciparum parasite rate using test positivity rate from 2016 to 2024: Health management information systems in Uganda.](https://pubmed.ncbi.nlm.nih.gov/43118196/) | PLOS global public health | Plasmodium | [10.1371/journal.pgph.0006166](https://doi.org/10.1371/journal.pgph.0006166) |
+| 2 | [Antiplasmodial secondary metabolites from medicinal plants: a review.](https://pubmed.ncbi.nlm.nih.gov/43116632/) | Pathogens and global health | Plasmodium | [10.1080/20477724.2026.2771759](https://doi.org/10.1080/20477724.2026.2771759) |
+| 3 | [Host-Parasite Interactions of an Avian Blood Parasite Elucidated by Single-Cell Transcriptomics.](https://pubmed.ncbi.nlm.nih.gov/43104810/) | Molecular ecology | Plasmodium · Malaria parasite | [10.1111/mec.70682](https://doi.org/10.1111/mec.70682) |
+| 4 | [The many faces of malaria parasites.](https://pubmed.ncbi.nlm.nih.gov/42760392/) | Nature reviews. Genetics | Malaria parasite | [10.1038/s41576-026-01013-6](https://doi.org/10.1038/s41576-026-01013-6) |
+| 5 | [Manilkara salzmannii (A.DC.) H.J.Lam. (Sapotaceae) a Native Species From Restinga Ecosystem: Chemical Profile and Antimalarial Potential.](https://pubmed.ncbi.nlm.nih.gov/43104624/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.71975](https://doi.org/10.1002/cbdv.71975) |
+| 6 | [Estimated Illness Linked to Animal Contact for 7 Pathogens, United States, 2019.](https://pubmed.ncbi.nlm.nih.gov/43052060/) | Emerging infectious diseases | Toxoplasma | [10.3201/eid3212.260787](https://doi.org/10.3201/eid3212.260787) |
 
 ## 2026-11-30
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Spectrum of Pseudo-Glaucomatous Visual Field Defects in an Older Population.](https://pubmed.ncbi.nlm.nih.gov/43113125/) | Clinical & experimental ophthalmology | Toxoplasma | [10.1111/ceo.70199](https://doi.org/10.1111/ceo.70199) |
-| 2 | [Cerebral Malaria Revisited: Clinical Spectrum, Molecular Mechanisms, and Emerging Management Strategies.](https://pubmed.ncbi.nlm.nih.gov/43112974/) | Microbial pathogenesis | Plasmodium | [10.1016/j.micpath.2026.108937](https://doi.org/10.1016/j.micpath.2026.108937) |
+| 1 | [Towards an evolutionary baseline model of Plasmodium falciparum for population genomic inference.](https://pubmed.ncbi.nlm.nih.gov/43112385/) | PLoS pathogens | Plasmodium · Malaria parasite | [10.1371/journal.ppat.1014714](https://doi.org/10.1371/journal.ppat.1014714) |
+| 2 | [Spectrum of Pseudo-Glaucomatous Visual Field Defects in an Older Population.](https://pubmed.ncbi.nlm.nih.gov/43113125/) | Clinical & experimental ophthalmology | Toxoplasma | [10.1111/ceo.70199](https://doi.org/10.1111/ceo.70199) |
 | 3 | [Divergence of Toxoplasma nuclear pore complex components reveals lineage specificity of mRNA export machinery.](https://pubmed.ncbi.nlm.nih.gov/43112357/) | PLoS biology | Toxoplasma | [10.1371/journal.pbio.3004128](https://doi.org/10.1371/journal.pbio.3004128) |
-| 4 | [Towards an evolutionary baseline model of Plasmodium falciparum for population genomic inference.](https://pubmed.ncbi.nlm.nih.gov/43112385/) | PLoS pathogens | Plasmodium · Malaria parasite | [10.1371/journal.ppat.1014714](https://doi.org/10.1371/journal.ppat.1014714) |
-| 5 | [Molecular detection and phylogenetic characterization of zoonotic and tick-borne pathogens in Nili-Ravi buffaloes from Punjab, Pakistan.](https://pubmed.ncbi.nlm.nih.gov/43111648/) | Tropical animal health and production | Toxoplasma | [10.1007/s11250-026-05468-x](https://doi.org/10.1007/s11250-026-05468-x) |
-| 6 | [A joint Bayesian framework for modeling Plasmodium vivax transmission.](https://pubmed.ncbi.nlm.nih.gov/43112320/) | PLoS neglected tropical diseases | Plasmodium | [10.1371/journal.pntd.0014225](https://doi.org/10.1371/journal.pntd.0014225) |
-| 7 | [Effects of weather and climate on epileptic seizures in rural coastal Kenya.](https://pubmed.ncbi.nlm.nih.gov/43109685/) | Epilepsia | Toxoplasma | [10.1002/epi.70625](https://doi.org/10.1002/epi.70625) |
+| 4 | [Molecular detection and phylogenetic characterization of zoonotic and tick-borne pathogens in Nili-Ravi buffaloes from Punjab, Pakistan.](https://pubmed.ncbi.nlm.nih.gov/43111648/) | Tropical animal health and production | Toxoplasma | [10.1007/s11250-026-05468-x](https://doi.org/10.1007/s11250-026-05468-x) |
+| 5 | [Cerebral Malaria Revisited: Clinical Spectrum, Molecular Mechanisms, and Emerging Management Strategies.](https://pubmed.ncbi.nlm.nih.gov/43112974/) | Microbial pathogenesis | Plasmodium | [10.1016/j.micpath.2026.108937](https://doi.org/10.1016/j.micpath.2026.108937) |
+| 6 | [Effects of weather and climate on epileptic seizures in rural coastal Kenya.](https://pubmed.ncbi.nlm.nih.gov/43109685/) | Epilepsia | Toxoplasma | [10.1002/epi.70625](https://doi.org/10.1002/epi.70625) |
+| 7 | [A joint Bayesian framework for modeling Plasmodium vivax transmission.](https://pubmed.ncbi.nlm.nih.gov/43112320/) | PLoS neglected tropical diseases | Plasmodium | [10.1371/journal.pntd.0014225](https://doi.org/10.1371/journal.pntd.0014225) |
 | 8 | [Surface-hydroxylated Ti₃C₂(OH)₂ MXene nanosheets as dual-function nanotherapeutics for antimalarial and antioxidant activity via multivalent protein interactions.](https://pubmed.ncbi.nlm.nih.gov/43111702/) | Discover nano | Plasmodium | [10.1186/s11671-026-05156-7](https://doi.org/10.1186/s11671-026-05156-7) |
 | 9 | [Exploring Plasmodium Falciparum Glutamate Dehydrogenase (PfGDH) as a stable and species-specific biomarker for Rapid Diagnostics Tests (RDTs).](https://pubmed.ncbi.nlm.nih.gov/43111507/) | Journal of vector borne diseases | Plasmodium | [10.4103/jvbd.jvbd_255_26](https://doi.org/10.4103/jvbd.jvbd_255_26) |
 | 10 | [Beyond PfKelch13: PfCoronin links endocytic trafficking to artemisinin susceptibility.](https://pubmed.ncbi.nlm.nih.gov/43109829/) | Trends in parasitology | Plasmodium | [10.1016/j.pt.2026.11.008](https://doi.org/10.1016/j.pt.2026.11.008) |
@@ -35,6 +45,7 @@
 |---|------|------|------|-----|
 | 1 | [Bridging the African Natural Products Database and ChEMBL: a chain of evidence framework for representation-bias-corrected cheminformatic analysis.](https://pubmed.ncbi.nlm.nih.gov/43107599/) | Molecular diversity | Plasmodium | [10.1007/s11030-026-11792-z](https://doi.org/10.1007/s11030-026-11792-z) |
 | 2 | [Modeling investigation bias in LOTUS-ChEMBL cheminformatics of antiplasmodial natural products.](https://pubmed.ncbi.nlm.nih.gov/43107573/) | Molecular diversity | Plasmodium | [10.1007/s11030-026-11789-8](https://doi.org/10.1007/s11030-026-11789-8) |
+| 3 | [Divergence of TOR and AMPK regulators across 210 eukaryotes predicts a dispensable TOR in *Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/42856244/) | bioRxiv : the preprint server for biology | Toxoplasma | [10.64898/2026.09.26.754375](https://doi.org/10.64898/2026.09.26.754375) |
 
 ## 2026-11-28
 
@@ -75,31 +86,11 @@
 | 5 | [Conservative management: diagnostic error after suspected CSF leak.](https://pubmed.ncbi.nlm.nih.gov/43077598/) | Diagnosis (Berlin, Germany) | Toxoplasma | [10.1515/dx-2026-0166](https://doi.org/10.1515/dx-2026-0166) |
 | 6 | [Molecular recognition and dynamic behaviour of diosmin as a putative inhibitor of Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/43084154/) | Journal of computer-aided molecular design | Plasmodium | [10.1007/s10822-026-00985-1](https://doi.org/10.1007/s10822-026-00985-1) |
 
-## 2026-11-24
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Effectiveness of seasonal malaria chemoprevention against Plasmodium falciparum infection under routine programmatic conditions in children aged 3-59 months: a multisite cross-sectional study with molecular surveillance, Chad, 2023.](https://pubmed.ncbi.nlm.nih.gov/43101456/) | BMJ public health | Plasmodium | [10.1136/bmjph-2025-004626](https://doi.org/10.1136/bmjph-2025-004626) |
-| 2 | [Natural Infection Induces Antibodies Targeting Pfs230 Domains D1M and D7D8 with Potential for Malaria Transmission Blocking.](https://pubmed.ncbi.nlm.nih.gov/43077712/) | The American journal of tropical medicine and hygiene | Plasmodium | [10.4269/ajtmh.26-0551](https://doi.org/10.4269/ajtmh.26-0551) |
-| 3 | [Correction: Identification of two genomic cryptotypes of Plasmodium malariae in Africa.](https://pubmed.ncbi.nlm.nih.gov/43077373/) | PLoS neglected tropical diseases | Plasmodium | [10.1371/journal.pntd.0014893](https://doi.org/10.1371/journal.pntd.0014893) |
-
 ## 2026-11-18
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Development and validation of a droplet digital PCR assay for detection of waterborne Giardia duodenalis.](https://pubmed.ncbi.nlm.nih.gov/43107172/) | One health (Amsterdam, Netherlands) | Toxoplasma | [10.1016/j.onehlt.2026.101665](https://doi.org/10.1016/j.onehlt.2026.101665) |
-
-## 2026-11-17
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Visualization of actin filaments in Plasmodium falciparum blood cell stages.](https://pubmed.ncbi.nlm.nih.gov/43043695/) | Proceedings of the National Academy of Sciences of the United States of America | Malaria parasite | [10.1073/pnas.2628890123](https://doi.org/10.1073/pnas.2628890123) |
-
-## 2026-11-09
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Diversity and altitudinal distribution of avian haemosporidians (Haemoproteus, Leucocytozoon, and Plasmodium) in resident and neotropical migratory birds in Colombia.](https://pubmed.ncbi.nlm.nih.gov/43061360/) | International journal for parasitology. Parasites and wildlife | Plasmodium | [10.1016/j.ijppaw.2026.101322](https://doi.org/10.1016/j.ijppaw.2026.101322) |
 
 ## 2026-11-07
 
@@ -139,23 +130,11 @@
 | 2 | [Tropism of Plasmodium malariae for young red blood cells and the bone marrow.](https://pubmed.ncbi.nlm.nih.gov/42704743/) | Emerging microbes & infections | Malaria parasite | [10.1080/22221751.2026.2731507](https://doi.org/10.1080/22221751.2026.2731507) |
 | 3 | [Evaluation of a recombinant matrix antigen 1-based indirect enzyme-linked immunosorbent assay for serodiagnosis of Toxoplasma gondii infection in goats.](https://pubmed.ncbi.nlm.nih.gov/42858531/) | Research in veterinary science | Toxoplasma | [10.1016/j.rvsc.2026.106433](https://doi.org/10.1016/j.rvsc.2026.106433) |
 
-## 2026-10-05
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Growth patterns of children with congenital Zika syndrome in Brazil: a matched-cohort study.](https://pubmed.ncbi.nlm.nih.gov/42833233/) | The Lancet. Child & adolescent health | Toxoplasma | [10.1016/S2352-4642(26)00214-2](https://doi.org/10.1016/S2352-4642(26)00214-2) |
-
 ## 2026-09-27
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Comparative antiplasmodial, mito-protective and anti-inflammatory potentials of Phyllanthin and Stigmasterol-methyl siaresinolate mixture from Phyllanthus amarus in Plasmodium berghei-infected mice.](https://pubmed.ncbi.nlm.nih.gov/42801964/) | Fitoterapia | Malaria parasite | [10.1016/j.fitote.2026.107498](https://doi.org/10.1016/j.fitote.2026.107498) |
-
-## 2026-09-23
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Prevalence and molecular characterization of enteric zoonotic pathogens in zoo-housed mammals in Korea.](https://pubmed.ncbi.nlm.nih.gov/42835922/) | One health (Amsterdam, Netherlands) | Toxoplasma | [10.1016/j.onehlt.2026.101568](https://doi.org/10.1016/j.onehlt.2026.101568) |
 
 ## 2026-09-17
 
@@ -176,18 +155,17 @@
 |---|------|------|------|-----|
 | 1 | [Identification of PfSR1-MT as melatonin-responsive GPCR-like candidate from the human malaria parasite Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/42828312/) | Current research in microbial sciences | Malaria parasite | [10.1016/j.crmicr.2026.100663](https://doi.org/10.1016/j.crmicr.2026.100663) |
 
-## 2026-09-11
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Targeting sexual stage-specific flagellar proteins to develop vaccines for feline toxoplasmosis.](https://pubmed.ncbi.nlm.nih.gov/42735467/) | Veterinary parasitology | Toxoplasma | [10.1016/j.vetpar.2026.110918](https://doi.org/10.1016/j.vetpar.2026.110918) |
-
 ## 2026-09-10
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Splenic Tropism and Spleen-Modulated Systemic Inflammation in Acute Plasmodium vivax Malaria.](https://pubmed.ncbi.nlm.nih.gov/42723150/) | American journal of hematology | Malaria parasite | [10.1002/ajh.70498](https://doi.org/10.1002/ajh.70498) |
-| 2 | [Interkingdom remodeling of the intestinal bacteriome and virome during Toxoplasma gondii infection in rats.](https://pubmed.ncbi.nlm.nih.gov/42731191/) | Veterinary parasitology | Toxoplasma | [10.1016/j.vetpar.2026.110925](https://doi.org/10.1016/j.vetpar.2026.110925) |
+
+## 2026-09-09
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Plasmodium falciparum Parasites With Histidine-Rich Protein 2 (pfhrp2) and pfhrp3 Gene Deletions in Frontier Endemic Regions of Brazilian Amazon.](https://pubmed.ncbi.nlm.nih.gov/42714149/) | Tropical medicine & international health : TM & IH | Malaria parasite | [10.1111/tmi.70221](https://doi.org/10.1111/tmi.70221) |
 
 ## 2026-08-31
 
@@ -231,8 +209,20 @@
 |---|------|------|------|-----|
 | 1 | [Imported malaria in Trinidad, West Indies: Detection of multiple non-endemic Plasmodium species.](https://pubmed.ncbi.nlm.nih.gov/42190863/) | Parasitology international | Malaria parasite | [10.1016/j.parint.2026.103305](https://doi.org/10.1016/j.parint.2026.103305) |
 
+## 2026-03-19
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Temporal dynamics of malaria in Mizoram: a district wise analysis.](https://pubmed.ncbi.nlm.nih.gov/43121456/) | Journal of parasitic diseases : official organ of the Indian Society for Parasitology | Plasmodium | [10.1007/s12639-026-01936-1](https://doi.org/10.1007/s12639-026-01936-1) |
+
 ## 2026-02-26
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Asymptomatic malaria: a hidden reservoir for the transmission and circulation of artemisinin partial-resistant Plasmodium falciparum in Tanzania.](https://pubmed.ncbi.nlm.nih.gov/41755358/) | Emerging microbes & infections | Malaria parasite | [10.1080/22221751.2025.2602320](https://doi.org/10.1080/22221751.2025.2602320) |
+
+## 2026-02-24
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Toxoplasma gondii infection and Alzheimer's disease: a case-control study in a Northern Iranian population.](https://pubmed.ncbi.nlm.nih.gov/43121549/) | Journal of parasitic diseases : official organ of the Indian Society for Parasitology | Toxoplasma | [10.1007/s12639-026-01921-8](https://doi.org/10.1007/s12639-026-01921-8) |
