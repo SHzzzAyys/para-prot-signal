@@ -1,6 +1,6 @@
-# PubMed Research Feed — 2026-12-12 13:33:39 +0000
+# PubMed Research Feed — 2026-12-13 11:31:09 +0000
 
-共 **43** 篇文章（Toxoplasma 15 · Plasmodium 25 · Malaria parasite 6）
+共 **41** 篇文章（Toxoplasma 14 · Plasmodium 25 · Malaria parasite 6）
 
 ---
 
@@ -66,13 +66,6 @@
 |---|------|------|------|-----|
 | 1 | [Vitamin C potentiates Artemether-Lumefantrine's therapeutic effects through immuno-oxidative pathway modulation in Plasmodium berghei-infected mice under chronic unpredictable mild stress.](https://pubmed.ncbi.nlm.nih.gov/43144724/) | Molecular and biochemical parasitology | Plasmodium | [10.1016/j.molbiopara.2026.111800](https://doi.org/10.1016/j.molbiopara.2026.111800) |
 
-## 2026-12-05
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Characterization of dense granule proteins linked to Neospora caninum fitness: from functional validation to interactome mapping.](https://pubmed.ncbi.nlm.nih.gov/43143313/) | Microbial pathogenesis | Toxoplasma | [10.1016/j.micpath.2026.108955](https://doi.org/10.1016/j.micpath.2026.108955) |
-| 2 | [Nanoparticle vaccines induce protective immunity against SVA in swine via combined Th and B-cell epitopes.](https://pubmed.ncbi.nlm.nih.gov/43143556/) | Veterinary research | Plasmodium | [10.1186/s13567-026-01907-7](https://doi.org/10.1186/s13567-026-01907-7) |
-
 ## 2026-12-03
 
 | # | 标题 | 期刊 | 主题 | DOI |
@@ -109,7 +102,7 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Potent reaction hijacking inhibitors of Plasmodium falciparum asparagine tRNA synthetase.](https://pubmed.ncbi.nlm.nih.gov/42961129/) | mBio | Plasmodium · Malaria parasite | [10.1128/mbio.01884-26](https://doi.org/10.1128/mbio.01884-26) |
-| 2 | [Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.](https://pubmed.ncbi.nlm.nih.gov/42961036/) | Journal of clinical microbiology | Malaria parasite | [10.1128/jcm.00254-26](https://doi.org/10.1128/jcm.00254-26) |
+| 2 | [Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.](https://pubmed.ncbi.nlm.nih.gov/42961036/) | Journal of clinical microbiology | Plasmodium · Malaria parasite | [10.1128/jcm.00254-26](https://doi.org/10.1128/jcm.00254-26) |
 
 ## 2026-06-25
 
