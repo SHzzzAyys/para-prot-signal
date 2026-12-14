@@ -1,8 +1,22 @@
-# PubMed Research Feed — 2026-12-13 11:31:09 +0000
+# PubMed Research Feed — 2026-12-14 12:17:04 +0000
 
-共 **41** 篇文章（Toxoplasma 14 · Plasmodium 25 · Malaria parasite 6）
+共 **43** 篇文章（Plasmodium 25 · Malaria parasite 6 · Toxoplasma 14）
 
 ---
+
+## 2026-12-14
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Prevalence and risk factors of gametocyte carriage among asymptomatic Plasmodium falciparum-infected individuals in Songwe Region, Tanzania.](https://pubmed.ncbi.nlm.nih.gov/43182155/) | Parasites, hosts and diseases | Plasmodium | [10.3347/PHD.26055](https://doi.org/10.3347/PHD.26055) |
+
+## 2026-12-13
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Beyond parasite clearance: host-directed therapies.](https://pubmed.ncbi.nlm.nih.gov/43180986/) | Future microbiology | Plasmodium · Malaria parasite | [10.1080/17460913.2026.2777093](https://doi.org/10.1080/17460913.2026.2777093) |
+| 2 | [A decade of longitudinal genomic surveillance of Plasmodium vivax at the China-Myanmar border.](https://pubmed.ncbi.nlm.nih.gov/43181336/) | The Journal of infection | Plasmodium | [10.1016/j.jinf.2026.106913](https://doi.org/10.1016/j.jinf.2026.106913) |
+| 3 | [Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.](https://pubmed.ncbi.nlm.nih.gov/43181264/) | Lancet (London, England) | Plasmodium | [10.1016/S0140-6736(26)02410-4](https://doi.org/10.1016/S0140-6736(26)02410-4) |
 
 ## 2026-12-11
 
@@ -16,8 +30,8 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes.](https://pubmed.ncbi.nlm.nih.gov/43167249/) | Nature communications | Plasmodium · Malaria parasite | [10.1038/s41467-026-79849-z](https://doi.org/10.1038/s41467-026-79849-z) |
-| 2 | [Toxoplasma gondii seropositivity and associated clinical factors in bipolar disorder: A case-control study in Turkey.](https://pubmed.ncbi.nlm.nih.gov/43166690/) | Acta tropica | Toxoplasma | [10.1016/j.actatropica.2026.108444](https://doi.org/10.1016/j.actatropica.2026.108444) |
+| 1 | [Toxoplasma gondii seropositivity and associated clinical factors in bipolar disorder: A case-control study in Turkey.](https://pubmed.ncbi.nlm.nih.gov/43166690/) | Acta tropica | Toxoplasma | [10.1016/j.actatropica.2026.108444](https://doi.org/10.1016/j.actatropica.2026.108444) |
+| 2 | [Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes.](https://pubmed.ncbi.nlm.nih.gov/43167249/) | Nature communications | Plasmodium · Malaria parasite | [10.1038/s41467-026-79849-z](https://doi.org/10.1038/s41467-026-79849-z) |
 | 3 | [Seroprevalence of Toxoplasma gondii among pregnant women attending hospital Universitario Hernando Moncaleano Perdomo in Neiva, Huila, Colombia.](https://pubmed.ncbi.nlm.nih.gov/43165594/) | PLoS neglected tropical diseases | Toxoplasma | [10.1371/journal.pntd.0013841](https://doi.org/10.1371/journal.pntd.0013841) |
 | 4 | [Evaluation of genetic variability and its potential impact on the antigenicity of B-cell epitopes of the Pv41 protein in Brazilian isolates of Plasmodium vivax.](https://pubmed.ncbi.nlm.nih.gov/43166691/) | Acta tropica | Plasmodium | [10.1016/j.actatropica.2026.108442](https://doi.org/10.1016/j.actatropica.2026.108442) |
 | 5 | [Optimising experimental human-to-mosquito transmission of Plasmodium vivax to assess interventions: a single-centre, open-label, controlled human malaria infection study in the Netherlands.](https://pubmed.ncbi.nlm.nih.gov/43166529/) | The Lancet. Microbe | Plasmodium | [10.1016/j.lanmic.2026.101582](https://doi.org/10.1016/j.lanmic.2026.101582) |
@@ -52,19 +66,13 @@
 |---|------|------|------|-----|
 | 1 | [Integrated Omics and Immunoinformatics for Novel Plasmodium falciparum Multi-Epitope Vaccine Design.](https://pubmed.ncbi.nlm.nih.gov/43177472/) | Biology | Plasmodium | [10.3390/biology15232285](https://doi.org/10.3390/biology15232285) |
 | 2 | [The Host They Live In. A Systematic Review of Infectious Agents in Brazilian Wild Canids.](https://pubmed.ncbi.nlm.nih.gov/43159629/) | Journal of wildlife diseases | Toxoplasma | [10.7589/JWD-D-26-00063](https://doi.org/10.7589/JWD-D-26-00063) |
-| 3 | [PfDHODH, a new biomarker, identified and applied for early and accurate diagnosis of malaria by a novel fluorescent probe.](https://pubmed.ncbi.nlm.nih.gov/43166250/) | Bioorganic chemistry | Plasmodium | [10.1016/j.bioorg.2026.110871](https://doi.org/10.1016/j.bioorg.2026.110871) |
-| 4 | [Concurrent Primary Central Nervous System Lymphoma and Cerebral Toxoplasmosis in a Patient With AIDS.](https://pubmed.ncbi.nlm.nih.gov/43151749/) | Case reports in hematology | Toxoplasma | [10.1155/crh/1237488](https://doi.org/10.1155/crh/1237488) |
-| 5 | [Tracking maternal proteins reveals organelle recycling through the residual body in Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43147650/) | eLife | Toxoplasma | [10.7554/eLife.108685](https://doi.org/10.7554/eLife.108685) |
-| 6 | [Toxoplasma GRA66 prevents host lipid-driven premature egress.](https://pubmed.ncbi.nlm.nih.gov/43146979/) | mBio | Toxoplasma | [10.1128/mbio.02246-26](https://doi.org/10.1128/mbio.02246-26) |
+| 3 | [Concurrent Primary Central Nervous System Lymphoma and Cerebral Toxoplasmosis in a Patient With AIDS.](https://pubmed.ncbi.nlm.nih.gov/43151749/) | Case reports in hematology | Toxoplasma | [10.1155/crh/1237488](https://doi.org/10.1155/crh/1237488) |
+| 4 | [Tracking maternal proteins reveals organelle recycling through the residual body in Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43147650/) | eLife | Toxoplasma | [10.7554/eLife.108685](https://doi.org/10.7554/eLife.108685) |
+| 5 | [Toxoplasma GRA66 prevents host lipid-driven premature egress.](https://pubmed.ncbi.nlm.nih.gov/43146979/) | mBio | Toxoplasma | [10.1128/mbio.02246-26](https://doi.org/10.1128/mbio.02246-26) |
+| 6 | [PfDHODH, a new biomarker, identified and applied for early and accurate diagnosis of malaria by a novel fluorescent probe.](https://pubmed.ncbi.nlm.nih.gov/43166250/) | Bioorganic chemistry | Plasmodium | [10.1016/j.bioorg.2026.110871](https://doi.org/10.1016/j.bioorg.2026.110871) |
 | 7 | [Five-Year Trend Analysis of Malaria Among Patients Attending Atse Seyfarid Health Center, Debre Tabor, South Gondar, Northwest Ethiopia, 2021-2025: A Retrospective Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43151486/) | Health science reports | Plasmodium | [10.1002/hsr2.73644](https://doi.org/10.1002/hsr2.73644) |
 | 8 | [Seasonal and species-specific patterns of mosquito occurrence and abundance along a village agropastoral transect and implications for disease transmission in Southwestern Mali.](https://pubmed.ncbi.nlm.nih.gov/43150721/) | Medical and veterinary entomology | Plasmodium | [10.1111/mve.70147](https://doi.org/10.1111/mve.70147) |
 | 9 | [An accessible 3D HepG2/C3A liver spheroid model supporting the complete intrahepatocytic lifecycle of Plasmodium falciparum - CORRIGENDUM.](https://pubmed.ncbi.nlm.nih.gov/43146498/) | Parasitology | Plasmodium | [10.1017/S0031182025101236](https://doi.org/10.1017/S0031182025101236) |
-
-## 2026-12-06
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Vitamin C potentiates Artemether-Lumefantrine's therapeutic effects through immuno-oxidative pathway modulation in Plasmodium berghei-infected mice under chronic unpredictable mild stress.](https://pubmed.ncbi.nlm.nih.gov/43144724/) | Molecular and biochemical parasitology | Plasmodium | [10.1016/j.molbiopara.2026.111800](https://doi.org/10.1016/j.molbiopara.2026.111800) |
 
 ## 2026-12-03
 
@@ -88,7 +96,7 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Characterizing malaria parasite drug response using single-cell transcriptomics.](https://pubmed.ncbi.nlm.nih.gov/43037396/) | mBio | Plasmodium · Malaria parasite | [10.1128/mbio.02513-26](https://doi.org/10.1128/mbio.02513-26) |
+| 1 | [Characterizing malaria parasite drug response using single-cell transcriptomics.](https://pubmed.ncbi.nlm.nih.gov/43037396/) | mBio | Malaria parasite | [10.1128/mbio.02513-26](https://doi.org/10.1128/mbio.02513-26) |
 | 2 | [The ER protein CGAF1 stabilizes CDC50.1 and drives nascent guanylate cyclase complex assembly for apical trafficking in Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43037394/) | mBio | Toxoplasma | [10.1128/mbio.02080-26](https://doi.org/10.1128/mbio.02080-26) |
 
 ## 2026-11-06
@@ -101,11 +109,5 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Potent reaction hijacking inhibitors of Plasmodium falciparum asparagine tRNA synthetase.](https://pubmed.ncbi.nlm.nih.gov/42961129/) | mBio | Plasmodium · Malaria parasite | [10.1128/mbio.01884-26](https://doi.org/10.1128/mbio.01884-26) |
-| 2 | [Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.](https://pubmed.ncbi.nlm.nih.gov/42961036/) | Journal of clinical microbiology | Plasmodium · Malaria parasite | [10.1128/jcm.00254-26](https://doi.org/10.1128/jcm.00254-26) |
-
-## 2026-06-25
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Combinations of stem bark powders of Enantia chlorantha and Uvaria chamae showed antimalarial activities in mice.](https://pubmed.ncbi.nlm.nih.gov/42349770/) | Journal of ethnopharmacology | Malaria parasite | [10.1016/j.jep.2026.122032](https://doi.org/10.1016/j.jep.2026.122032) |
+| 1 | [Potent reaction hijacking inhibitors of Plasmodium falciparum asparagine tRNA synthetase.](https://pubmed.ncbi.nlm.nih.gov/42961129/) | mBio | Malaria parasite | [10.1128/mbio.01884-26](https://doi.org/10.1128/mbio.01884-26) |
+| 2 | [Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.](https://pubmed.ncbi.nlm.nih.gov/42961036/) | Journal of clinical microbiology | Malaria parasite | [10.1128/jcm.00254-26](https://doi.org/10.1128/jcm.00254-26) |
