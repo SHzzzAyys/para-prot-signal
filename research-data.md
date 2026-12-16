@@ -1,14 +1,23 @@
-# PubMed Research Feed — 2026-12-15 18:09:14 +0000
+# PubMed Research Feed — 2026-12-16 10:55:43 +0000
 
-共 **38** 篇文章（Toxoplasma 11 · Plasmodium 25 · Malaria parasite 6）
+共 **37** 篇文章（Plasmodium 25 · Malaria parasite 6 · Toxoplasma 12）
 
 ---
+
+## 2026-12-16
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.](https://pubmed.ncbi.nlm.nih.gov/43194530/) | ACS infectious diseases | Plasmodium · Malaria parasite | [10.1021/acsinfecdis.6c00704](https://doi.org/10.1021/acsinfecdis.6c00704) |
 
 ## 2026-12-15
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Frequent occurrence of Neospora sp. with no evidence of Toxoplasma gondii or Sarcocystis neurona infection in sampled pinnipeds from southern Brazil.](https://pubmed.ncbi.nlm.nih.gov/43187822/) | Veterinary research communications | Toxoplasma | [10.1007/s11259-026-11672-9](https://doi.org/10.1007/s11259-026-11672-9) |
+| 1 | [Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity.](https://pubmed.ncbi.nlm.nih.gov/43193593/) | Cellular & molecular immunology | Toxoplasma | [10.1038/s41423-026-01493-w](https://doi.org/10.1038/s41423-026-01493-w) |
+| 2 | [Toxoplasma TgATG2 works with TgATG9 and TgProp1 to drive autophagic flux for parasite extracellular survival and persistence.](https://pubmed.ncbi.nlm.nih.gov/43191011/) | mBio | Toxoplasma | [10.1128/mbio.02799-26](https://doi.org/10.1128/mbio.02799-26) |
+| 3 | [Performance of the SD Biosensor STANDARD™ G6PD Test for Point-Of-Care Hemoglobin Measurement in Radical Cure Decision Making: A Multi-Site Study in Ethiopia.](https://pubmed.ncbi.nlm.nih.gov/43192090/) | The American journal of tropical medicine and hygiene | Plasmodium | [10.4269/ajtmh.26-0434](https://doi.org/10.4269/ajtmh.26-0434) |
+| 4 | [Frequent occurrence of Neospora sp. with no evidence of Toxoplasma gondii or Sarcocystis neurona infection in sampled pinnipeds from southern Brazil.](https://pubmed.ncbi.nlm.nih.gov/43187822/) | Veterinary research communications | Toxoplasma | [10.1007/s11259-026-11672-9](https://doi.org/10.1007/s11259-026-11672-9) |
 
 ## 2026-12-14
 
@@ -38,10 +47,10 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Harnessing the bridged bicyclic 1,2-dioxane core: Structure-activity relationship studies toward novel antiplasmodial agents.](https://pubmed.ncbi.nlm.nih.gov/43186482/) | European journal of medicinal chemistry | Plasmodium | [10.1016/j.ejmech.2026.119610](https://doi.org/10.1016/j.ejmech.2026.119610) |
-| 2 | [Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes.](https://pubmed.ncbi.nlm.nih.gov/43167249/) | Nature communications | Plasmodium · Malaria parasite | [10.1038/s41467-026-79849-z](https://doi.org/10.1038/s41467-026-79849-z) |
+| 1 | [Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes.](https://pubmed.ncbi.nlm.nih.gov/43167249/) | Nature communications | Plasmodium · Malaria parasite | [10.1038/s41467-026-79849-z](https://doi.org/10.1038/s41467-026-79849-z) |
+| 2 | [Harnessing the bridged bicyclic 1,2-dioxane core: Structure-activity relationship studies toward novel antiplasmodial agents.](https://pubmed.ncbi.nlm.nih.gov/43186482/) | European journal of medicinal chemistry | Plasmodium | [10.1016/j.ejmech.2026.119610](https://doi.org/10.1016/j.ejmech.2026.119610) |
 | 3 | [Toxoplasma gondii seropositivity and associated clinical factors in bipolar disorder: A case-control study in Turkey.](https://pubmed.ncbi.nlm.nih.gov/43166690/) | Acta tropica | Toxoplasma | [10.1016/j.actatropica.2026.108444](https://doi.org/10.1016/j.actatropica.2026.108444) |
-| 4 | [Seroprevalence of Toxoplasma gondii among pregnant women attending hospital Universitario Hernando Moncaleano Perdomo in Neiva, Huila, Colombia.](https://pubmed.ncbi.nlm.nih.gov/43165594/) | PLoS neglected tropical diseases | Toxoplasma | [10.1371/journal.pntd.0013841](https://doi.org/10.1371/journal.pntd.0013841) |
+| 4 | [Seroprevalence of Toxoplasma gondii among pregnant women attending Hospital Universitario Hernando Moncaleano Perdomo in Neiva, Huila, Colombia.](https://pubmed.ncbi.nlm.nih.gov/43165594/) | PLoS neglected tropical diseases | Toxoplasma | [10.1371/journal.pntd.0013841](https://doi.org/10.1371/journal.pntd.0013841) |
 | 5 | [Evaluation of genetic variability and its potential impact on the antigenicity of B-cell epitopes of the Pv41 protein in Brazilian isolates of Plasmodium vivax.](https://pubmed.ncbi.nlm.nih.gov/43166691/) | Acta tropica | Plasmodium | [10.1016/j.actatropica.2026.108442](https://doi.org/10.1016/j.actatropica.2026.108442) |
 | 6 | [Optimising experimental human-to-mosquito transmission of Plasmodium vivax to assess interventions: a single-centre, open-label, controlled human malaria infection study in the Netherlands.](https://pubmed.ncbi.nlm.nih.gov/43166529/) | The Lancet. Microbe | Plasmodium | [10.1016/j.lanmic.2026.101582](https://doi.org/10.1016/j.lanmic.2026.101582) |
 | 7 | [Safety, feasibility, and frequency of relapsing Plasmodium vivax in healthy UK adults: an open-label, proof-of-concept controlled human malaria infection study.](https://pubmed.ncbi.nlm.nih.gov/43166528/) | The Lancet. Microbe | Plasmodium | [10.1016/j.lanmic.2026.101581](https://doi.org/10.1016/j.lanmic.2026.101581) |
@@ -60,32 +69,11 @@
 | 5 | [Integrative survey of avian haemosporidians in tyrant flycatchers (Elaenia spp.) from northeastern Brazil, with the first evidence of circulating Leucocytozoon gametocytes in Chilean Elaenia.](https://pubmed.ncbi.nlm.nih.gov/43160556/) | Parasitology international | Plasmodium | [10.1016/j.parint.2026.103429](https://doi.org/10.1016/j.parint.2026.103429) |
 | 6 | [Three-day artemether-lumefantrine regimen in non-immune adults with imported uncomplicated Plasmodium falciparum malaria: an eleven-year retrospective study (MALARIA3).](https://pubmed.ncbi.nlm.nih.gov/43049171/) | Journal of travel medicine | Plasmodium | [10.1093/jtm/taag110](https://doi.org/10.1093/jtm/taag110) |
 
-## 2026-12-08
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [[The history of the discovery, study and treatment of malaria: from the first clinical observations to the present day].](https://pubmed.ncbi.nlm.nih.gov/43164359/) | Terapevticheskii arkhiv | Malaria parasite | [10.26442/00403660.2026.11.203865](https://doi.org/10.26442/00403660.2026.11.203865) |
-| 2 | [Seroprevalence of Toxoplasma gondii Antibodies Among Health Sciences Students at Kassala University, Eastern Sudan: A Baseline Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43163443/) | Health science reports | Toxoplasma | [10.1002/hsr2.73497](https://doi.org/10.1002/hsr2.73497) |
-| 3 | [Knowledge structure, thematic evolution, and translational signals in malaria nanotechnology: A bibliometric and science-mapping analysis.](https://pubmed.ncbi.nlm.nih.gov/43154407/) | Microbial pathogenesis | Plasmodium | [10.1016/j.micpath.2026.108956](https://doi.org/10.1016/j.micpath.2026.108956) |
-| 4 | [Structural basis of alternating access in the Plasmodium falciparum nucleoside transporter PfENT1.](https://pubmed.ncbi.nlm.nih.gov/43153486/) | PLoS biology | Plasmodium | [10.1371/journal.pbio.3004141](https://doi.org/10.1371/journal.pbio.3004141) |
-
-## 2026-12-03
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [The placenta is a stringent bottleneck on parasite population diversity during vertical transmission.](https://pubmed.ncbi.nlm.nih.gov/43131018/) | Proceedings of the National Academy of Sciences of the United States of America | Toxoplasma | [10.1073/pnas.2634696123](https://doi.org/10.1073/pnas.2634696123) |
-
 ## 2026-11-19
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.](https://pubmed.ncbi.nlm.nih.gov/43057277/) | Lancet (London, England) | Plasmodium | [10.1016/S0140-6736(26)01562-X](https://doi.org/10.1016/S0140-6736(26)01562-X) |
-
-## 2026-11-18
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Advancing Plasmodium vivax vaccines: A novel multistage antigen meets mRNA technology.](https://pubmed.ncbi.nlm.nih.gov/43105485/) | Molecular therapy. Nucleic acids | Plasmodium | [10.1016/j.omtn.2026.103176](https://doi.org/10.1016/j.omtn.2026.103176) |
 
 ## 2026-11-16
 
@@ -105,4 +93,10 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Potent reaction hijacking inhibitors of Plasmodium falciparum asparagine tRNA synthetase.](https://pubmed.ncbi.nlm.nih.gov/42961129/) | mBio | Plasmodium · Malaria parasite | [10.1128/mbio.01884-26](https://doi.org/10.1128/mbio.01884-26) |
-| 2 | [Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.](https://pubmed.ncbi.nlm.nih.gov/42961036/) | Journal of clinical microbiology | Malaria parasite | [10.1128/jcm.00254-26](https://doi.org/10.1128/jcm.00254-26) |
+| 2 | [Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.](https://pubmed.ncbi.nlm.nih.gov/42961036/) | Journal of clinical microbiology | Plasmodium · Malaria parasite | [10.1128/jcm.00254-26](https://doi.org/10.1128/jcm.00254-26) |
+
+## 2026-10-29
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Zoonotic diseases posing occupational risk to veterinary personnel during clinical management of dogs and cats: A narrative review.](https://pubmed.ncbi.nlm.nih.gov/42961479/) | European journal of microbiology & immunology | Toxoplasma | [10.1556/1886.2026.00053](https://doi.org/10.1556/1886.2026.00053) |
