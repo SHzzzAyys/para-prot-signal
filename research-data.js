@@ -1,5 +1,165 @@
-window.researchLastUpdated = "2026-12-17 04:32:50 +0000";
+window.researchLastUpdated = "2026-12-18 03:50:10 +0000";
 window.researchItems = [
+  {
+    "id": "pubmed-43204538",
+    "title": "Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204538/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium",
+      "Malaria parasite"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 27.8,
+    "score": 100,
+    "journal": "PloS one",
+    "pubDate": "2026-12-17",
+    "authors": [
+      "Nwankwo I",
+      "Ke H"
+    ],
+    "pmid": "43204538",
+    "doi": "10.1371/journal.pone.0364455",
+    "why": "Polyphosphate (polyP) is a linear phosphate polymer composed of a few to several hundred orthophosphate residues linked by high-energy phosphoanhydride bonds. It is ubiquitous in all life forms and is involved in a plethora of functions, including energy and phosphate storage, cation sequestration, stress adaptation, and osmoregulation. Although polyP was detected in malaria parasites (Plasmodium falciparum) over two decades ago, its functional roles in..."
+  },
+  {
+    "id": "pubmed-43200200",
+    "title": "A Clickable Probe Derived from a Mitochondrion-Targeted Iron Chelator with Antiparasitic Activity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200200/",
+    "source": "PubMed",
+    "tag": "Toxoplasma",
+    "topics": [
+      "Toxoplasma"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 27.8,
+    "score": 98,
+    "journal": "ACS chemical biology",
+    "pubDate": "2026-12-17",
+    "authors": [
+      "Bertrand C",
+      "Tordeux E",
+      "Bordat Y",
+      "Sutak R",
+      "Peyrottes S",
+      "Egron D"
+    ],
+    "pmid": "43200200",
+    "doi": "10.1021/acschembio.6c00823",
+    "why": "Mitochondria are attracting considerable interest as therapeutic targets in a wide range of diseases, driving the development of strategies to selectively deliver bioactive molecules to this organelle. Among these, conjugation to lipophilic cations such as triphenylphosphonium (TPP) has emerged as one of the most widely used approaches for mitochondrial targeting. We previously showed that MitoDFX, a TPP-conjugated derivative of the iron chelator..."
+  },
+  {
+    "id": "pubmed-43204217",
+    "title": "Malaria cytokine-induced memory-like NK cell differentiation enhances antibody-dependent function and enables therapeutic targeting.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204217/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 27.8,
+    "score": 98,
+    "journal": "Cell reports",
+    "pubDate": "2026-12-17",
+    "authors": [
+      "Dick JK",
+      "Sangala JA",
+      "Henzler CM",
+      "Zandstra BT",
+      "Huang RS",
+      "Ayodo G"
+    ],
+    "pmid": "43204217",
+    "doi": "10.1016/j.celrep.2026.118490",
+    "why": "Protective immune mechanisms against erythrocytic Plasmodium infection remain incompletely defined. Natural killer (NK) cells restrict parasite growth in the presence of antibodies in vitro, and memory-like NK cell populations correlate with reduced symptoms and parasitemia. Memory-like NK cells lose Fc receptor γ chain (FcRγ) expression; however, FcRγ loss does not enhance function. Here, we define a malaria-differentiated phenotype for memory-like NK..."
+  },
+  {
+    "id": "pubmed-43203131",
+    "title": "Notch signaling restricts resident memory CD8+ T cell differentiation at non-barrier sites.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203131/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 27.8,
+    "score": 96,
+    "journal": "The Journal of experimental medicine",
+    "pubDate": "2026-12-17",
+    "authors": [
+      "Boulet S",
+      "Daudelin JF",
+      "Odagiu L",
+      "Mezrag S",
+      "Maurice De Sousa D",
+      "Ge Z"
+    ],
+    "pmid": "43203131",
+    "doi": "10.1084/jem.20260280",
+    "why": "Resident memory CD8+ T (Trm) cells provide superior control of infection. Different tissue microenvironments impact the molecular requirements of CD8+ Trm cell development. Using mice lacking Notch1/2 receptors in mature CD8+ T cells, we showed that Notch signaling is required for optimal generation of intestinal Trm cells. However, in non-barrier tissues such as the liver, Notch deficiency resulted in their massive accumulation. This increase in Trm..."
+  },
+  {
+    "id": "pubmed-43202828",
+    "title": "Clinical profile, etiology, and treatment response of neuroretinitis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202828/",
+    "source": "PubMed",
+    "tag": "Toxoplasma",
+    "topics": [
+      "Toxoplasma"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.8,
+    "score": 100,
+    "journal": "Indian journal of ophthalmology",
+    "pubDate": "2026-12-16",
+    "authors": [
+      "Pradeep S",
+      "Kene R",
+      "Majumder PD",
+      "Sudharshan S",
+      "George AE",
+      "Ganesh S"
+    ],
+    "pmid": "43202828",
+    "doi": "10.4103/IJO.IJO_2835_25",
+    "why": "PURPOSE: To describe the clinical profile, etiology, and treatment outcomes in patients with neuroretinitis in a tertiary eye care center in India. METHODS: We retrospectively analyzed all patients with neuroretinitis visiting the uveitis clinic of a tertiary eye institute between January 2014 and May 2024. RESULTS: The study included 74 eyes of 59 patients with neuroretinitis. Male preponderance was seen with a mean age of 31.7 ± 12.7 years. Painless..."
+  },
+  {
+    "id": "pubmed-43198728",
+    "title": "Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198728/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium",
+      "Malaria parasite"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.8,
+    "score": 98,
+    "journal": "Acta tropica",
+    "pubDate": "2026-12-16",
+    "authors": [
+      "Blanco CM",
+      "de Souza HAS",
+      "Baptista BO",
+      "Lemos JAS",
+      "Pereira CSF",
+      "Dos Santos Ferreira A"
+    ],
+    "pmid": "43198728",
+    "doi": "10.1016/j.actatropica.2026.108450",
+    "why": "Metacaspases are cysteine proteases that have emerged as promising antimalarial drug targets, but the genetic diversity and evolutionary dynamics of these proteases in Plasmodium remain unexplored. Here we characterized the global genetic diversity, natural selection, and population structure of the predicted C14 catalytic core of metacaspases 2 (PvMCA2) and 3 (PvMCA3) of Plasmodium vivax, the main malaria parasite in the Americas. We analyzed a robust..."
+  },
   {
     "id": "pubmed-43194530",
     "title": "Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.",
@@ -12,8 +172,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 28.5,
-    "score": 100,
+    "ageHours": 51.8,
+    "score": 96,
     "journal": "ACS infectious diseases",
     "pubDate": "2026-12-16",
     "authors": [
@@ -26,6 +186,33 @@ window.researchItems = [
     "why": "Sexual development in the human malaria parasite Plasmodium falciparum involves the commitment and differentiation of asexual parasites into stage I-V gametocytes. Upon activation inside the mosquito midgut, the gametocytes rapidly differentiate into male and female gametes. These stage transitions require rapid cytoskeletal changes likely mediated by actin and microtubule-binding proteins. We previously demonstrated that P. falciparum End binding protein..."
   },
   {
+    "id": "pubmed-43202063",
+    "title": "Prioritizing Pregnant Women in Malaria Elimination: Addressing Challenges and Leveraging Antenatal Care Opportunities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202063/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.8,
+    "score": 94,
+    "journal": "Journal of parasitology research",
+    "pubDate": "2026-12-16",
+    "authors": [
+      "Alemayehu A",
+      "Tona A",
+      "Kalayu B",
+      "Puoch K",
+      "Zeynudin A",
+      "Beyene J"
+    ],
+    "pmid": "43202063",
+    "doi": "10.1155/japr/4450565",
+    "why": "BACKGROUND: Malaria in pregnancy (MiP) remained among the leading preventable cause of negative outcomes for the mother, the fetus, the newborn, and the general public. To reduce these adverse consequences of MiP and optimize mitigation efforts, it is critical to understand and value the role of pregnant women in malaria elimination. Thus, this review is aimed at identifying the role of pregnant women as a challenge and opportunity to eliminate malaria..."
+  },
+  {
     "id": "pubmed-43193593",
     "title": "Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43193593/",
@@ -36,8 +223,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 52.5,
-    "score": 100,
+    "ageHours": 75.8,
+    "score": 96,
     "journal": "Cellular & molecular immunology",
     "pubDate": "2026-12-15",
     "authors": [
@@ -63,8 +250,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 52.5,
-    "score": 98,
+    "ageHours": 75.8,
+    "score": 94,
     "journal": "mBio",
     "pubDate": "2026-12-15",
     "authors": [
@@ -80,33 +267,6 @@ window.researchItems = [
     "why": "Chronic infection by Toxoplasma gondii depends on long-term survival of bradyzoites within tissue cysts, a parasite stage highly resistant to current therapies and a major barrier to eradication. Autophagy has emerged as a critical pathway for bradyzoite persistence, yet the core machinery driving autophagosome formation in T. gondii remains poorly defined. Here, we identify TGME49_304630 as TgATG2, a previously uncharacterized, unusually large ATG2-like..."
   },
   {
-    "id": "pubmed-43192090",
-    "title": "Performance of the SD Biosensor STANDARD™ G6PD Test for Point-Of-Care Hemoglobin Measurement in Radical Cure Decision Making: A Multi-Site Study in Ethiopia.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192090/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 52.5,
-    "score": 98,
-    "journal": "The American journal of tropical medicine and hygiene",
-    "pubDate": "2026-12-15",
-    "authors": [
-      "Molla E",
-      "Yemane DH",
-      "Gebremedhin M",
-      "Shegaw EF",
-      "Biyazen Z",
-      "Ayana GM"
-    ],
-    "pmid": "43192090",
-    "doi": "10.4269/ajtmh.26-0434",
-    "why": "Plasmodium vivax accounts for 35% of Ethiopia's malaria burden and drives recurrent infections. Ethiopian guidelines withhold radical cure (RC) for moderate or severe anemia, requiring point-of-care hemoglobin (Hb) measurement. Hemoglobin readings from the SD Biosensor STANDARD™ G6PD test (SD Biosensor; Suwon-si, South Korea) were evaluated in two independent cohorts (October 2024 to December 2025): capillary SD Biosensor versus venous complete blood..."
-  },
-  {
     "id": "pubmed-43187822",
     "title": "Frequent occurrence of Neospora sp. with no evidence of Toxoplasma gondii or Sarcocystis neurona infection in sampled pinnipeds from southern Brazil.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43187822/",
@@ -117,8 +277,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 52.5,
-    "score": 96,
+    "ageHours": 75.8,
+    "score": 92,
     "journal": "Veterinary research communications",
     "pubDate": "2026-12-15",
     "authors": [
@@ -134,6 +294,33 @@ window.researchItems = [
     "why": "Pinnipeds are widely distributed marine carnivores exposed to a diversity of infectious agents, including apicomplexan parasites of the family Sarcocystidae. This study investigated the occurrence and genetic diversity of Sarcocystidae in stranded pinnipeds along the Brazilian coast using molecular approaches. A total of 433 tissue samples from 63 animals representing four species (Arctocephalus australis, Arctocephalus gazella, Arctocephalus tropicalis..."
   },
   {
+    "id": "pubmed-43192090",
+    "title": "Performance of the SD Biosensor STANDARD™ G6PD Test for Point-Of-Care Hemoglobin Measurement in Radical Cure Decision Making: A Multi-Site Study in Ethiopia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192090/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 75.8,
+    "score": 88,
+    "journal": "The American journal of tropical medicine and hygiene",
+    "pubDate": "2026-12-15",
+    "authors": [
+      "Molla E",
+      "Yemane DH",
+      "Gebremedhin M",
+      "Shegaw EF",
+      "Biyazen Z",
+      "Ayana GM"
+    ],
+    "pmid": "43192090",
+    "doi": "10.4269/ajtmh.26-0434",
+    "why": "Plasmodium vivax accounts for 35% of Ethiopia's malaria burden and drives recurrent infections. Ethiopian guidelines withhold radical cure (RC) for moderate or severe anemia, requiring point-of-care hemoglobin (Hb) measurement. Hemoglobin readings from the SD Biosensor STANDARD™ G6PD test (SD Biosensor; Suwon-si, South Korea) were evaluated in two independent cohorts (October 2024 to December 2025): capillary SD Biosensor versus venous complete blood..."
+  },
+  {
     "id": "pubmed-43187055",
     "title": "Severe Malaria Following Lifesaving Transfusion in Patients With Sickle Cell Disease and Unrecognized Plasmodium falciparum Infection.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43187055/",
@@ -144,8 +331,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 76.5,
-    "score": 96,
+    "ageHours": 99.8,
+    "score": 86,
     "journal": "American journal of hematology",
     "pubDate": "2026-12-14",
     "authors": [
@@ -171,8 +358,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 76.5,
-    "score": 92,
+    "ageHours": 99.8,
+    "score": 82,
     "journal": "Tropical animal health and production",
     "pubDate": "2026-12-14",
     "authors": [
@@ -198,8 +385,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 76.5,
-    "score": 90,
+    "ageHours": 99.8,
+    "score": 80,
     "journal": "Parasites, hosts and diseases",
     "pubDate": "2026-12-14",
     "authors": [
@@ -226,8 +413,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 100.5,
-    "score": 98,
+    "ageHours": 123.8,
+    "score": 94,
     "journal": "Future microbiology",
     "pubDate": "2026-12-13",
     "authors": [
@@ -252,8 +439,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 100.5,
-    "score": 88,
+    "ageHours": 123.8,
+    "score": 78,
     "journal": "The Journal of infection",
     "pubDate": "2026-12-13",
     "authors": [
@@ -279,8 +466,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 100.5,
-    "score": 86,
+    "ageHours": 123.8,
+    "score": 76,
     "journal": "Lancet (London, England)",
     "pubDate": "2026-12-13",
     "authors": [
@@ -306,8 +493,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 148.5,
-    "score": 94,
+    "ageHours": 171.8,
+    "score": 90,
     "journal": "Journal of proteome research",
     "pubDate": "2026-12-11",
     "authors": [
@@ -333,8 +520,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 148.5,
-    "score": 82,
+    "ageHours": 171.8,
+    "score": 72,
     "journal": "Science advances",
     "pubDate": "2026-12-11",
     "authors": [
@@ -357,8 +544,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 148.5,
-    "score": 80,
+    "ageHours": 171.8,
+    "score": 70,
     "journal": "mSphere",
     "pubDate": "2026-12-11",
     "authors": [
@@ -381,8 +568,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 96,
+    "ageHours": 195.8,
+    "score": 92,
     "journal": "Nature communications",
     "pubDate": "2026-12-10",
     "authors": [
@@ -398,33 +585,6 @@ window.researchItems = [
     "why": "Plasmodium falciparum unconventional resistance to artemisinin, defined by a slower parasite clearance with higher risk of relapse, is linked to mutations in the pfkelch13 gene. Specific molecular and cellular processes causing slower clearance remain unknown. We compare artemisinin-exposed red blood cells (RBCs) infected with either artemisinin-susceptible or artemisinin-resistant P. falciparum from patients and lab strains by membrane lipid content..."
   },
   {
-    "id": "pubmed-43186482",
-    "title": "Harnessing the bridged bicyclic 1,2-dioxane core: Structure-activity relationship studies toward novel antiplasmodial agents.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186482/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 94,
-    "journal": "European journal of medicinal chemistry",
-    "pubDate": "2026-12-10",
-    "authors": [
-      "Federico S",
-      "Marotta L",
-      "Fava M",
-      "Tudino V",
-      "Rossi S",
-      "Basilico N"
-    ],
-    "pmid": "43186482",
-    "doi": "10.1016/j.ejmech.2026.119610",
-    "why": "Malaria remains a major global health threat, and the emergence of Plasmodium falciparum strains resistant to artemisinin-based therapies underscores the need for new antiplasmodial chemotypes. Through a straightforward synthetic approach to bridged bicyclic 1,2-dioxane endoperoxides, we designed and synthesized a new series of derivatives bearing polar groups, as well as novel dimeric peroxides linked through phosphate or phosphorodiamidate bridges..."
-  },
-  {
     "id": "pubmed-43166690",
     "title": "Toxoplasma gondii seropositivity and associated clinical factors in bipolar disorder: A case-control study in Turkey.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43166690/",
@@ -435,8 +595,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 92,
+    "ageHours": 195.8,
+    "score": 88,
     "journal": "Acta tropica",
     "pubDate": "2026-12-10",
     "authors": [
@@ -462,8 +622,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 90,
+    "ageHours": 195.8,
+    "score": 86,
     "journal": "PLoS neglected tropical diseases",
     "pubDate": "2026-12-10",
     "authors": [
@@ -479,6 +639,33 @@ window.researchItems = [
     "why": "BACKGROUND: Toxoplasma gondii is a globally distributed protozoan parasite. Although infection is typically asymptomatic in immunocompetent individuals, primary maternal infection during pregnancy can cause fetal infection and congenital toxoplasmosis. Colombian studies have documented substantial geographic heterogeneity in maternal seropositivity, whereas epidemiological data from Huila remain scarce. METHODOLOGY AND PRINCIPAL FINDINGS: We conducted a..."
   },
   {
+    "id": "pubmed-43186482",
+    "title": "Harnessing the bridged bicyclic 1,2-dioxane core: Structure-activity relationship studies toward novel antiplasmodial agents.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186482/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 195.8,
+    "score": 84,
+    "journal": "European journal of medicinal chemistry",
+    "pubDate": "2026-12-10",
+    "authors": [
+      "Federico S",
+      "Marotta L",
+      "Fava M",
+      "Tudino V",
+      "Rossi S",
+      "Basilico N"
+    ],
+    "pmid": "43186482",
+    "doi": "10.1016/j.ejmech.2026.119610",
+    "why": "Malaria remains a major global health threat, and the emergence of Plasmodium falciparum strains resistant to artemisinin-based therapies underscores the need for new antiplasmodial chemotypes. Through a straightforward synthetic approach to bridged bicyclic 1,2-dioxane endoperoxides, we designed and synthesized a new series of derivatives bearing polar groups, as well as novel dimeric peroxides linked through phosphate or phosphorodiamidate bridges..."
+  },
+  {
     "id": "pubmed-43166691",
     "title": "Evaluation of genetic variability and its potential impact on the antigenicity of B-cell epitopes of the Pv41 protein in Brazilian isolates of Plasmodium vivax.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43166691/",
@@ -489,8 +676,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 76,
+    "ageHours": 195.8,
+    "score": 66,
     "journal": "Acta tropica",
     "pubDate": "2026-12-10",
     "authors": [
@@ -516,8 +703,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 74,
+    "ageHours": 195.8,
+    "score": 64,
     "journal": "The Lancet. Microbe",
     "pubDate": "2026-12-10",
     "authors": [
@@ -543,8 +730,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 72,
+    "ageHours": 195.8,
+    "score": 62,
     "journal": "The Lancet. Microbe",
     "pubDate": "2026-12-10",
     "authors": [
@@ -570,8 +757,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 70,
+    "ageHours": 195.8,
+    "score": 60,
     "journal": "PLOS global public health",
     "pubDate": "2026-12-10",
     "authors": [
@@ -597,8 +784,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 68,
+    "ageHours": 195.8,
+    "score": 58,
     "journal": "Journal of clinical microbiology",
     "pubDate": "2026-12-10",
     "authors": [
@@ -624,8 +811,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 172.5,
-    "score": 62,
+    "ageHours": 195.8,
+    "score": 56,
     "journal": "Journal of medicinal chemistry",
     "pubDate": "2026-12-10",
     "authors": [
@@ -641,168 +828,6 @@ window.researchItems = [
     "why": "6-Oxopurine phosphoribosyltransferases (HGXPRTs) are essential enzymes in the purine salvage pathway of Plasmodium parasites and attractive antimalarial targets. However, the high conservation of their active sites with the human homolog complicates selective inhibitor development. Here, we report thiophene-linked nucleotide analogues as potent and selective inhibitors of plasmodial HG(X)PRTs. Structure-based modeling and conformational analysis guided..."
   },
   {
-    "id": "pubmed-43160624",
-    "title": "Refinement of Toxoplasma gondii genome characterization and virulence mechanisms based on nanopore third-generation sequencing.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160624/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 196.5,
-    "score": 88,
-    "journal": "Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases",
-    "pubDate": "2026-12-09",
-    "authors": [
-      "Mai L",
-      "Chen M",
-      "Chen M",
-      "Zou W",
-      "Xin Z",
-      "Wu S"
-    ],
-    "pmid": "43160624",
-    "doi": "10.1016/j.meegid.2026.106075",
-    "why": "Toxoplasma gondii, an opportunistic protozoan, causes severe toxoplasmosis in immunocompromised patients and adverse pregnancy outcomes. Its genome is key for studying pathogen-host interactions and drug targets, but short-read assemblies remain incomplete due to repetitive sequences. Using nanopore sequencing, we refined the genome, confirming chromosome VIIb/VIII fusion across GT1, PRU, and VEG strains, and identifying multiple novel sequences. We..."
-  },
-  {
-    "id": "pubmed-43160563",
-    "title": "Comprehensive profiling of RNA modifications in the mouse brain during acute and chronic Toxoplasma gondii infection.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160563/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 196.5,
-    "score": 86,
-    "journal": "Molecular and biochemical parasitology",
-    "pubDate": "2026-12-09",
-    "authors": [
-      "Zhang NZ",
-      "Jiang X",
-      "Zhang XX",
-      "Wang W",
-      "Xie SC",
-      "Yang M"
-    ],
-    "pmid": "43160563",
-    "doi": "10.1016/j.molbiopara.2026.111803",
-    "why": "BACKGROUND: Toxoplasma gondii can establish persistent infection in the brain, but the associated changes in brain RNA modification profiles remain poorly understood. This study aimed to characterize RNA modification patterns in mouse brain tissue at two infection time points. METHODS: Whole-brain tissues were collected from infected mice at 11 and 33 days post-infection (dpi) and from age-matched uninfected controls (n = 3 biological replicates per..."
-  },
-  {
-    "id": "pubmed-43158472",
-    "title": "Current status and future outlook of zoonotic protozoal diseases in China.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43158472/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 196.5,
-    "score": 84,
-    "journal": "Clinical microbiology reviews",
-    "pubDate": "2026-12-09",
-    "authors": [
-      "Su Z",
-      "Li Q",
-      "Zhang Y",
-      "Zhang Y",
-      "Jiang N",
-      "Chen Q"
-    ],
-    "pmid": "43158472",
-    "doi": "10.1128/cmr.00104-26",
-    "why": "SUMMARYZoonotic protozoal diseases pose severe threats to global public health and the livestock industry. Characterized by high pathogenicity and rapid transmission, diseases such as toxoplasmosis, cryptosporidiosis, babesiosis, giardiasis, and leishmaniasis are spreading because of urbanization and expanding host niches. Although molecular and omics-based diagnostics have increased the sensitivity of parasite detection, effective eradication remains..."
-  },
-  {
-    "id": "pubmed-43164038",
-    "title": "Lactation Pharmacokinetics of Primaquine in the Early Postpartum Period.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164038/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 196.5,
-    "score": 66,
-    "journal": "Open forum infectious diseases",
-    "pubDate": "2026-12-09",
-    "authors": [
-      "Gilder ME",
-      "Bancone G",
-      "Hanpithakpong W",
-      "Niwetphongprai L",
-      "Phaw NAST",
-      "Htoo K"
-    ],
-    "pmid": "43164038",
-    "doi": "10.1093/ofid/ofag796",
-    "why": "BACKGROUND: Plasmodium vivax malaria requires radical cure, commonly with primaquine, to prevent relapse, with hemolysis the most serious side effect. Primaquine concentrations in early milk, when hemolysis could cause kernicterus, is not known. This study quantifies primaquine in colostrum and transitional milk when radical cure is taken in the first 2 wk postpartum. METHODS: Twelve mother-neonatal dyads with normal glucose-6-phosphate dehydrogenase..."
-  },
-  {
-    "id": "pubmed-43160556",
-    "title": "Integrative survey of avian haemosporidians in tyrant flycatchers (Elaenia spp.) from northeastern Brazil, with the first evidence of circulating Leucocytozoon gametocytes in Chilean Elaenia.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160556/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 196.5,
-    "score": 64,
-    "journal": "Parasitology international",
-    "pubDate": "2026-12-09",
-    "authors": [
-      "Pereira PHO",
-      "Picelli AM",
-      "Sandes GS",
-      "Salú R",
-      "Silveira LF",
-      "Fernandes AM"
-    ],
-    "pmid": "43160556",
-    "doi": "10.1016/j.parint.2026.103429",
-    "why": "Avian haemosporidians (Apicomplexa: Haemosporida) are widespread vector-borne parasites infecting birds worldwide, yet the diversity and distribution of the genus Leucocytozoon remain poorly resolved in the Neotropics. By an integrative approach, we investigated the occurrence of haemosporidians infecting tyrant flycatchers (Elaenia spp.) from humid forest enclaves within the semi-arid Caatinga of northeastern Brazil. Fourteen individuals were screened by..."
-  },
-  {
-    "id": "pubmed-43049171",
-    "title": "Three-day artemether-lumefantrine regimen in non-immune adults with imported uncomplicated Plasmodium falciparum malaria: an eleven-year retrospective study (MALARIA3).",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43049171/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 196.5,
-    "score": 58,
-    "journal": "Journal of travel medicine",
-    "pubDate": "2026-12-09",
-    "authors": [
-      "Musumeci S",
-      "Ciullini L",
-      "Schwob JM",
-      "Jendoubi G",
-      "Fischer A",
-      "Cherkaoui A"
-    ],
-    "pmid": "43049171",
-    "doi": "10.1093/jtm/taag110",
-    "why": "BACKGROUND: The standard artemether-lumefantrine regimen for uncomplicated Plasmodium falciparum malaria comprises six doses over 3 days. Reports of late recurrence in non-endemic settings have prompted recommendations for longer regimens despite limited direct comparative evidence. We described early parasite clearance and 42-day recurrence after 3-day therapy in a selected cohort of adults without a documented previous malaria episode. METHODS: We..."
-  },
-  {
     "id": "pubmed-43057277",
     "title": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
@@ -813,8 +838,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 676.5,
-    "score": 60,
+    "ageHours": 699.8,
+    "score": 54,
     "journal": "Lancet (London, England)",
     "pubDate": "2026-11-19",
     "authors": [
@@ -830,139 +855,6 @@ window.researchItems = [
     "why": "BACKGROUND: The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa. METHODS: This open-label, cluster-randomised..."
   },
   {
-    "id": "pubmed-43037396",
-    "title": "Characterizing malaria parasite drug response using single-cell transcriptomics.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43037396/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium",
-      "Malaria parasite"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 748.5,
-    "score": 94,
-    "journal": "mBio",
-    "pubDate": "2026-11-16",
-    "authors": [
-      "Godinez-Macias KP",
-      "Calla J",
-      "Jepsen K",
-      "Winzeler EA"
-    ],
-    "pmid": "43037396",
-    "doi": "10.1128/mbio.02513-26",
-    "why": "Gene expression analysis in malaria parasites has been used to define transcriptional regulatory networks but has been used less frequently to characterize parasite response to drug treatment or to show how parasites may evade killing. Here, we applied single-cell RNA sequencing (scRNA-seq) to hundreds of thousands of individually infected asynchronous red blood cells to evaluate the parasite's response to treatment with three chemotypes that can be used..."
-  },
-  {
-    "id": "pubmed-43037394",
-    "title": "The ER protein CGAF1 stabilizes CDC50.1 and drives nascent guanylate cyclase complex assembly for apical trafficking in Toxoplasma gondii.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43037394/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 748.5,
-    "score": 82,
-    "journal": "mBio",
-    "pubDate": "2026-11-16",
-    "authors": [
-      "Richardson ED",
-      "Cabral G",
-      "Brown KM"
-    ],
-    "pmid": "43037394",
-    "doi": "10.1128/mbio.02080-26",
-    "why": "UNLABELLED: The apicomplexan guanylate cyclase (GC) complex acts as a signaling hub linking environmental sensing to lytic growth via production of cyclic guanosine monophosphate (cGMP). In Toxoplasma gondii, at least three accessory proteins (CDC50.1, UGO, and SLF) form a complex with GC to regulate its trafficking and activity. To further resolve the assembly and composition of the GC complex in T. gondii, we screened for novel interactors of GC using..."
-  },
-  {
-    "id": "pubmed-42992824",
-    "title": "Evaluation of a new assay for the detection of IgM in recent and congenital Toxoplasma infections.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42992824/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 988.5,
-    "score": 80,
-    "journal": "Journal of clinical microbiology",
-    "pubDate": "2026-11-06",
-    "authors": [
-      "Garnaud C",
-      "Robert MG",
-      "Chapey E",
-      "Thermoz M",
-      "Leprêtre H",
-      "Pelloux H"
-    ],
-    "pmid": "42992824",
-    "doi": "10.1128/jcm.00654-26",
-    "why": "UNLABELLED: Toxoplasma gondii infection is usually asymptomatic in immunocompetent individuals. However, primary infection during pregnancy can lead to severe fetal manifestations. Consequently, accurate diagnosis of maternal infection is essential for prompt treatment. Currently, diagnosis mainly relies on detection of anti-T. gondii specific IgM and IgG in serum. If detection of IgM can be indicative of acute infection, it may also reflect the presence..."
-  },
-  {
-    "id": "pubmed-42961129",
-    "title": "Potent reaction hijacking inhibitors of Plasmodium falciparum asparagine tRNA synthetase.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42961129/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium",
-      "Malaria parasite"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 1156.5,
-    "score": 92,
-    "journal": "mBio",
-    "pubDate": "2026-10-30",
-    "authors": [
-      "Ye X",
-      "Esherick LY",
-      "Ketprasit N",
-      "Narwal SK",
-      "Godoy LC",
-      "Boonyalai N"
-    ],
-    "pmid": "42961129",
-    "doi": "10.1128/mbio.01884-26",
-    "why": "UNLABELLED: Malaria remains one of the major threats to human health. Breakthrough drugs with high potency and low resistance risk are needed to combat the ever-increasing resistance to currently deployed antimalarials. Here, we explore a series of 4-aminoquinazoline-based sulfonamides (4AQS), with a synthetically accessible scaffold. Exemplars exhibit nanomolar potency against blood stage Plasmodium cultures, with up to 300-fold selectivity compared with..."
-  },
-  {
-    "id": "pubmed-42961036",
-    "title": "Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42961036/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium",
-      "Malaria parasite"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 1156.5,
-    "score": 90,
-    "journal": "Journal of clinical microbiology",
-    "pubDate": "2026-10-30",
-    "authors": [
-      "Monpierre L",
-      "Elaiba Y",
-      "Louboutin N",
-      "Ruiz P",
-      "Foulet F",
-      "Houzé S"
-    ],
-    "pmid": "42961036",
-    "doi": "10.1128/jcm.00254-26",
-    "why": "Microscopic detection of Plasmodium spp. using thin and thick blood smears remains the gold standard for diagnosing malaria, but its performance is highly dependent on stain quality and microscopist expertise. Recently, artificial intelligence (AI)-based technologies have enhanced laboratory performance in malaria diagnosis. This study aimed to evaluate the performance of miLab MAL (Noul, Inc., Republic of Korea), an AI-assisted microscopy system designed..."
-  },
-  {
     "id": "pubmed-42961479",
     "title": "Zoonotic diseases posing occupational risk to veterinary personnel during clinical management of dogs and cats: A narrative review.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42961479/",
@@ -973,8 +865,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 1180.5,
-    "score": 78,
+    "ageHours": 1203.8,
+    "score": 84,
     "journal": "European journal of microbiology & immunology",
     "pubDate": "2026-10-29",
     "authors": [
@@ -986,5 +878,32 @@ window.researchItems = [
     "pmid": "42961479",
     "doi": "10.1556/1886.2026.00053",
     "why": "BACKGROUND: Veterinary professionals are among the occupational groups most exposed to zoonotic infections, and the exposure mainly occurs during the everyday clinical treatment of common household pets. Dogs and cats carry a wide and taxonomically varied range of zoonotic pathogens. These are able to infect people in several ways: through bites and scratches, via contact with urine or faeces, by inhaling aerosols, through direct contact on the skin, and..."
+  },
+  {
+    "id": "pubmed-42800114",
+    "title": "Novel enantiopure pyridine-based aminoalcohols as promising antimalarial candidates.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42800114/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 2043.8,
+    "score": 52,
+    "journal": "European journal of medicinal chemistry",
+    "pubDate": "2026-09-24",
+    "authors": [
+      "Herrero A",
+      "Tisnerat C",
+      "Bentzinger G",
+      "Pair E",
+      "Bouchut A",
+      "Mustière R"
+    ],
+    "pmid": "42800114",
+    "doi": "10.1016/j.ejmech.2026.119349",
+    "why": "Malaria is the fifth deadliest parasitic infection in the world. Herein, three new series of pyridine-based amino alcohols including twenty compounds were designed and synthesized using a short and optimized asymmetric synthetic route. Following in vitro evaluation of their activity against Pf3D7 and PfW2 strains and assessment of their cytotoxicity, the pharmacokinetic profiles of the fourteen compounds exhibiting selectivity index values above 100 were..."
   }
 ];
