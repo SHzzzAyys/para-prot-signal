@@ -1,5 +1,114 @@
-window.researchLastUpdated = "2026-12-19 03:45:12 +0000";
+window.researchLastUpdated = "2026-12-20 03:31:29 +0000";
 window.researchItems = [
+  {
+    "id": "pubmed-43211746",
+    "title": "Comprehensive analysis of the susceptibility of non-archetypal Brazilian strains of Toxoplasma gondii to sulfadiazine and pyrimethamine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211746/",
+    "source": "PubMed",
+    "tag": "Toxoplasma",
+    "topics": [
+      "Toxoplasma"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.5,
+    "score": 100,
+    "journal": "Microbial pathogenesis",
+    "pubDate": "2026-12-18",
+    "authors": [
+      "da Cunha GMR",
+      "Dantas-Vieira GC",
+      "Dias-Santos AB",
+      "de Oliveira Freire L",
+      "Lopes REN",
+      "Bleicher L"
+    ],
+    "pmid": "43211746",
+    "doi": "10.1016/j.micpath.2026.108962",
+    "why": "Toxoplasma gondii is a protozoan with a wide geographic distribution and causes toxoplasmosis, a disease frequently associated with sequelae in congenitally infected newborns. The gold-standard treatment for toxoplasmosis consists of a combination of Sulfadiazine (SDZ) and Pyrimethamine (PYR), which acts on the folate synthesis pathway affecting T. gondii's replication. Failures in the treatment of toxoplasmosis are frequently reported, however, how the..."
+  },
+  {
+    "id": "pubmed-43212311",
+    "title": "PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212311/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium",
+      "Malaria parasite"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.5,
+    "score": 100,
+    "journal": "Communications medicine",
+    "pubDate": "2026-12-18",
+    "authors": [
+      "Kneller K",
+      "Heiduk L",
+      "Purkart L",
+      "Conrad C",
+      "Bardtke L",
+      "Scholz L"
+    ],
+    "pmid": "43212311",
+    "doi": "10.1038/s43856-026-02024-4",
+    "why": "BACKGROUND: Recent genome-wide association studies have identified single nucleotide polymorphisms (SNPs) in the genome of Plasmodium falciparum (Pf) that appear to reduce the protective effect typically assigned to heterozygous carriers of the HbS allele (HbAS, sickle cell trait). Data on the distribution of variants at the Pf sickle-associated (Pfsa) loci - currently based only on whole-genome sequencing - are still limited. METHODS: We developed a..."
+  },
+  {
+    "id": "pubmed-43211281",
+    "title": "Attenuated toxoplasma gondii ΔMIC3ΔMIC1 enhances the antitumor efficacy of anti-PD-1 immunotherapy in colorectal cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211281/",
+    "source": "PubMed",
+    "tag": "Toxoplasma",
+    "topics": [
+      "Toxoplasma"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.5,
+    "score": 98,
+    "journal": "International immunopharmacology",
+    "pubDate": "2026-12-18",
+    "authors": [
+      "Wang Q",
+      "Feng X",
+      "Yan X",
+      "Zhang Y",
+      "Wang Y",
+      "Su Y"
+    ],
+    "pmid": "43211281",
+    "doi": "10.1016/j.intimp.2026.117814",
+    "why": "Toxoplasma gondii (T. gondii), a widespread zoonotic protozoan parasite, exhibits potent immunomodulatory properties that can be exploited to study host immune responses and develop novel immunotherapeutic strategies. Here, we evaluated a MIC1/MIC3 deficient T. gondii strain (ΔMIC3ΔMIC1), generated in the RHΔku80Δhxgprt/TIR1 background, alone and in combination with PD-1 blockade in a murine subcutaneous CT26 colorectal cancer model. Combined treatment..."
+  },
+  {
+    "id": "pubmed-43211709",
+    "title": "Molecular docking, dynamics simulations, and in vitro anti-malarial activity of oleamide against Plasmodium falciparum.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211709/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 51.5,
+    "score": 98,
+    "journal": "Acta tropica",
+    "pubDate": "2026-12-18",
+    "authors": [
+      "Mpatane S",
+      "Srimuang K",
+      "Sutana P",
+      "Buakeaw W",
+      "Thongsri Y",
+      "Potup P"
+    ],
+    "pmid": "43211709",
+    "doi": "10.1016/j.actatropica.2026.108451",
+    "why": "Malaria remains a significant public health concern worldwide, exacerbated by the development and dissemination of antimalarial drug resistance. Consequently, the discovery of novel antimalarial agents from medicinal plants has gained considerable attention. This study evaluated the antimalarial activity of Moringa oleifera Lam. crude leaf extract and its bioactive compound, oleamide, against Plasmodium falciparum NF54. We conducted molecular docking to..."
+  },
   {
     "id": "pubmed-43209850",
     "title": "Streamlining large-scale high-resolution electron tomography with VolWeaver.",
@@ -12,8 +121,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 27.8,
-    "score": 100,
+    "ageHours": 51.5,
+    "score": 98,
     "journal": "Journal of microscopy",
     "pubDate": "2026-12-18",
     "authors": [
@@ -39,8 +148,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 100,
+    "ageHours": 75.5,
+    "score": 96,
     "journal": "Biochimie",
     "pubDate": "2026-12-17",
     "authors": [
@@ -56,6 +165,30 @@ window.researchItems = [
     "why": "Mesenchymal stem cells (MSCs) and their cell-free derivatives have immunomodulatory, anti-inflammatory, and regenerative properties that may complement conventional antiparasitic drugs, which rarely reverse the tissue damage caused by chronic infection. In this concise review, we analyzed 55 original studies published between 2004 and 2025 that evaluated MSC-based products in diseases caused by helminths (Schistosoma spp., Trichinella spp., Echinococcus..."
   },
   {
+    "id": "pubmed-43204538",
+    "title": "Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204538/",
+    "source": "PubMed",
+    "tag": "Plasmodium",
+    "topics": [
+      "Plasmodium",
+      "Malaria parasite"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 75.5,
+    "score": 96,
+    "journal": "PloS one",
+    "pubDate": "2026-12-17",
+    "authors": [
+      "Nwankwo I",
+      "Ke H"
+    ],
+    "pmid": "43204538",
+    "doi": "10.1371/journal.pone.0364455",
+    "why": "Polyphosphate (polyP) is a linear phosphate polymer composed of a few to several hundred orthophosphate residues linked by high-energy phosphoanhydride bonds. It is ubiquitous in all life forms and is involved in a plethora of functions, including energy and phosphate storage, cation sequestration, stress adaptation, and osmoregulation. Although polyP was detected in malaria parasites (Plasmodium falciparum) over two decades ago, its functional roles in..."
+  },
+  {
     "id": "pubmed-43208626",
     "title": "Leucocyte Composition is Associated With Joint Anaemia and Thrombocytopenia States in Childhood Plasmodium falciparum Malaria: A Compositional Analysis.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43208626/",
@@ -66,8 +199,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 98,
+    "ageHours": 75.5,
+    "score": 94,
     "journal": "Interdisciplinary perspectives on infectious diseases",
     "pubDate": "2026-12-17",
     "authors": [
@@ -80,30 +213,6 @@ window.researchItems = [
     "why": "BACKGROUND: Routine differential counts are constrained because an increase in one leucocyte fraction changes the relative contribution of the others. We evaluated whether neutrophil-lymphocyte-monocyte composition was associated with joint anaemia and thrombocytopenia states in children presenting with Plasmodium falciparum malaria. METHODS: This cross-sectional secondary analysis harmonised baseline clinical, microscopy and full-blood-count records from..."
   },
   {
-    "id": "pubmed-43204538",
-    "title": "Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204538/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium",
-      "Malaria parasite"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 98,
-    "journal": "PloS one",
-    "pubDate": "2026-12-17",
-    "authors": [
-      "Nwankwo I",
-      "Ke H"
-    ],
-    "pmid": "43204538",
-    "doi": "10.1371/journal.pone.0364455",
-    "why": "Polyphosphate (polyP) is a linear phosphate polymer composed of a few to several hundred orthophosphate residues linked by high-energy phosphoanhydride bonds. It is ubiquitous in all life forms and is involved in a plethora of functions, including energy and phosphate storage, cation sequestration, stress adaptation, and osmoregulation. Although polyP was detected in malaria parasites (Plasmodium falciparum) over two decades ago, its functional roles in..."
-  },
-  {
     "id": "pubmed-43207115",
     "title": "Susceptibility and disease progression in Calomys callosus: a robust rodent model for investigating malaria-related anemia.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207115/",
@@ -114,8 +223,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 96,
+    "ageHours": 75.5,
+    "score": 92,
     "journal": "Laboratory animal research",
     "pubDate": "2026-12-17",
     "authors": [
@@ -141,8 +250,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 94,
+    "ageHours": 75.5,
+    "score": 90,
     "journal": "ACS chemical biology",
     "pubDate": "2026-12-17",
     "authors": [
@@ -168,8 +277,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 94,
+    "ageHours": 75.5,
+    "score": 90,
     "journal": "BMJ open",
     "pubDate": "2026-12-17",
     "authors": [
@@ -195,8 +304,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 92,
+    "ageHours": 75.5,
+    "score": 88,
     "journal": "Travel medicine and infectious disease",
     "pubDate": "2026-12-17",
     "authors": [
@@ -222,8 +331,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 90,
+    "ageHours": 75.5,
+    "score": 86,
     "journal": "Biochemical pharmacology",
     "pubDate": "2026-12-17",
     "authors": [
@@ -249,8 +358,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 84,
+    "ageHours": 75.5,
+    "score": 80,
     "journal": "Cell reports",
     "pubDate": "2026-12-17",
     "authors": [
@@ -276,8 +385,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 51.8,
-    "score": 82,
+    "ageHours": 75.5,
+    "score": 78,
     "journal": "The Journal of experimental medicine",
     "pubDate": "2026-12-17",
     "authors": [
@@ -293,33 +402,6 @@ window.researchItems = [
     "why": "Resident memory CD8+ T (Trm) cells provide superior control of infection. Different tissue microenvironments impact the molecular requirements of CD8+ Trm cell development. Using mice lacking Notch1/2 receptors in mature CD8+ T cells, we showed that Notch signaling is required for optimal generation of intestinal Trm cells. However, in non-barrier tissues such as the liver, Notch deficiency resulted in their massive accumulation. This increase in Trm..."
   },
   {
-    "id": "pubmed-43202828",
-    "title": "Clinical profile, etiology, and treatment response of neuroretinitis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202828/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 75.8,
-    "score": 96,
-    "journal": "Indian journal of ophthalmology",
-    "pubDate": "2026-12-16",
-    "authors": [
-      "Pradeep S",
-      "Kene R",
-      "Majumder PD",
-      "Sudharshan S",
-      "George AE",
-      "Ganesh S"
-    ],
-    "pmid": "43202828",
-    "doi": "10.4103/IJO.IJO_2835_25",
-    "why": "PURPOSE: To describe the clinical profile, etiology, and treatment outcomes in patients with neuroretinitis in a tertiary eye care center in India. METHODS: We retrospectively analyzed all patients with neuroretinitis visiting the uveitis clinic of a tertiary eye institute between January 2014 and May 2024. RESULTS: The study included 74 eyes of 59 patients with neuroretinitis. Male preponderance was seen with a mean age of 31.7 ± 12.7 years. Painless..."
-  },
-  {
     "id": "pubmed-43198728",
     "title": "Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198728/",
@@ -331,8 +413,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 75.8,
-    "score": 96,
+    "ageHours": 99.5,
+    "score": 94,
     "journal": "Acta tropica",
     "pubDate": "2026-12-16",
     "authors": [
@@ -348,6 +430,33 @@ window.researchItems = [
     "why": "Metacaspases are cysteine proteases that have emerged as promising antimalarial drug targets, but the genetic diversity and evolutionary dynamics of these proteases in Plasmodium remain unexplored. Here we characterized the global genetic diversity, natural selection, and population structure of the predicted C14 catalytic core of metacaspases 2 (PvMCA2) and 3 (PvMCA3) of Plasmodium vivax, the main malaria parasite in the Americas. We analyzed a robust..."
   },
   {
+    "id": "pubmed-43202828",
+    "title": "Clinical profile, etiology, and treatment response of neuroretinitis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202828/",
+    "source": "PubMed",
+    "tag": "Toxoplasma",
+    "topics": [
+      "Toxoplasma"
+    ],
+    "type": "PubMed",
+    "editor": "NCBI",
+    "ageHours": 99.5,
+    "score": 92,
+    "journal": "Indian journal of ophthalmology",
+    "pubDate": "2026-12-16",
+    "authors": [
+      "Pradeep S",
+      "Kene R",
+      "Majumder PD",
+      "Sudharshan S",
+      "George AE",
+      "Ganesh S"
+    ],
+    "pmid": "43202828",
+    "doi": "10.4103/IJO.IJO_2835_25",
+    "why": "PURPOSE: To describe the clinical profile, etiology, and treatment outcomes in patients with neuroretinitis in a tertiary eye care center in India. METHODS: We retrospectively analyzed all patients with neuroretinitis visiting the uveitis clinic of a tertiary eye institute between January 2014 and May 2024. RESULTS: The study included 74 eyes of 59 patients with neuroretinitis. Male preponderance was seen with a mean age of 31.7 ± 12.7 years. Painless..."
+  },
+  {
     "id": "pubmed-43194530",
     "title": "Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43194530/",
@@ -359,8 +468,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 75.8,
-    "score": 94,
+    "ageHours": 99.5,
+    "score": 92,
     "journal": "ACS infectious diseases",
     "pubDate": "2026-12-16",
     "authors": [
@@ -384,8 +493,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 75.8,
-    "score": 90,
+    "ageHours": 99.5,
+    "score": 88,
     "journal": "The Journal of infectious diseases",
     "pubDate": "2026-12-16",
     "authors": [
@@ -411,8 +520,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 75.8,
-    "score": 88,
+    "ageHours": 99.5,
+    "score": 86,
     "journal": "The Journal of infectious diseases",
     "pubDate": "2026-12-16",
     "authors": [
@@ -438,8 +547,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 75.8,
-    "score": 80,
+    "ageHours": 99.5,
+    "score": 76,
     "journal": "Journal of parasitology research",
     "pubDate": "2026-12-16",
     "authors": [
@@ -465,8 +574,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 99.8,
-    "score": 92,
+    "ageHours": 123.5,
+    "score": 88,
     "journal": "Cellular & molecular immunology",
     "pubDate": "2026-12-15",
     "authors": [
@@ -492,8 +601,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 99.8,
-    "score": 90,
+    "ageHours": 123.5,
+    "score": 86,
     "journal": "mBio",
     "pubDate": "2026-12-15",
     "authors": [
@@ -519,8 +628,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 99.8,
-    "score": 88,
+    "ageHours": 123.5,
+    "score": 84,
     "journal": "Veterinary research communications",
     "pubDate": "2026-12-15",
     "authors": [
@@ -546,8 +655,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 99.8,
-    "score": 74,
+    "ageHours": 123.5,
+    "score": 70,
     "journal": "The American journal of tropical medicine and hygiene",
     "pubDate": "2026-12-15",
     "authors": [
@@ -573,8 +682,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 123.8,
-    "score": 98,
+    "ageHours": 147.5,
+    "score": 94,
     "journal": "Veterinary parasitology",
     "pubDate": "2026-12-14",
     "authors": [
@@ -600,8 +709,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 123.8,
-    "score": 72,
+    "ageHours": 147.5,
+    "score": 68,
     "journal": "American journal of hematology",
     "pubDate": "2026-12-14",
     "authors": [
@@ -627,8 +736,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 123.8,
-    "score": 70,
+    "ageHours": 147.5,
+    "score": 66,
     "journal": "Tropical animal health and production",
     "pubDate": "2026-12-14",
     "authors": [
@@ -654,8 +763,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 123.8,
-    "score": 68,
+    "ageHours": 147.5,
+    "score": 64,
     "journal": "Parasites, hosts and diseases",
     "pubDate": "2026-12-14",
     "authors": [
@@ -682,8 +791,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 147.8,
-    "score": 92,
+    "ageHours": 171.5,
+    "score": 90,
     "journal": "Future microbiology",
     "pubDate": "2026-12-13",
     "authors": [
@@ -708,8 +817,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 147.8,
-    "score": 66,
+    "ageHours": 171.5,
+    "score": 62,
     "journal": "The Journal of infection",
     "pubDate": "2026-12-13",
     "authors": [
@@ -735,8 +844,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 147.8,
-    "score": 64,
+    "ageHours": 171.5,
+    "score": 60,
     "journal": "Lancet (London, England)",
     "pubDate": "2026-12-13",
     "authors": [
@@ -752,80 +861,6 @@ window.researchItems = [
     "why": "BACKGROUND: Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention. METHODS: H-PRIME is a multicentre, phase 3, open-label, 2 ×2 ×..."
   },
   {
-    "id": "pubmed-43171518",
-    "title": "Comprehensive Meta-Analysis of Phosphosites in the Protozoan Parasite Toxoplasma gondii.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171518/",
-    "source": "PubMed",
-    "tag": "Toxoplasma",
-    "topics": [
-      "Toxoplasma"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 195.8,
-    "score": 86,
-    "journal": "Journal of proteome research",
-    "pubDate": "2026-12-11",
-    "authors": [
-      "Boswell EL",
-      "Darrant E",
-      "Ramsbottom KA",
-      "Fan J",
-      "Perez-Riverol Y",
-      "Bowler-Barnett EH"
-    ],
-    "pmid": "43171518",
-    "doi": "10.1021/acs.jproteome.6c00764",
-    "why": "Toxoplasmosis is an infectious disease caused by the protozoan parasite Toxoplasma gondii, a model organism within the Apicomplexa phylum. Phosphorylation is the most prevalent post-translational modification (PTM) of proteins, regulating many of T. gondii's biological processes and enabling its survival and pathogenicity. Here, we generated a comprehensive meta-analysis of publicly accessible phospho-enriched mass spectrometry proteomics data sets to..."
-  },
-  {
-    "id": "pubmed-43171484",
-    "title": "Tracking and distinguishing slime mold solutions to traveling salesperson problem instances through synchronized amplification in the nonequilibrium steady state.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171484/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 195.8,
-    "score": 60,
-    "journal": "Science advances",
-    "pubDate": "2026-12-11",
-    "authors": [
-      "Bajpai S",
-      "Aono M",
-      "Kurian P"
-    ],
-    "pmid": "43171484",
-    "doi": "10.1126/sciadv.aeh5542",
-    "why": "The plasmodium of the true slime mold Physarum polycephalum-an ancient, unicellular, aneural organism-serves as a platform for studying the information-processing capacities of active matter. Previous experiments used Physarum's intricate morphological dynamics and photoavoidance in stellate chips to solve N-city traveling salesperson problems (TSPs) of up to eight cities, scaling linearly in time with TSP size. Optical feedback controlled by a modified..."
-  },
-  {
-    "id": "pubmed-43170534",
-    "title": "Host gut microbiome-malaria axis: emerging mechanisms and therapeutic horizons.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170534/",
-    "source": "PubMed",
-    "tag": "Plasmodium",
-    "topics": [
-      "Plasmodium"
-    ],
-    "type": "PubMed",
-    "editor": "NCBI",
-    "ageHours": 195.8,
-    "score": 58,
-    "journal": "mSphere",
-    "pubDate": "2026-12-11",
-    "authors": [
-      "Baidya A",
-      "Schmidt NW"
-    ],
-    "pmid": "43170534",
-    "doi": "10.1128/msphere.00284-26",
-    "why": "Malaria outcomes vary widely among infected individuals, and the factors underlying this variation remain incompletely understood. Growing evidence indicates that the gut microbiome is a powerful contributor to differences in malaria susceptibility and disease severity. In humans, gut bacterial composition before Plasmodium infection has been associated with subsequent febrile malaria and parasite burden, while microbiota-transfer studies in mice provide..."
-  },
-  {
     "id": "pubmed-43057277",
     "title": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
@@ -836,7 +871,7 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 723.8,
+    "ageHours": 747.5,
     "score": 56,
     "journal": "Lancet (London, England)",
     "pubDate": "2026-11-19",
@@ -863,8 +898,8 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 1227.8,
-    "score": 84,
+    "ageHours": 1251.5,
+    "score": 82,
     "journal": "European journal of microbiology & immunology",
     "pubDate": "2026-10-29",
     "authors": [
@@ -888,7 +923,7 @@ window.researchItems = [
     ],
     "type": "PubMed",
     "editor": "NCBI",
-    "ageHours": 2067.8,
+    "ageHours": 2091.5,
     "score": 54,
     "journal": "European journal of medicinal chemistry",
     "pubDate": "2026-09-24",
