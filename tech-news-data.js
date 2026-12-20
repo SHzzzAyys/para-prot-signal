@@ -1,5 +1,37 @@
-window.techNewsLastUpdated = "2026-12-19 05:35:44 +0000";
+window.techNewsLastUpdated = "2026-12-20 05:29:35 +0000";
 window.techNewsItems = [
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "pub_date": "2026-12-19",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "pub_date": "2026-12-19",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "The year AI got better, and the backlash got worse",
+    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+    "pub_date": "2026-12-19",
+    "source": "The Verge AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Our favorite Installer things of 2026",
+    "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+    "pub_date": "2026-12-19",
+    "source": "The Verge AI",
+    "category": "AI 产业"
+  },
   {
     "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
     "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
@@ -7,6 +39,214 @@ window.techNewsItems = [
     "pub_date": "2026-12-19",
     "source": "EE Times",
     "category": "半导体"
+  },
+  {
+    "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
+    "link": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
+    "description": "Raspberry Pi says it will close its flagship store in Cambridge before the year is out.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+    "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+    "description": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
+    "description": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOLED FHD panel with 540 Hz. With special color modes and a unique feature set, it’s ready to take on and serve the most skilled and hardcore gamers.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+    "description": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+    "description": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+    "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+    "description": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RTX 3080 inside.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
+    "link": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
+    "description": "After months of issues with an NZXT prebuilt, this Redditor got a replacement PC, only to run into more problems.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159",
+    "link": "https://www.tomshardware.com/3d-printing/save-up-to-39-percent-on-a-new-elegoo-3d-printer-before-the-holidays-starting-from-usd159-score-christmas-sale-discounts-on-top-resin-and-fdm-models-with-extra-savings-on-bundles-and-consumables",
+    "description": "Elegoo's Christmas sale means you can score savings of up to 39% on one of these filament and resin 3D printers before the holidays.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
+    "description": "A fan project based on Westwood's seminal RTS title Dune II has been released 24 years after the original laid the foundations for the RTS genre. It adds toggleable 3D graphics.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Upgrade to a Mini PC and save on space and power",
+    "link": "https://www.tomshardware.com/desktops/mini-pcs/upgrade-to-a-mini-pc-and-save-on-space-and-power-choose-from-acemagic-beelink-geekom-gmktec-and-minisforum",
+    "description": "Grab one of these great mini PC deals for the holidays and enhance your setup.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Give yourself the gift of an ad-free Tom's Hardware this holiday season",
+    "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/give-yourself-the-gift-of-an-ad-free-toms-hardware-this-holiday-season-unlock-access-to-bench-deeper-stories-and-much-more-with-a-premium-subscription",
+    "description": "Kick back with some of our most in-depth articles and an uninterrupted reading experience for the holidays; plus, we run through some highlights and every story we published this week.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "PBS station recovers 50 terabytes of 70-year-old TV archives after cloud provider went under",
+    "link": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+    "description": "Nine PBS has recovered its TV archive after suing Iron Mountain over data stranded when cloud vendor Open Source Storage shut down.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+    "description": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
+    "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+    "description": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham Asylum in their original glory, and it can boost the frame rates of PhysX titles even on Nvidia gaming PCs.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Scientists build edible 'noodle battery' powered by gastric fluids",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily",
+    "description": "The edible battery uses zinc and gold to store energy and connects to devices implanted in the gastrointestinal tract.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+    "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+    "description": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
+    "pub_date": "2026-12-19",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "System Integrators Begin Pushing 8 GB RAM And 4 GB GPUs In Sub-$1000 Pre-Built Gaming PCs, Throttling Performance Greatly",
+    "link": "https://wccftech.com/system-integrators-begin-pushing-8-gb-ram-and-4-gb-gpus-in-sub-1000-pre-built-gaming-pcs/",
+    "description": "Modern PCs haven't just gotten pricier, but they are getting nerfed drastically with lower-capacity RAM and GPUs. Best Buy Lists $849 CyberPowerPC Pre-Built PC for \"Gamer Master Gaming\", Featuring RX 9050 4 GB and 8 GB DDR4 RAM Popular system integrators are now taking some questionable shortcuts with their budget gaming desktops. While we continue to see budget pre-builts already crossing the $1000 mark, it's still possible to get a decent configuration at around this price tag, including an 8 ",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "A Broken HP Omen Max Warranty Refund Turned Into A Lucky RTX 5090-Powered Lenovo Legion Pro 7 Purchase That Cost The Buyer Just $975",
+    "link": "https://wccftech.com/hp-omen-max-refund-legion-pro-7/",
+    "description": "Lenovo’s Legion Pro 7i with the RTX 5090 configuration isn’t for the faint of heart, as this beast of a gaming laptop will set you back at least $4,399 from retailers like B&H. However, timing, warranty quirks, and a bit of luck helped one owner of a broken HP Omen Max to purchase the top-end machine, and what’s ridiculous about the entire story is that it only cost the customer less than $1,000 out of pocket to obtain what’s arguably everyone’s dream gaming laptop right about now. The chain of ",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "HP Unveils Next-Gen EliteBook X “Intel Core Ultra Series 4” & ZBook Ultra “AMD Ryzen AI 500” Laptops: Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March",
+    "link": "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/",
+    "description": "HP has unveiled its 2027 fleet of laptops, which will come in EliteBook & ZBook flavors, featuring Intel Core Ultra Series 4 & AMD Ryzen AI 500 chips. HP Lists Nova Lake-Powered EliteBook X Series With 70 and 85 TOPS NPU, Up To 64 GB 9600 MT/s Memory Right before CES 2027, HP is giving everyone a look at its \"Agentic PC\" portfolio for 2027, which includes a range of new products. The main highlights include the Intel-powered EliteBook X & AMD-powered ZBook family. Although the company did announ",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Corsair’s Updated Nautilus II RS Brackets Add Retention Springs To Every Screw To Curb The Excess Pressure Linked To Coolant Leaks",
+    "link": "https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets/",
+    "description": "The company has provided instructions for installing the updated mounting brackets for the new Nautilus II RS AIO coolers. Corsair Updates Nautilus II RS Mounting Brackets With Retention Springs, as Original Brackets Could Apply Excessive Pressure, Resulting in Coolant Leakage Nearly two weeks ago, several reports of coolant leakage affecting Corsair's new Nautilus II RS AIO coolers surfaced on forums like Reddit. In just two months, at least seven such reports appeared on Reddit alone, most of ",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
+    "link": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+    "description": "Meta appears to have reclaimed some ground from Chinese AI developers with the release of its latest open-weight AI model, Muse Glimmer 1.5, a highly capable 30-billion-parameter model designed to run locally on consumer hardware. Released under the permissive Apache 2.0 license, Muse Glimmer 1.5 outperforms Alibaba's recently released Qwen4-35B-A3B across numerous benchmarks while rivaling considerably larger AI models in agentic coding tasks. Meta's Muse Glimmer 1.5 Beats Qwen 4 While Using Si",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Open-Source Tool Claims To Reduce macOS Gaming Input Lag By 72%, Pushed Quake3e FPS From 120 To 2,094 On Older M4, Newer Titles Like Doom Also Tested",
+    "link": "https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent/",
+    "description": "One user noticed that, even on the most capable Apple Silicon hardware, macOS gaming has long suffered from a subtle sluggishness compared to Windows. To address this problem, the individual introduced an open-source project called “HedgehogWSI,” which aims to remove the sluggishness of a Mac, even if the game is running at the same framerate as Windows. The tool is currently available to download on GitHub. Developer notices that even if one frame was rendered in 1ms, the Apple SoC would have t",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS",
+    "link": "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/",
+    "description": "More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip. Far from simply bringing the critically acclaimed Nintendo platformer to PC, the project introduces a wealth of modern rendering technologies and quality-of-life improvements that arguably put many official remasters to shame. Originally unveiled on Reddit earlier this week, FaceShip leverages static recomp",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More",
+    "link": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/",
+    "description": "More than 16 years after the original release of Red Dead Redemption, a dedicated modder has finished giving Rockstar Games's critically acclaimed open-world Western an unofficial remaster. Dubbed Reality Redemption, the ambitious overhaul project has been in development for nearly three years and goes well beyond simply improving the game's visuals. In a post shared on Reddit, modder BadassBaboon announced that development on Reality Redemption is essentially complete, having pushed the game's ",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "God of War Laufey Is Estimated To Be The #1 Most Pre-Ordered PlayStation 5 Game Of 2027, Despite Vocal Online Criticism",
+    "link": "https://wccftech.com/god-of-war-laufey-1-most-pre-ordered-playstation-5-2027/",
+    "description": "According to Alinea Analytics, God of War Laufey, the next entry in the series by Santa Monica Studio launching on PlayStation 5 on May 20, 2027, is the most pre-ordered PS5 game launching next year, indicating that the series' popularity remains high, even without Kratos as the main protagonist. \"Next year’s big announced PlayStation Studios sequel, God of War Laufey, takes #1 with around $20M in pre-orders ahead of its May launch (delayed from February). This proves how bulletproof (arrowproof",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test",
+    "link": "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/",
+    "description": "Irrespective of how pricey GPUs have become, buying a secondhand flagship unit is always a gamble, especially when sellers know exactly which benchmarks buyers trust to make an easy sale. One prospective buyer recently shared a close call that shows how compute farms can disguise worn-out GPUs as clean secondhand hardware. He stated that he almost bit the bullet on a used RTX 4090, but taking a few extra minutes to look past standard stress tests saved him from an expensive mistake. The used RTX",
+    "pub_date": "2026-12-19",
+    "source": "Wccftech",
+    "category": "芯片/市场"
   },
   {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -54,6 +294,14 @@ window.techNewsItems = [
     "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
     "pub_date": "2026-12-18",
     "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Of course AI can’t make GTA VI",
+    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+    "pub_date": "2026-12-18",
+    "source": "The Verge AI",
     "category": "AI 产业"
   },
   {
@@ -413,510 +661,6 @@ window.techNewsItems = [
     "link": "https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again/",
     "description": "Windows 11's seemingly never-ending streak of problematic updates continues, with Microsoft now warning that some users may have to reinstall the operating system to get its latest security updates working again. The issue affects Windows 11 versions 24H2, 25H2, and even the latest 26H2 release. Windows 11's December Security Update Can Fail At 99% Installation, With Microsoft Recommending An OS Reinstallation If Automatic Repairs Fail As spotted by BleepingComputer, Microsoft has updated its Wi",
     "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "PlayStation 6 Ray Tracing Could Get a Major Boost From New Sony Patent for Game-Specific Denoisers That Further Build On Its NVIDIA DLSS Ray Reconstruction Rival",
-    "link": "https://wccftech.com/playstation-6-ray-tracing-boost-sony-patent-game-specific-denoisers-dlss-ray-reconstruction-equivalent/",
-    "description": "With the PlayStation 6 expected to push ray tracing much harder than current-generation hardware, Sony is continuing to explore ways to keep image quality clean with minimal performance impact. Just a week after publishing a filing for a general-purpose NVIDIA DLSS Ray Reconstruction equivalent, the Japanese company has published a second patent focused on game-specific AI denoisers that could take the technology a step further. \"Methods, systems, and apparatus for provisioning application-speci",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "GIGABYTE Teases Z990 AERO Wood Motherboard, Featuring Wood Accents And Triple 8-pin EPS Connectors",
-    "link": "https://wccftech.com/gigabyte-teases-z990-aero-wood-motherboard/",
-    "description": "GIGABYTE is set to release the AERO Wood Z990 motherboard model soon, which it will first showcase at the CES event. GIGABYTE Shows Off Z990 AERO Wood Motherboard for Intel Core Ultra 4000 Series Processors, Featuring EZ DIY-Friendly Design This is the first time GIGABYTE has prepared an AERO Wood edition for Intel processors. The company recently teased its upcoming Intel Z990 AERO Wood motherboard from its AORUS Japan account, which reveals the motherboard design from different angles. The mot",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "NVIDIA Releases RTX Mega Geometry Forest Demo With 60 Million Animated Plants, Running At Over 60 FPS On An RTX 4090 With Just 6 GB Of VRAM",
-    "link": "https://wccftech.com/nvidia-releases-rtx-mega-geometry-forest-demo-with-60-million-animated-plants-running-at-over-60-fps-on-an-rtx-4090-with-just-6-gb-of-vram/",
-    "description": "NVIDIA has released an impressive new open-source forest path tracing tech demo showcasing the capabilities of its RTX Mega Geometry technology, which is also making its way into CD Projekt RED's highly anticipated open-world RPG, The Witcher 4. Available in both Vulkan and DirectX 12 flavors, the demo showcases a sprawling 25-square-kilometer forest populated by over 60 million independently wind-animated plants, rendered with fully dynamic path-traced lighting in real time. NVIDIA's RTX Mega G",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "UC Berkeley Develops FreeToken, An Open-Source MoE System Capable Of Fitting A 753B Frontier Model Onto A Single Workstation GPU; “No Quantization Tricks” Made",
-    "link": "https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu/",
-    "description": "Researchers hailing from UC Berkeley have introduced an AI serving system that promises to not just eliminate the need for those insanely expensive $300,000 server racks, but they also don’t incorporate any “quantization tricks that lobotomize the model.” That system is called FreeToken, and it utilizes an open-source Mixture-of-Experts (MoE) designed to fit a massive 753B-parameter frontier model onto a single workstation GPU without relying on any destructive techniques. FreeToken also enables",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Nintendo Patent Targets Switch 2’s Storage Squeeze, Aiming to Fit More Games on 64 GB Cartridges and 256 GB Internal Storage",
-    "link": "https://wccftech.com/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage/",
-    "description": "The Nintendo Switch 2's biggest pain point remains its storage issues, with game sizes ballooning and only 64 GB cartridges, which force most developers to use the controversial Game-Key Cards for physical releases. However, the Japanese company is exploring ways to ease these storage limits, as it published a patent on December 17 for a new AI-powered lossless file compression technology. \"A low-precision quantization method quantizes parameters of these neural networks to integer power-of-2 va",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "GPU Shipments In China Decline By 56% Year-On-Year, With More Drops Expected In The Coming Months",
-    "link": "https://wccftech.com/gpu-shipments-in-china-decline-by-56-year-on-year/",
-    "description": "The vendors could face inventory losses if purchasing costs remain elevated while consumer demand continues to weaken. China Graphics Card Shipments Plunge 56% Year-Over-Year in November, as Manufacturers Struggle to Maintain Shipment Volumes Due to Weak Demand The GPU market is weakening, thanks to the soaring component prices, which resulted in massive GPU price hikes this year. It's clear that with prices reaching new highs, more and more consumers are reluctant to upgrade to newer GPUs, part",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Samsung’s Rumored 2028 Memory Roadmap Could Rewrite AI Chip Design, With Its Custom HBM Potentially Delivering Up To 8x Faster Performance Than HBM4E",
-    "link": "https://wccftech.com/samsung-custom-zhbm-8x-faster-hbm4e/",
-    "description": "A major architectural shift in how AI accelerators integrate compute silicon with High-Bandwidth Memory could be introduced by Samsung in the near future, according to the latest rumor. Based on the latest claims, the Korean giant is developing two next-generation technologies, HBM5 and a custom vertical solution dubbed zHBM, both of which are expected to rely on Hybrid Bonding and taller stacking heights to break past conventional packaging limits. Samsung’s zHBM technology foregoes traditional",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Huawei’s Massive Ascend AI Accelerator Rollout In China Hits A Wall As It Reportedly Turns To LPDDR5 & Older HBM2 Memory To Combat Supply Crunch",
-    "link": "https://wccftech.com/huawei-ascend-ai-accelerator-rollout-lpddr5-hbm2-supply-crunch/",
-    "description": "Huawei might have to double its Ascend AI accelerator shipments to more than 2 million units in 2027, and a truckload of profits has run directly into a severe high-bandwidth memory bottleneck, reportedly forcing the company to warn clients that upcoming products may have to fall back on older HBM2, HBM2E, or even LPDDR5 memory. While the move to ship over 2 million chips was provided to suppliers as planning guidance rather than a firm delivery forecast, it is certainly an uphill task for the c",
-    "pub_date": "2026-12-18",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "description": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "description": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Small pipes could be a big business — if Autofac can automate it",
-    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-    "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "description": "The same model powering Muse's voice interactions is now available to developers.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "description": "Claude can also now live translate a conversation with another person.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "description": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-    "pub_date": "2026-12-17",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-    "pub_date": "2026-12-17",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-    "pub_date": "2026-12-17",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-    "pub_date": "2026-12-17",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "description": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-    "pub_date": "2026-12-17",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-    "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-    "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-    "pub_date": "2026-12-17",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "High-NA EUV: Up In Stitches",
-    "link": "https://semiengineering.com/high-na-euv-up-in-stitches/",
-    "description": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appeared first on Semiconductor Engineering.",
-    "pub_date": "2026-12-17",
-    "source": "SemiEngineering",
-    "category": "半导体"
-  },
-  {
-    "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-    "link": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
-    "description": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y appeared first on Semiconductor Engineering.",
-    "pub_date": "2026-12-17",
-    "source": "SemiEngineering",
-    "category": "半导体"
-  },
-  {
-    "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-    "link": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-    "description": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering.",
-    "pub_date": "2026-12-17",
-    "source": "SemiEngineering",
-    "category": "半导体"
-  },
-  {
-    "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-    "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-    "description": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times.",
-    "pub_date": "2026-12-17",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-    "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-    "description": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times.",
-    "pub_date": "2026-12-17",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "De-Risk Electronics Design with Material Characterization",
-    "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-    "description": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed material selection Verify in-application durability under stress and strain Ensure adequate thermal stability and thermal management Whether you’re […] The post De-Risk Electronics Design with Material Chara",
-    "pub_date": "2026-12-17",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-    "link": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-    "description": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor Engineering appeared first on EE Times.",
-    "pub_date": "2026-12-17",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
-    "link": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
-    "description": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest technologies at CES 2027, January 6-9 in Las Vegas, Nevada. At SP3404, Level 3, Venetian Expo, BIWIN will place the spotlight on its enterprise portfolio, […] The post BIWIN to Show AI Memory and High-Density Storage at CES 2027 appeared first on EE Times.",
-    "pub_date": "2026-12-17",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
-    "link": "https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
-    "description": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades. The post ASI Powering Implantable Medical Devices with Ultra-low-power ASICs appeared first on EE Times.",
-    "pub_date": "2026-12-17",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
-    "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-    "description": "He also partially put the blame of export control failures to other members of the Trump administration.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Consumer external SSD prices plunge by up to 60% in Japan",
-    "link": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-    "description": "Buffalo's price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cuts outside of Japan may be comparatively mild, but in any case, this is a good sign that consumer SSD pricing will fall sooner than previously expected.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Micron announces $25 billion HBM packaging facility in New York state",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
-    "description": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, New York.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
-    "description": "LG's UltraGear 45GX950C features a Tandem OLED panel with a 5K2K resolution and 165 Hz refresh rate",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion",
-    "link": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
-    "description": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time in November. Console and accessory sales also increased year-over-year, though the Nintendo Switch 2 maintained its title as the best-selling console of 2026.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027",
-    "link": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
-    "description": "Broadcom and TOPPAN’s AST joint venture reportedly plans a glass substrate pilot line in Singapore, targeting operation in 2027.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Grab a 2TB SSD from MSI for 14 cents per GB right now, saving $160",
-    "link": "https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99",
-    "description": "There's a $160 saving on a 2TB MSI Spatium M560 SSD to be had right now, $60 cheaper than any other Gen 5 drive and down to $279.99 right now.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
-    "link": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
-    "description": "A former Samsung and CXMT employee was sentenced to eight years in prison yesterday for handing over a CXMT organizational chart and employee names to South Korean intelligence.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
-    "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
-    "description": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
-    "link": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
-    "description": "The free utility adds CUDA-based frame interpolation alongside NVIDIA's Video Effects SDK for both local and browser playback.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-    "description": "The theft has been going on for months and even involved employees working directly on the production line.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
-    "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
-    "description": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this time, and packing 32GB of soldered LPDDR5-7500 RAM. It offers nostalgic looks for retro fans, plus quiet and capable performance.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
-    "link": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
-    "description": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
-    "link": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
-    "description": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it into a budget gaming graphics card.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
-    "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
-    "description": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
-    "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
-    "description": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
-    "description": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Chinese state media claims Trump is open to expanding chip exports",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
-    "description": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
-    "link": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-    "description": "38% three-month drop in 32 GB DDR5 RDIMM spot pricing may be the harbinger of a market correction — yet contract prices remain stubbornly high",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
-    "link": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
-    "description": "Sources say the several Commerce officials have been frustrated by inaction within the department's leadership.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "PC modder gives father's old 2003 Alienware Predator a custom watercooling loop and Ryzen 5800X3D update",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/modder-gives-a-2003-alienware-predator-1-custom-loop-cooling-and-a-ryzen-5800x3d-update-and-alienware-itself-approves",
-    "description": "The Alienware Predator gets a new lease on life with components it could never even dream of.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/unbeatable-usd107-viewsonic-vx2726-gaming-monitor-has-a-240hz-refresh-rate-and-premium-level-video-processing-a-27-inch-ips-display-for-less-than-a-premium-gaming-mouse",
-    "description": "This brand-new high-refresh-rate monitor is only $107. The ViewSonic VX2726 is tremendous bang for your buck.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd",
-    "description": "There's a $450 saving to be had each on two iBuyPower gaming machines with an RTX 5060 Ti 16GB and AMD Ryzen 7 7800X3D, along with 1TB SSD, starting from $1,849.99.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
-    "description": "TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Ancient board game Go resurrected as online quantum computer-powered experience",
-    "link": "https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era",
-    "description": "A quantum computer-powered version of the ancient boardgame Go went online today. Its maker, Moth, hopes to replicate how Google DeepMind’s AlphaGo helped usher AI into the mainstream a decade ago.",
-    "pub_date": "2026-12-17",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "ZOTAC Rejects RTX 4070 Ti SUPER RMA Over Normal PCIe Contact Wear, Allegedly Closes Case Without Electrical Testing Or Proving Any Kind Of Hardware Failure",
-    "link": "https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear/",
-    "description": "Being denied a GPU warranty has got to be one of the most heartbreaking experiences for a PC builder, but it’s also no surprise if the same customers take their rant online when companies don’t perform adequate due diligence when a graphics card has been sent in for warranty service. One RTX 4070 Ti SUPER owner claims that ZOTAC allegedly rejected an RMA claim for the dead GPU due to what the user describes as normal PCIe contact wear. Sadly, ZOTAC closed the case without even performing the req",
-    "pub_date": "2026-12-17",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Treasury Secretary Scott Bessent Says Trump Has Drawn “A Very Hard Line” At NVIDIA’s H200 For China, But Rules Could Change As Chips Evolve",
-    "link": "https://wccftech.com/treasury-secretary-scott-bessent-says-trump-has-drawn-a-very-hard-line-at-nvidias-h200-for-china-but-rules-could-change-as-chips-evolve/",
-    "description": "US Treasury Secretary Scott Bessent shared earlier today that while NVIDIA is restricted from selling artificial intelligence chips more advanced than the H200 to China right now, the rules could change in the future. Export control restrictions on NVIDIA have removed billions of dollars in estimates from the firm's future revenue, and Bessent insisted that America will continue to retain exclusive access to the latest AI chips when it comes to China. President Trump Has Drawn A \"Hard Line\" At T",
-    "pub_date": "2026-12-17",
     "source": "Wccftech",
     "category": "芯片/市场"
   }
