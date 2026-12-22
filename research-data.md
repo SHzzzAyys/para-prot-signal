@@ -1,23 +1,30 @@
-# PubMed Research Feed — 2026-12-21 03:50:53 +0000
+# PubMed Research Feed — 2026-12-22 05:25:57 +0000
 
-共 **37** 篇文章（Plasmodium 25 · Toxoplasma 10 · Malaria parasite 9）
+共 **35** 篇文章（Plasmodium 25 · Malaria parasite 10 · Toxoplasma 9）
 
 ---
+
+## 2026-12-21
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Mass Drug Administration and Serology Integrated With Reactive Case Detection for Vivax Malaria Elimination in Cambodia: Protocol for an Observational Feasibility Study.](https://pubmed.ncbi.nlm.nih.gov/43222609/) | JMIR research protocols | Plasmodium · Malaria parasite | [10.2196/93727](https://doi.org/10.2196/93727) |
+| 2 | [A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model.](https://pubmed.ncbi.nlm.nih.gov/43219292/) | The Journal of infectious diseases | Plasmodium · Malaria parasite | [10.1093/infdis/jiag537](https://doi.org/10.1093/infdis/jiag537) |
 
 ## 2026-12-19
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Novel host-directed strategies to mitigate malaria-induced pathogenesis: Therapeutic perspectives on the antioxidant and gut microbiota.](https://pubmed.ncbi.nlm.nih.gov/43216708/) | Parasitology international | Plasmodium | [10.1016/j.parint.2026.103437](https://doi.org/10.1016/j.parint.2026.103437) |
-| 2 | [Mechanisms of Antimalarial Drug Resistance in Iran and Around the World: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43216665/) | Microbial pathogenesis | Plasmodium | [10.1016/j.micpath.2026.108975](https://doi.org/10.1016/j.micpath.2026.108975) |
+| 2 | [Mechanisms of antimalarial drug resistance in Iran and around the world: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43216665/) | Microbial pathogenesis | Plasmodium | [10.1016/j.micpath.2026.108975](https://doi.org/10.1016/j.micpath.2026.108975) |
 
 ## 2026-12-18
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Comprehensive analysis of the susceptibility of non-archetypal Brazilian strains of Toxoplasma gondii to sulfadiazine and pyrimethamine.](https://pubmed.ncbi.nlm.nih.gov/43211746/) | Microbial pathogenesis | Toxoplasma | [10.1016/j.micpath.2026.108962](https://doi.org/10.1016/j.micpath.2026.108962) |
-| 2 | [PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa.](https://pubmed.ncbi.nlm.nih.gov/43212311/) | Communications medicine | Plasmodium · Malaria parasite | [10.1038/s43856-026-02024-4](https://doi.org/10.1038/s43856-026-02024-4) |
-| 3 | [Attenuated toxoplasma gondii ΔMIC3ΔMIC1 enhances the antitumor efficacy of anti-PD-1 immunotherapy in colorectal cancer.](https://pubmed.ncbi.nlm.nih.gov/43211281/) | International immunopharmacology | Toxoplasma | [10.1016/j.intimp.2026.117814](https://doi.org/10.1016/j.intimp.2026.117814) |
+| 2 | [Attenuated toxoplasma gondii ΔMIC3ΔMIC1 enhances the antitumor efficacy of anti-PD-1 immunotherapy in colorectal cancer.](https://pubmed.ncbi.nlm.nih.gov/43211281/) | International immunopharmacology | Toxoplasma | [10.1016/j.intimp.2026.117814](https://doi.org/10.1016/j.intimp.2026.117814) |
+| 3 | [PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa.](https://pubmed.ncbi.nlm.nih.gov/43212311/) | Communications medicine | Plasmodium · Malaria parasite | [10.1038/s43856-026-02024-4](https://doi.org/10.1038/s43856-026-02024-4) |
 | 4 | [Streamlining large-scale high-resolution electron tomography with VolWeaver.](https://pubmed.ncbi.nlm.nih.gov/43209850/) | Journal of microscopy | Plasmodium · Malaria parasite | [10.1111/jmi.70223](https://doi.org/10.1111/jmi.70223) |
 | 5 | [Molecular docking, dynamics simulations, and in vitro anti-malarial activity of oleamide against Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/43211709/) | Acta tropica | Plasmodium | [10.1016/j.actatropica.2026.108451](https://doi.org/10.1016/j.actatropica.2026.108451) |
 
@@ -26,8 +33,8 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Mesenchymal stem cell-based products for parasitic diseases: a concise review of preclinical and clinical evidence.](https://pubmed.ncbi.nlm.nih.gov/43205537/) | Biochimie | Toxoplasma · Plasmodium | [10.1016/j.biochi.2026.12.013](https://doi.org/10.1016/j.biochi.2026.12.013) |
-| 2 | [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.](https://pubmed.ncbi.nlm.nih.gov/43204538/) | PloS one | Plasmodium · Malaria parasite | [10.1371/journal.pone.0364455](https://doi.org/10.1371/journal.pone.0364455) |
-| 3 | [A Clickable Probe Derived from a Mitochondrion-Targeted Iron Chelator with Antiparasitic Activity.](https://pubmed.ncbi.nlm.nih.gov/43200200/) | ACS chemical biology | Toxoplasma | [10.1021/acschembio.6c00823](https://doi.org/10.1021/acschembio.6c00823) |
+| 2 | [A Clickable Probe Derived from a Mitochondrion-Targeted Iron Chelator with Antiparasitic Activity.](https://pubmed.ncbi.nlm.nih.gov/43200200/) | ACS chemical biology | Toxoplasma | [10.1021/acschembio.6c00823](https://doi.org/10.1021/acschembio.6c00823) |
+| 3 | [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.](https://pubmed.ncbi.nlm.nih.gov/43204538/) | PloS one | Plasmodium · Malaria parasite | [10.1371/journal.pone.0364455](https://doi.org/10.1371/journal.pone.0364455) |
 | 4 | [Leucocyte Composition is Associated With Joint Anaemia and Thrombocytopenia States in Childhood Plasmodium falciparum Malaria: A Compositional Analysis.](https://pubmed.ncbi.nlm.nih.gov/43208626/) | Interdisciplinary perspectives on infectious diseases | Plasmodium | [10.1155/ipid/1792263](https://doi.org/10.1155/ipid/1792263) |
 | 5 | [Susceptibility and disease progression in Calomys callosus: a robust rodent model for investigating malaria-related anemia.](https://pubmed.ncbi.nlm.nih.gov/43207115/) | Laboratory animal research | Plasmodium | [10.1186/s42826-026-00303-8](https://doi.org/10.1186/s42826-026-00303-8) |
 | 6 | [Plasmodium vivax serological testing and treatment: a pair-matched cluster-randomised trial in Ethiopia and Madagascar (PvSTATEM)-protocol.](https://pubmed.ncbi.nlm.nih.gov/43205955/) | BMJ open | Plasmodium | [10.1136/bmjopen-2026-125403](https://doi.org/10.1136/bmjopen-2026-125403) |
@@ -40,8 +47,8 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.](https://pubmed.ncbi.nlm.nih.gov/43198728/) | Acta tropica | Plasmodium · Malaria parasite | [10.1016/j.actatropica.2026.108450](https://doi.org/10.1016/j.actatropica.2026.108450) |
-| 2 | [Clinical profile, etiology, and treatment response of neuroretinitis.](https://pubmed.ncbi.nlm.nih.gov/43202828/) | Indian journal of ophthalmology | Toxoplasma | [10.4103/IJO.IJO_2835_25](https://doi.org/10.4103/IJO.IJO_2835_25) |
+| 1 | [Clinical profile, etiology, and treatment response of neuroretinitis.](https://pubmed.ncbi.nlm.nih.gov/43202828/) | Indian journal of ophthalmology | Toxoplasma | [10.4103/IJO.IJO_2835_25](https://doi.org/10.4103/IJO.IJO_2835_25) |
+| 2 | [Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.](https://pubmed.ncbi.nlm.nih.gov/43198728/) | Acta tropica | Plasmodium · Malaria parasite | [10.1016/j.actatropica.2026.108450](https://doi.org/10.1016/j.actatropica.2026.108450) |
 | 3 | [Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.](https://pubmed.ncbi.nlm.nih.gov/43194530/) | ACS infectious diseases | Plasmodium · Malaria parasite | [10.1021/acsinfecdis.6c00704](https://doi.org/10.1021/acsinfecdis.6c00704) |
 | 4 | [In-life Chemical Inactivation of Plasmodium Parasites by Cabamiquine Induces Long-Lasting Immune Protection.](https://pubmed.ncbi.nlm.nih.gov/42579294/) | The Journal of infectious diseases | Malaria parasite | [10.1093/infdis/jiag402](https://doi.org/10.1093/infdis/jiag402) |
 | 5 | [Widespread Variants of the Highly Polymorphic Plasmodium falciparum Vaccine Candidate Antigen MSP2 Across Sub-Saharan Africa.](https://pubmed.ncbi.nlm.nih.gov/42484022/) | The Journal of infectious diseases | Malaria parasite | [10.1093/infdis/jiag377](https://doi.org/10.1093/infdis/jiag377) |
@@ -56,23 +63,23 @@
 | 3 | [Frequent occurrence of Neospora sp. with no evidence of Toxoplasma gondii or Sarcocystis neurona infection in sampled pinnipeds from southern Brazil.](https://pubmed.ncbi.nlm.nih.gov/43187822/) | Veterinary research communications | Toxoplasma | [10.1007/s11259-026-11672-9](https://doi.org/10.1007/s11259-026-11672-9) |
 | 4 | [Performance of the SD Biosensor STANDARD™ G6PD Test for Point-Of-Care Hemoglobin Measurement in Radical Cure Decision Making: A Multi-Site Study in Ethiopia.](https://pubmed.ncbi.nlm.nih.gov/43192090/) | The American journal of tropical medicine and hygiene | Plasmodium | [10.4269/ajtmh.26-0434](https://doi.org/10.4269/ajtmh.26-0434) |
 
-## 2026-12-14
+## 2026-12-03
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Malaria signals from the Mindray BC-720 haematology analyser in a hospital laboratory in Papua Barat, Indonesia.](https://pubmed.ncbi.nlm.nih.gov/43214407/) | MalariaWorld journal | Plasmodium | [10.5281/zenodo.25188069](https://doi.org/10.5281/zenodo.25188069) |
-| 2 | [Hypobaric hypoxia altered the development of toxoplasmosis in the BALB/c mouse model.](https://pubmed.ncbi.nlm.nih.gov/43205096/) | Veterinary parasitology | Toxoplasma | [10.1016/j.vetpar.2026.111018](https://doi.org/10.1016/j.vetpar.2026.111018) |
-| 3 | [Severe Malaria Following Lifesaving Transfusion in Patients With Sickle Cell Disease and Unrecognized Plasmodium falciparum Infection.](https://pubmed.ncbi.nlm.nih.gov/43187055/) | American journal of hematology | Plasmodium | [10.1002/ajh.70566](https://doi.org/10.1002/ajh.70566) |
-| 4 | [Evaluating the growth inhibitory potential of Artemisinin against Trypanosoma evansi in HMI-9 culture system.](https://pubmed.ncbi.nlm.nih.gov/43184818/) | Tropical animal health and production | Plasmodium | [10.1007/s11250-026-05538-0](https://doi.org/10.1007/s11250-026-05538-0) |
-| 5 | [Prevalence and risk factors of gametocyte carriage among asymptomatic Plasmodium falciparum-infected individuals in Songwe Region, Tanzania.](https://pubmed.ncbi.nlm.nih.gov/43182155/) | Parasites, hosts and diseases | Plasmodium | [10.3347/PHD.26055](https://doi.org/10.3347/PHD.26055) |
+| 1 | [Gut microbiota remodeling is associated with neuro-inflammation and cerebral malaria severity.](https://pubmed.ncbi.nlm.nih.gov/43169016/) | iScience | Plasmodium | [10.1016/j.isci.2026.118332](https://doi.org/10.1016/j.isci.2026.118332) |
 
-## 2026-12-13
+## 2026-11-21
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Beyond parasite clearance: host-directed therapies.](https://pubmed.ncbi.nlm.nih.gov/43180986/) | Future microbiology | Plasmodium · Malaria parasite | [10.1080/17460913.2026.2777093](https://doi.org/10.1080/17460913.2026.2777093) |
-| 2 | [A decade of longitudinal genomic surveillance of Plasmodium vivax at the China-Myanmar border.](https://pubmed.ncbi.nlm.nih.gov/43181336/) | The Journal of infection | Plasmodium | [10.1016/j.jinf.2026.106913](https://doi.org/10.1016/j.jinf.2026.106913) |
-| 3 | [Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.](https://pubmed.ncbi.nlm.nih.gov/43181264/) | Lancet (London, England) | Plasmodium | [10.1016/S0140-6736(26)02410-4](https://doi.org/10.1016/S0140-6736(26)02410-4) |
+| 1 | [Discovery of Plasmodium falciparum SR12 as a GOLD-domain seven transmembrane protein regulating GPCR trafficking in mammalian cells.](https://pubmed.ncbi.nlm.nih.gov/43115854/) | iScience | Plasmodium | [10.1016/j.isci.2026.118302](https://doi.org/10.1016/j.isci.2026.118302) |
+
+## 2026-11-14
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Metabolic profiling of brain and cerebrospinal fluid in cerebral malaria.](https://pubmed.ncbi.nlm.nih.gov/43066088/) | iScience | Plasmodium | [10.1016/j.isci.2026.118198](https://doi.org/10.1016/j.isci.2026.118198) |
 
 ## 2026-10-29
 
@@ -84,4 +91,10 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Circular RNA vaccines encoding Pvs25 induce antibodies that block Plasmodium vivax transmission.](https://pubmed.ncbi.nlm.nih.gov/42849225/) | Vaccine | Malaria parasite | [10.1016/j.vaccine.2026.129221](https://doi.org/10.1016/j.vaccine.2026.129221) |
+| 1 | [Circular RNA vaccines encoding Pvs25 induce antibodies that block Plasmodium vivax transmission.](https://pubmed.ncbi.nlm.nih.gov/42849225/) | Vaccine | Plasmodium · Malaria parasite | [10.1016/j.vaccine.2026.129221](https://doi.org/10.1016/j.vaccine.2026.129221) |
+
+## 2026-09-28
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Self-supervised missing-wedge correction enables accurate cellular morphology and volume reconstruction in soft X-ray tomography.](https://pubmed.ncbi.nlm.nih.gov/42805181/) | Cell reports methods | Plasmodium | [10.1016/j.crmeth.2026.101610](https://doi.org/10.1016/j.crmeth.2026.101610) |
