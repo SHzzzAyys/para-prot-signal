@@ -1,6 +1,6 @@
-# PubMed Research Feed — 2026-12-25 04:31:02 +0000
+# PubMed Research Feed — 2026-12-26 04:29:01 +0000
 
-共 **42** 篇文章（Toxoplasma 14 · Plasmodium 25 · Malaria parasite 9）
+共 **39** 篇文章（Toxoplasma 12 · Plasmodium 25 · Malaria parasite 8）
 
 ---
 
@@ -9,13 +9,14 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Upstream AUGs tune translation efficiency in Toxoplasma.](https://pubmed.ncbi.nlm.nih.gov/43240561/) | Molecular cell | Toxoplasma | [10.1016/j.molcel.2026.12.005](https://doi.org/10.1016/j.molcel.2026.12.005) |
-| 2 | [Dual-Site Binding of an Aminoacyl-Adenylate Mimetic Inhibits Plasmodium falciparum Lysyl-tRNA Synthetase.](https://pubmed.ncbi.nlm.nih.gov/43240631/) | The Journal of biological chemistry | Plasmodium | [10.1016/j.jbc.2026.113889](https://doi.org/10.1016/j.jbc.2026.113889) |
+| 2 | [mRNA vaccination enhances functional antibody responses and engages additional protective epitopes on PfRH5.](https://pubmed.ncbi.nlm.nih.gov/43241600/) | Cell reports | Plasmodium | [10.1016/j.celrep.2026.118529](https://doi.org/10.1016/j.celrep.2026.118529) |
 | 3 | [Asymmetric organocatalytic entry to phenylbutenoid dimers and discovery of their antiparastitc activity to Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43237232/) | Organic & biomolecular chemistry | Toxoplasma | [10.1039/d6ob01746k](https://doi.org/10.1039/d6ob01746k) |
-| 4 | [Anti-Leukemic Effects of Toxoplasma gondii Tachyzoites and Hydatid Cyst Fluid on THP-1 Cells: Induction of Apoptosis, Autophagy, and Immune Checkpoint Modulation.](https://pubmed.ncbi.nlm.nih.gov/43234959/) | Acta parasitologica | Toxoplasma | [10.1007/s11686-026-01467-y](https://doi.org/10.1007/s11686-026-01467-y) |
-| 5 | [CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution.](https://pubmed.ncbi.nlm.nih.gov/43240066/) | Bioinformatics (Oxford, England) | Plasmodium | [10.1093/bioinformatics/btag955](https://doi.org/10.1093/bioinformatics/btag955) |
-| 6 | [Protocol for IgG antibody measurements against Plasmodium vivax serological exposure markers using a Luminex assay.](https://pubmed.ncbi.nlm.nih.gov/43239794/) | STAR protocols | Plasmodium | [10.1016/j.xpro.2026.105078](https://doi.org/10.1016/j.xpro.2026.105078) |
-| 7 | [A High-Throughput Assay to Measure Antibodies That Inhibit Plasmodium falciparum-Infected Erythrocyte Binding to Endothelial Protein C Receptor.](https://pubmed.ncbi.nlm.nih.gov/43237558/) | The Journal of infectious diseases | Plasmodium | [10.1093/infdis/jiag596](https://doi.org/10.1093/infdis/jiag596) |
-| 8 | [Effect of Biosynthesized Silver Chloride Nanoparticles Derived from Calotropis procera Leaf Extract on Plasmodium berghei-Induced Splenic Injury in Mice.](https://pubmed.ncbi.nlm.nih.gov/43234981/) | Acta parasitologica | Plasmodium | [10.1007/s11686-026-01466-z](https://doi.org/10.1007/s11686-026-01466-z) |
+| 4 | [Dual-Site Binding of an Aminoacyl-Adenylate Mimetic Inhibits Plasmodium falciparum Lysyl-tRNA Synthetase.](https://pubmed.ncbi.nlm.nih.gov/43240631/) | The Journal of biological chemistry | Plasmodium | [10.1016/j.jbc.2026.113889](https://doi.org/10.1016/j.jbc.2026.113889) |
+| 5 | [Anti-Leukemic Effects of Toxoplasma gondii Tachyzoites and Hydatid Cyst Fluid on THP-1 Cells: Induction of Apoptosis, Autophagy, and Immune Checkpoint Modulation.](https://pubmed.ncbi.nlm.nih.gov/43234959/) | Acta parasitologica | Toxoplasma | [10.1007/s11686-026-01467-y](https://doi.org/10.1007/s11686-026-01467-y) |
+| 6 | [CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution.](https://pubmed.ncbi.nlm.nih.gov/43240066/) | Bioinformatics (Oxford, England) | Plasmodium | [10.1093/bioinformatics/btag955](https://doi.org/10.1093/bioinformatics/btag955) |
+| 7 | [Protocol for IgG antibody measurements against Plasmodium vivax serological exposure markers using a Luminex assay.](https://pubmed.ncbi.nlm.nih.gov/43239794/) | STAR protocols | Plasmodium | [10.1016/j.xpro.2026.105078](https://doi.org/10.1016/j.xpro.2026.105078) |
+| 8 | [A High-Throughput Assay to Measure Antibodies That Inhibit Plasmodium falciparum-Infected Erythrocyte Binding to Endothelial Protein C Receptor.](https://pubmed.ncbi.nlm.nih.gov/43237558/) | The Journal of infectious diseases | Plasmodium | [10.1093/infdis/jiag596](https://doi.org/10.1093/infdis/jiag596) |
+| 9 | [Effect of Biosynthesized Silver Chloride Nanoparticles Derived from Calotropis procera Leaf Extract on Plasmodium berghei-Induced Splenic Injury in Mice.](https://pubmed.ncbi.nlm.nih.gov/43234981/) | Acta parasitologica | Plasmodium | [10.1007/s11686-026-01466-z](https://doi.org/10.1007/s11686-026-01466-z) |
 
 ## 2026-12-23
 
@@ -67,17 +68,23 @@
 | 4 | [Attenuated toxoplasma gondii ΔMIC3ΔMIC1 enhances the antitumor efficacy of anti-PD-1 immunotherapy in colorectal cancer.](https://pubmed.ncbi.nlm.nih.gov/43211281/) | International immunopharmacology | Toxoplasma | [10.1016/j.intimp.2026.117814](https://doi.org/10.1016/j.intimp.2026.117814) |
 | 5 | [Molecular docking, dynamics simulations, and in vitro anti-malarial activity of oleamide against Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/43211709/) | Acta tropica | Plasmodium | [10.1016/j.actatropica.2026.108451](https://doi.org/10.1016/j.actatropica.2026.108451) |
 
-## 2026-12-17
+## 2026-12-03
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.](https://pubmed.ncbi.nlm.nih.gov/43204538/) | PloS one | Malaria parasite | [10.1371/journal.pone.0364455](https://doi.org/10.1371/journal.pone.0364455) |
-| 2 | [Mesenchymal stem cell-based products for parasitic diseases: a concise review of preclinical and clinical evidence.](https://pubmed.ncbi.nlm.nih.gov/43205537/) | Biochimie | Toxoplasma | [10.1016/j.biochi.2026.12.013](https://doi.org/10.1016/j.biochi.2026.12.013) |
-| 3 | [A Clickable Probe Derived from a Mitochondrion-Targeted Iron Chelator with Antiparasitic Activity.](https://pubmed.ncbi.nlm.nih.gov/43200200/) | ACS chemical biology | Toxoplasma | [10.1021/acschembio.6c00823](https://doi.org/10.1021/acschembio.6c00823) |
-| 4 | [Spatiotemporal transcriptomic niches of complement pathway and serine protease inhibitor activation in aging and infection.](https://pubmed.ncbi.nlm.nih.gov/43224467/) | Genome biology | Plasmodium | [10.1186/s13059-026-04385-4](https://doi.org/10.1186/s13059-026-04385-4) |
-| 5 | [Leucocyte Composition is Associated With Joint Anaemia and Thrombocytopenia States in Childhood Plasmodium falciparum Malaria: A Compositional Analysis.](https://pubmed.ncbi.nlm.nih.gov/43208626/) | Interdisciplinary perspectives on infectious diseases | Plasmodium | [10.1155/ipid/1792263](https://doi.org/10.1155/ipid/1792263) |
-| 6 | [Susceptibility and disease progression in Calomys callosus: a robust rodent model for investigating malaria-related anemia.](https://pubmed.ncbi.nlm.nih.gov/43207115/) | Laboratory animal research | Plasmodium | [10.1186/s42826-026-00303-8](https://doi.org/10.1186/s42826-026-00303-8) |
-| 7 | [Plasmodium vivax serological testing and treatment: a pair-matched cluster-randomised trial in Ethiopia and Madagascar (PvSTATEM)-protocol.](https://pubmed.ncbi.nlm.nih.gov/43205955/) | BMJ open | Plasmodium | [10.1136/bmjopen-2026-125403](https://doi.org/10.1136/bmjopen-2026-125403) |
+| 1 | [Gut microbiota remodeling is associated with neuro-inflammation and cerebral malaria severity.](https://pubmed.ncbi.nlm.nih.gov/43169016/) | iScience | Plasmodium | [10.1016/j.isci.2026.118332](https://doi.org/10.1016/j.isci.2026.118332) |
+
+## 2026-11-21
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Discovery of Plasmodium falciparum SR12 as a GOLD-domain seven transmembrane protein regulating GPCR trafficking in mammalian cells.](https://pubmed.ncbi.nlm.nih.gov/43115854/) | iScience | Plasmodium | [10.1016/j.isci.2026.118302](https://doi.org/10.1016/j.isci.2026.118302) |
+
+## 2026-11-14
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Metabolic profiling of brain and cerebrospinal fluid in cerebral malaria.](https://pubmed.ncbi.nlm.nih.gov/43066088/) | iScience | Plasmodium | [10.1016/j.isci.2026.118198](https://doi.org/10.1016/j.isci.2026.118198) |
 
 ## 2026-10-08
 
