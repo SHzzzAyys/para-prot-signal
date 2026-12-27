@@ -1,5 +1,261 @@
-window.techNewsLastUpdated = "2026-12-26 06:27:04 +0000";
+window.techNewsLastUpdated = "2026-12-27 06:18:02 +0000";
 window.techNewsItems = [
+  {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "pub_date": "2026-12-26",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "pub_date": "2026-12-26",
+    "source": "TechCrunch AI",
+    "category": "AI 产业"
+  },
+  {
+    "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+    "link": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+    "description": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+    "link": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+    "description": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+    "link": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+    "description": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mainstream keyboard, and it's on the pricey side.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+    "link": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+    "description": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E motherboard.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+    "link": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+    "description": "Morpho enters the UV texture printing arena with a champion.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
+    "link": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+    "description": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t! The all-time low price of $679.99 makes this Editor's Choice an incredible upgrade at a great price.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+    "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+    "description": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
+    "link": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+    "description": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+    "description": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+    "description": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
+    "link": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
+    "description": "With 2026 nearly over, you've still got time to pick up a Bambu Lab 3D printer before the new year at a discounted price, with printers starting from $199.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+    "description": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
+    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+    "description": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
+    "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+    "description": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
+    "link": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+    "description": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
+    "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+    "description": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC",
+    "link": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
+    "description": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
+    "pub_date": "2026-12-26",
+    "source": "Tom's Hardware",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+    "link": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
+    "description": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models. Developer Alexey Fateev has now managed to push Alibaba's Qwen4-35B-A3B to over 300 tokens per second on a single RTX 3090 using his assembly-based inference engine, without relying on a conventional operating system or NVIDIA's CUDA software platform. Open-Source llm.asm Inference Engine Reportedly Doubles Its Previous Performance on NVIDIA's Aging RTX 3090 Last w",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "AI-Written Windows 11 RGB App Refused To Power Off The Lights, Proving That Vibe-Coding Still Needs A Ton Of Human Intervention And Debugging To Take Off",
+    "link": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs/",
+    "description": "AI might have blurred the lines between developers and those aspiring to create some form of software, but the latest incident proves that vibe-coding needs several years to mature. An individual recently shared “Orlum,” a free and open-source (GPL-3.0) Windows 11 application designed to unify PC lighting across keyboards, mice, fans, memory, GPUs, and room lights. Unfortunately, while it’s an ambitious approach, the vibe-coded app seemingly kept the lights powered on, despite the software claim",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Sony’s Flagship WH-1000XM6 Noise Cancelling Headphones Drop Even Lower To $338 On Amazon, Save $122 And Gain Superior Audio Quality Paired With A 30-Hour Battery",
+    "link": "https://wccftech.com/sony-wh-1000xm6-338-amazon-deal-122-off/",
+    "description": "It’s the first time in a long time that Sony’s WH-1000XM6 has been discounted by more than a quarter of its original MSRP, making it an easy pick for audiophiles and frequent travelers. Listed on Amazon, the Black and Silver finishes are currently 27 percent more affordable and can be yours for $338, saving buyers $121.99. In terms of features, you’ll absolutely love the noise-cancellation technology and the endurance of each pair. Powered by the HD NC Processor QN3, 12 microphones, and Adaptive",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "XMG NEO 16 (M26) Laptop Review: Enthusiast Mobile Platform With Fully Tunable Ultra 9 290HX Plus CPU, RTX 5080 GPU, & Liquid-Cooled “Oasis” Goodness",
+    "link": "https://wccftech.com/review/xmg-neo-16-m26-laptop-review/",
+    "description": "This year, Intel introduced its upgraded Arrow Lake-HX Plus lineup, featuring the flagship 290HX Plus CPU. This chip is a premium offering that builds upon the existing lineups, & manufacturers have built some insane new laptops centered around this chip. Intel makes things simple by using the \"HX\" branding for its top-of-the-line, desktop-class mobile CPUs, while AMD's \"HX\" branding is adopted by both mainstream chips, such as Strix Halo, and the true desktop-class offerings, the Dragon Range a",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
+    "link": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
+    "description": "A CPU and GPU will always be the preferred components when it comes to token-generation speeds, but we shouldn’t discount the leaps that Neural Processing Units (NPUs) have brought to the table, especially when it comes to tackling local LLM workloads. To demonstrate the advantage of SoCs with NPUs, a benchmark was conducted on a laptop featuring Qualcomm’s Snapdragon X, and while the CPU delivered better performance than the Neural Processing Unit, its presence substantially freed up processing",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "One Developer’s Primary MacBook Got Overwhelmed With 40 Coding Sessions, So He Pulled Out Four Retired Macs To Make A Closed-Lid Server Rack For Claude Code",
+    "link": "https://wccftech.com/four-retired-macs-claude-code-server-rack/",
+    "description": "AI agents like Claude barely consume any system resources, but when you throw in a mix of automated builds, test suites, and compilation jobs, it’s hard for even something like a MacBook to keep up. Realizing that there needed to be a better way to tackle this problem, one developer found a clever use for his retired Apple hardware that included four old MacBooks that were made into a vertical rack to serve as dedicated test machines for Claude Code. This setup was born out of necessity after ru",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026",
+    "link": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/",
+    "description": "Significant price hikes had a huge impact on the popular budget gaming handheld sales, with new data estimating less than 300K sales this year. Boiling Steam's Data Suggest Steam Deck Handheld Sold Between 200,000 and 340,000 Units in 2026, Compared to 900,000-1.4 Million Units Sold Last Year It has been a difficult year for the consumer segment, as soaring component prices have pushed PC prices beyond affordability. Gaming handhelds aren't spared either, as RAM and SSDs kept pushing prices up f",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "NVIDIA’s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
+    "link": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
+    "description": "Nearly a decade after its release, NVIDIA's legendary GeForce GTX 1080 Ti continues to defy expectations. A modder going by the name of MrKrut0y has developed an experimental compatibility layer dubbed DoomPascal, reportedly allowing DOOM: The Dark Ages to run on the aging Pascal flagship despite its lack of dedicated ray tracing hardware. Perhaps even more interestingly, the project was developed with the assistance of generative AI. DoomPascal Bypasses DOOM: The Dark Ages' Mandatory Hardware R",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Claude AI Adds 16 Combat Shortcuts to Final Fantasy VII Rebirth, But Human-Built Shader Injector 3.0 Is What Truly Remasters It",
+    "link": "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters/",
+    "description": "Using Claude Code, modder Cait GPT has added another highly requested feature to both Final Fantasy VII Remake and Final Fantasy VII Rebirth, but it's the human-built Shader Injector 3.0 mod developed by David Matos that is truly remastering the second entry in the series by Square Enix ahead of the Final Fantasy VII Revelation launch on April 8, 2027. \"Twenty combat shortcuts for each character instead of four, on the controls you already use,\" reads the description of the Combat Shortcuts mod ",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "It Only Took A Regular B450 Motherboard For An Overclocker To Achieve 4.825 GHz On Ryzen 5 3500X Using AIO Cooling While Others Still Stick To X570",
+    "link": "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4/",
+    "description": "Previous overclockers couldn't get past 4.5 GHz on the Zen 2-based Ryzen 5 3500X, but this overclocker proved that AIO alongside ASRock's B450 motherboard can do this. Overclocker Pushes Ryzen 5 3500X to 4,825 MHz on ASRock B450 Pro4 Using Only AIO; Secures 4th Position Overall In case you have completely forgotten about AMD's Zen 2 series, enthusiasts are still pushing the chip beyond its default capabilities. AMD's 6-core/6-thread Ryzen 5 3500X, which launched specifically for the Chinese mark",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "New Skyrim RTX Path Tracing Mod Reportedly Runs at 45-65 FPS in Forests and 70-90 in Towns on an RTX 5080 With DLSS Quality",
+    "link": "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance/",
+    "description": "Modder Kim2091, also known simply as sparkles, has celebrated Christmas with not one but two new path tracing mod releases, and one of them is Skyrim RTX, a path-traced version of one of the best-selling games of all time: The Elder Scrolls V. Another modder, Pascal Gilcher, had shown path traced Skyrim more than three years ago, but he appears to have since abandoned the project. Skyrim RTX was ported from Kim2091's work-in-progress Fallout 4 RTX codebase, which is perfectly understandable, sin",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600",
+    "link": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/",
+    "description": "It’s currently pointless to purchase brand new hardware just to deploy an AI inference rig, considering that the necessary components such as the GPU and RAM are ludicrously expensive. However, a developer who’s also a bargain hunter took a more budget-friendly approach by screwing an old Bitcoin mining motherboard onto a plank of wood and populating it with six Intel Arc B580 graphics cards with 12GB VRAM. The result was a fully functional local AI inference server built for around $1,600, proc",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
+  {
+    "title": "Razer Blade 18 Cooling Mod Removes The Lightbar And Replaced With A Custom Waterloop That The Owner Sourced From China; GPU Temperatures Dropped 30°C",
+    "link": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/",
+    "description": "The vapor chamber is superior cooling on a gaming laptop, but it proved futile when taming the Razer Blade 18’s power-hungry components, forcing a modder to source a pre-built watercooling kit from China. With tutorials widely available, it was rather simple for the user to obtain significantly cooler temperatures, with the RTX 5090 dropping from 80°C to 50°C. For the tubing system to be installed, the Razer Blade 18’s rear lightbar had to be removed, making it a rather small sacrifice in pursui",
+    "pub_date": "2026-12-26",
+    "source": "Wccftech",
+    "category": "芯片/市场"
+  },
   {
     "title": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
     "link": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/",
@@ -33,17 +289,17 @@ window.techNewsItems = [
     "category": "芯片/市场"
   },
   {
-    "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-    "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-    "description": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
+    "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+    "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+    "description": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.",
     "pub_date": "2026-12-25",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
   },
   {
-    "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-    "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-    "description": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.",
+    "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+    "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+    "description": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
     "pub_date": "2026-12-25",
     "source": "Tom's Hardware",
     "category": "芯片/市场"
@@ -165,342 +421,6 @@ window.techNewsItems = [
     "link": "https://wccftech.com/wccftech-best-multiplayer-games-of-2026/",
     "description": "Last year was full of great new multiplayer games, from shooter hits like ARC Raiders and Battlefield 6 to FromSoftware's Soulslike experiment Elden Ring Nightreign, the indie hit Peak, and the local co-op title Split Fiction. We could argue all day about whether 2026 produced the same quality of releases, but it was certainly even more varied, as evidenced by the fact that our top five picks belong to five different genres. This (alongside the games listed in the Honorable Mentions) should prov",
     "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Dark Souls III’s Long-Awaited Path Tracing Mod Is Finally Available, Delivering Stunning Remake-Level Visuals",
-    "link": "https://wccftech.com/dark-souls-iiis-long-awaited-path-tracing-mod-is-finally-available-delivering-stunning-remake-level-visuals/",
-    "description": "Modder Ganaboy (rage_vitamins) has officially released the highly anticipated Dark Souls III Lighting Engine (DS3LE) path tracing mod, breathing new life into FromSoftware's critically acclaimed 2016 action RPG with a substantial overhaul of its rendering and lighting systems. The mod, which is now available to download for free from Nexus Mods, follows the developer's impressive work on Dark Souls II, which also received real-time path tracing. Dark Souls III's Path Tracing Mod Delivers Remake-",
-    "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "GTA VI Mod Cuts VODKA PC Port Startup Time By A Staggering 68%, Getting Players Into Vice City In Just 13 Seconds Instead Of 40",
-    "link": "https://wccftech.com/gta-vi-mod-cuts-vodka-pc-port-startup-time-by-a-staggering-68/",
-    "description": "There has been significant progress around GTA VI, thanks to the modders' community, as the game can now boot up faster than ever. Faster Startup Mod Cuts GTA VI Startup Time by 68%, Bringing Back Memories of Famous GTA Online Loading-Time Fix Back From 2021 PC gamers who are already experimenting with unofficial Grand Theft Auto VI PC ports now have another optimization to explore. This time, there's a new mod that reportedly reduces the time required to launch the game by approximately 68%. Th",
-    "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "User Snags M4 MacBook Air For $50 At Thrift Store, But Tracks Down The Original Owner Instead Of Keeping It",
-    "link": "https://wccftech.com/user-snags-m4-macbook-air-for-50-at-thrift-store/",
-    "description": "A nice gesture by the new buyer, particularly when he found out that the original user accidentally dropped it while moving. Redditor Returns M4 MacBook He Bought for $50 at Thrift Store by Tracking Down the Original Owner Using his Username; Gets $65 as a Reward Not every deal-grabbing story turns out the same. Sometimes, there's more to just getting a piece of hardware for a fraction of its price. Such a story surfaced on Reddit, showing how a product remained an incredible snag for hardly an ",
-    "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Wccftech’s Best Action Games of 2026 – Open-World, New IPs and Remakes Dominate a Stacked Year",
-    "link": "https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year/",
-    "description": "From long-awaited new entries in established series to new franchises and remakes of beloved games, 2026 truly had it all for action games. Although Grand Theft Auto VI has unsurprisingly dominated the field this year, there have been so many standout releases deserving gamers' attention that 2026 will be rightly remembered as one of the best years for action games. Here are Wccftech's best action games released in 2026, alongside a few other games that would have made it into the top five if th",
-    "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Several AMD Ryzen Generations Receive Free Performance Boost On Linux With Removal Of 67 Lines Of Redundant Code",
-    "link": "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/",
-    "description": "Almost every AM4 processor lineup, alongside one AM5 series, got a free performance boost on Linux with the latest patch that removes over 60 lines of code. Linux Kernel Optimization Helps Zen 1, Zen 2, Zen 3, and Zen 4 Processors Deliver up to 8% Faster Memory-Management Operations Several of AMD's older Ryzen and EPYC processors are set to receive a noticeable performance boost with the upcoming Linux 7.5 kernel. The way this is going to be achieved is actually through the removal of several l",
-    "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Claude Opus 5.5 Hacked A GIGABYTE OLED Gaming Monitor To Unlock A Dimming Switch Because One Modder Wanted Better, Brighter Viewing In Path of Exile 2",
-    "link": "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/",
-    "description": "OLED gaming monitor owners who are frustrated by aggressive brightness dimming during HUD-heavy games like Path of Exile 2, dark film scenes, or late night coding sessions now have a community-made workaround on GitHub thanks to one modder. Using a GIGABYTE MO27Q28G, he has published an unofficial custom firmware project called “mo27q28g_cfw06_static_control_enabler” built with assistance from Anthropic’s Claude Opus 5.5, unlocking the monitor’s grayed-out Static Control toggle. A one byte patch",
-    "pub_date": "2026-12-25",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "pub_date": "2026-12-24",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Why tech made us feel insane this year",
-    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-    "pub_date": "2026-12-24",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-    "pub_date": "2026-12-24",
-    "source": "TechCrunch AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-    "pub_date": "2026-12-24",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-    "pub_date": "2026-12-24",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-    "pub_date": "2026-12-24",
-    "source": "The Verge AI",
-    "category": "AI 产业"
-  },
-  {
-    "title": "What Do You Want to Build This Holiday?",
-    "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-    "description": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times.",
-    "pub_date": "2026-12-24",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-    "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-    "description": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times.",
-    "pub_date": "2026-12-24",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-    "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-    "description": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared first on EE Times.",
-    "pub_date": "2026-12-24",
-    "source": "EE Times",
-    "category": "半导体"
-  },
-  {
-    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
-    "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-    "description": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-    "description": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
-    "link": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-    "description": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices",
-    "link": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
-    "description": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-    "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-    "description": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in SSD performance and lower CPU usage.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
-    "description": "Investors are betting that printed paper could protect companies against cyberattack-driven data loss.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers",
-    "link": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
-    "description": "The Pentagon just released a memo detailing how Section 849 of the 2026 NDAA, which bans certain 3D printers from military use, should be implemented.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "ASRock Z890M Riptide motherboard review: Budget Micro ATX board offers a lot for the money",
-    "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review",
-    "description": "ASRock’s Z890M Riptide WiFi has nearly everything you’d expect from a Z890 motherboard, but in a smaller package. It’s a solid base for a new Arrow Lake-based PC and costs less than the competition.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Grab Apple's MacBook Air with M5 at $300 off",
-    "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
-    "description": "Apple's M5-powered MacBook Air lineup gets a Christmas discount, with the base 13-inch model dropping to $999 and the larger 15-inch version starting at $1,199.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "China's chipmaking equipment imports hit a record $31.5 billion",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
-    "description": "China remains one of the key markets for wafer fabrication equipment despite tightening export controls.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
-    "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
-    "description": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
-    "description": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
-    "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
-    "description": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
-    "link": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
-    "description": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-    "description": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
-    "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-    "description": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
-    "description": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to power it.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio",
-    "link": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
-    "description": "NoModem repurposes an ESP32-S3's Wi-Fi radio as a software-defined 4G LTE radio with nothing more than a SoftSIM file. It successfully connected 24 of 24 times in tests, though the developer warns that transmitting on licensed spectrum outside a lab is illegal.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-    "description": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "'Twas The Night Before Tom's Christmas 2026",
-    "link": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
-    "description": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware.",
-    "pub_date": "2026-12-24",
-    "source": "Tom's Hardware",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Save Up To $80 On Apple’s Most Affordable Portable Mac, The MacBook Neo, Now Starting From Just $629 And Comes With Up To A 512GB SSD",
-    "link": "https://wccftech.com/save-80-apple-macbook-neo-256gb-512gb-amazon-deal/",
-    "description": "Apple’s newest entry-level laptop rarely sees discounts so soon after launch, which makes Amazon’s latest price cut on the MacBook Neo an immediate standout for students, everyday users, and budget-conscious Mac buyers. The base 256GB model is currently slashed by 10 percent from its $699 list price down to $629, saving buyers $70. As for those who require double the storage and need Touch ID, the online retailer has also discounted the 512GB model by 10 percent, from $799 to $719, for $80 in sa",
-    "pub_date": "2026-12-24",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches",
-    "link": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
-    "description": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source project that rebuilds several core Windows interface components using the Rust programming language, promising substantially lower memory consumption and improved responsiveness. The project, which recently gained traction on Reddit, has already amassed over 12,800 stars on GitHub, highlighting the grow",
-    "pub_date": "2026-12-24",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Best Buy Customer Visited Retail Outlet To “Kill Time,” And Walked Out With An M4 Max Mac Studio Display Unit With 36GB Unified RAM For Just $750",
-    "link": "https://wccftech.com/best-buy-sells-2499-m4-max-mac-studio-display-unit-for-690/",
-    "description": "We’ve heard harrowing tales of Best Buy as a retail business where customers ended up losing pricey hardware such as a 4TB SSD, but it can also become a hub to score some of the best deals on the planet. On this occasion, one person who likely had no intention of buying anything from the retail giant just went into one of Best Buy’s outlets to kill time and walked out with an M4 Max Mac Studio display unit for just $750 after tax. The only disappointing bit of the M4 Max Mac Studio is the paltry",
-    "pub_date": "2026-12-24",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Wccftech’s Best Shooter Games of 2026 – Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall",
-    "link": "https://wccftech.com/wccftechs-best-shooter-games-of-2026-call-of-duty-bounced-back-and-nintendo-surprised-us-even-if-it-was-a-bittersweet-year-overall/",
-    "description": "2026 carried a lot of promise for fans of shooter games, but it's fair to say it hasn't completely delivered. Several of the games did worse than expected, either commercially, critically, or both. It also compares unfavorably with last year, in our opinion, as 2025 brought Battlefield 6, ARC Raiders, and DOOM: The Dark Ages, among others. Still, that doesn't mean there weren't many new fun titles to play with. Without further ado, here's our top five picks, followed by another five honorable me",
-    "pub_date": "2026-12-24",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Overall PC Shipments Declined By 13.6% In The US, But Apple’s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9%",
-    "link": "https://wccftech.com/while-pc-shipments-in-the-us-fell-drastically-apple-grew-by-9/",
-    "description": "The overall market is seeing a significant reduction in PC sales, but Apple still managed to beat every major vendor in the industry. Apple Recorded an 8.9% Growth Year-on-Year Despite a 13.6% Decline in the Overall PC Market in the US As usual, the market continues to record negative growth due to soaring PC prices, and we are witnessing one of the largest declines in PC shipments this year. As far as PC shipments in the US are concerned, Omdia reports a staggering 13.6% decline year-over-year ",
-    "pub_date": "2026-12-24",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "Wccftech’s Best Role-Playing Games of 2026 – A Stellar Year for Turn-Based, Tactical, and Action RPGs",
-    "link": "https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs/",
-    "description": "2026 has been an excellent year for role-playing games. Although the genre has been thriving for years, the past 12 months were among the best in recent memory, with a mix of new IPs, new entries in established franchises, and remakes that catered to every taste. So many great games launched this year that singling out only five of them has been more challenging than ever before. Here are Wccftech's five best role-playing games released in 2026, alongside a few other games worth mentioning. Prev",
-    "pub_date": "2026-12-24",
-    "source": "Wccftech",
-    "category": "芯片/市场"
-  },
-  {
-    "title": "4TB NVMe SSD Scams Rise In Online Marketplaces As Buyer Exposes Counterfeit WD_BLACK SN850X Being Sold For $221, An Absolute Steal If The Deal Was Legit",
-    "link": "https://wccftech.com/4tb-nvme-ssd-scams-counterfeit-wd-black-sn850x-221/",
-    "description": "The DRAM crisis has pretty much ensured that customers will have to get used to purchasing expensive memory and SSDs, making these two components a major target for scammers to try and peddle their wares onto unsuspecting customers. Fortunately, one buyer has shared a cautionary tale after purchasing a used 4TB WD_BLACK SN850X NVMe SSD on the Chinese second-hand marketplace Xianyu for 1,480 yuan, or roughly $221. Although the drive arrived with a convincing label, a few tests revealed the truth.",
-    "pub_date": "2026-12-24",
     "source": "Wccftech",
     "category": "芯片/市场"
   }
