@@ -1,18 +1,30 @@
-# PubMed Research Feed — 2026-12-26 04:29:01 +0000
+# PubMed Research Feed — 2026-12-27 04:08:51 +0000
 
-共 **39** 篇文章（Toxoplasma 12 · Plasmodium 25 · Malaria parasite 8）
+共 **35** 篇文章（Plasmodium 25 · Toxoplasma 10 · Malaria parasite 5）
 
 ---
+
+## 2026-12-26
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [The Portable Microhaplotype Object and Tools.](https://pubmed.ncbi.nlm.nih.gov/43242748/) | Bioinformatics (Oxford, England) | Plasmodium | [10.1093/bioinformatics/btag958](https://doi.org/10.1093/bioinformatics/btag958) |
+
+## 2026-12-25
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Architecture-Dependent Effects of Terminal Switching of Thiol Anchors and Methylene Blue Reporters in Electrochemical DNA-Based Sensors.](https://pubmed.ncbi.nlm.nih.gov/43050603/) | ACS sensors | Plasmodium | [10.1021/acssensors.6c03138](https://doi.org/10.1021/acssensors.6c03138) |
 
 ## 2026-12-24
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Upstream AUGs tune translation efficiency in Toxoplasma.](https://pubmed.ncbi.nlm.nih.gov/43240561/) | Molecular cell | Toxoplasma | [10.1016/j.molcel.2026.12.005](https://doi.org/10.1016/j.molcel.2026.12.005) |
-| 2 | [mRNA vaccination enhances functional antibody responses and engages additional protective epitopes on PfRH5.](https://pubmed.ncbi.nlm.nih.gov/43241600/) | Cell reports | Plasmodium | [10.1016/j.celrep.2026.118529](https://doi.org/10.1016/j.celrep.2026.118529) |
-| 3 | [Asymmetric organocatalytic entry to phenylbutenoid dimers and discovery of their antiparastitc activity to Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43237232/) | Organic & biomolecular chemistry | Toxoplasma | [10.1039/d6ob01746k](https://doi.org/10.1039/d6ob01746k) |
-| 4 | [Dual-Site Binding of an Aminoacyl-Adenylate Mimetic Inhibits Plasmodium falciparum Lysyl-tRNA Synthetase.](https://pubmed.ncbi.nlm.nih.gov/43240631/) | The Journal of biological chemistry | Plasmodium | [10.1016/j.jbc.2026.113889](https://doi.org/10.1016/j.jbc.2026.113889) |
-| 5 | [Anti-Leukemic Effects of Toxoplasma gondii Tachyzoites and Hydatid Cyst Fluid on THP-1 Cells: Induction of Apoptosis, Autophagy, and Immune Checkpoint Modulation.](https://pubmed.ncbi.nlm.nih.gov/43234959/) | Acta parasitologica | Toxoplasma | [10.1007/s11686-026-01467-y](https://doi.org/10.1007/s11686-026-01467-y) |
+| 2 | [Asymmetric organocatalytic entry to phenylbutenoid dimers and discovery of their antiparastitc activity to Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43237232/) | Organic & biomolecular chemistry | Toxoplasma | [10.1039/d6ob01746k](https://doi.org/10.1039/d6ob01746k) |
+| 3 | [mRNA vaccination enhances functional antibody responses and engages additional protective epitopes on PfRH5.](https://pubmed.ncbi.nlm.nih.gov/43241600/) | Cell reports | Plasmodium | [10.1016/j.celrep.2026.118529](https://doi.org/10.1016/j.celrep.2026.118529) |
+| 4 | [Anti-Leukemic Effects of Toxoplasma gondii Tachyzoites and Hydatid Cyst Fluid on THP-1 Cells: Induction of Apoptosis, Autophagy, and Immune Checkpoint Modulation.](https://pubmed.ncbi.nlm.nih.gov/43234959/) | Acta parasitologica | Toxoplasma | [10.1007/s11686-026-01467-y](https://doi.org/10.1007/s11686-026-01467-y) |
+| 5 | [Dual-Site Binding of an Aminoacyl-Adenylate Mimetic Inhibits Plasmodium falciparum Lysyl-tRNA Synthetase.](https://pubmed.ncbi.nlm.nih.gov/43240631/) | The Journal of biological chemistry | Plasmodium | [10.1016/j.jbc.2026.113889](https://doi.org/10.1016/j.jbc.2026.113889) |
 | 6 | [CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution.](https://pubmed.ncbi.nlm.nih.gov/43240066/) | Bioinformatics (Oxford, England) | Plasmodium | [10.1093/bioinformatics/btag955](https://doi.org/10.1093/bioinformatics/btag955) |
 | 7 | [Protocol for IgG antibody measurements against Plasmodium vivax serological exposure markers using a Luminex assay.](https://pubmed.ncbi.nlm.nih.gov/43239794/) | STAR protocols | Plasmodium | [10.1016/j.xpro.2026.105078](https://doi.org/10.1016/j.xpro.2026.105078) |
 | 8 | [A High-Throughput Assay to Measure Antibodies That Inhibit Plasmodium falciparum-Infected Erythrocyte Binding to Endothelial Protein C Receptor.](https://pubmed.ncbi.nlm.nih.gov/43237558/) | The Journal of infectious diseases | Plasmodium | [10.1093/infdis/jiag596](https://doi.org/10.1093/infdis/jiag596) |
@@ -23,8 +35,8 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Geographical variation drives balancing selection of the Plasmodium falciparum sickle-associated mutations.](https://pubmed.ncbi.nlm.nih.gov/43234914/) | Nature microbiology | Plasmodium · Malaria parasite | [10.1038/s41564-026-02566-2](https://doi.org/10.1038/s41564-026-02566-2) |
-| 2 | [Synthesis and antiplasmodial activity of a tetrazoloquinazolinone-triazole-quinoline hybrid: experimental evaluation and computational insights into PfA-M1 recognition.](https://pubmed.ncbi.nlm.nih.gov/43240189/) | Bioorganic & medicinal chemistry | Plasmodium | [10.1016/j.bmc.2026.118896](https://doi.org/10.1016/j.bmc.2026.118896) |
-| 3 | [Global Association Between Toxoplasma gondii Seropositivity and Cancer: An Updated Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43234201/) | Microbial pathogenesis | Toxoplasma | [10.1016/j.micpath.2026.108981](https://doi.org/10.1016/j.micpath.2026.108981) |
+| 2 | [Global Association Between Toxoplasma gondii Seropositivity and Cancer: An Updated Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43234201/) | Microbial pathogenesis | Toxoplasma | [10.1016/j.micpath.2026.108981](https://doi.org/10.1016/j.micpath.2026.108981) |
+| 3 | [Synthesis and antiplasmodial activity of a tetrazoloquinazolinone-triazole-quinoline hybrid: experimental evaluation and computational insights into PfA-M1 recognition.](https://pubmed.ncbi.nlm.nih.gov/43240189/) | Bioorganic & medicinal chemistry | Plasmodium | [10.1016/j.bmc.2026.118896](https://doi.org/10.1016/j.bmc.2026.118896) |
 | 4 | [First isolation from non-archetypal toxoplasma gondii in dairy sheep flock in Argentina.](https://pubmed.ncbi.nlm.nih.gov/43234084/) | Parasitology international | Toxoplasma | [10.1016/j.parint.2026.103440](https://doi.org/10.1016/j.parint.2026.103440) |
 | 5 | [False-Negative Results with a Rapid Detection Test Due to Plasmodium falciparum Histidine-Rich Protein 2 Deletion Mutation in Samples Recovered from Patients at the Isiolo Regional Hospital, Kenya.](https://pubmed.ncbi.nlm.nih.gov/43231307/) | Military medicine | Plasmodium | [10.1093/milmed/usag545](https://doi.org/10.1093/milmed/usag545) |
 
@@ -58,16 +70,6 @@
 | 1 | [Novel host-directed strategies to mitigate malaria-induced pathogenesis: Therapeutic perspectives on the antioxidant and gut microbiota.](https://pubmed.ncbi.nlm.nih.gov/43216708/) | Parasitology international | Plasmodium | [10.1016/j.parint.2026.103437](https://doi.org/10.1016/j.parint.2026.103437) |
 | 2 | [Mechanisms of antimalarial drug resistance in Iran and around the world: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43216665/) | Microbial pathogenesis | Plasmodium | [10.1016/j.micpath.2026.108975](https://doi.org/10.1016/j.micpath.2026.108975) |
 
-## 2026-12-18
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa.](https://pubmed.ncbi.nlm.nih.gov/43212311/) | Communications medicine | Plasmodium · Malaria parasite | [10.1038/s43856-026-02024-4](https://doi.org/10.1038/s43856-026-02024-4) |
-| 2 | [Streamlining large-scale high-resolution electron tomography with VolWeaver.](https://pubmed.ncbi.nlm.nih.gov/43209850/) | Journal of microscopy | Plasmodium · Malaria parasite | [10.1111/jmi.70223](https://doi.org/10.1111/jmi.70223) |
-| 3 | [Comprehensive analysis of the susceptibility of non-archetypal Brazilian strains of Toxoplasma gondii to sulfadiazine and pyrimethamine.](https://pubmed.ncbi.nlm.nih.gov/43211746/) | Microbial pathogenesis | Toxoplasma | [10.1016/j.micpath.2026.108962](https://doi.org/10.1016/j.micpath.2026.108962) |
-| 4 | [Attenuated toxoplasma gondii ΔMIC3ΔMIC1 enhances the antitumor efficacy of anti-PD-1 immunotherapy in colorectal cancer.](https://pubmed.ncbi.nlm.nih.gov/43211281/) | International immunopharmacology | Toxoplasma | [10.1016/j.intimp.2026.117814](https://doi.org/10.1016/j.intimp.2026.117814) |
-| 5 | [Molecular docking, dynamics simulations, and in vitro anti-malarial activity of oleamide against Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/43211709/) | Acta tropica | Plasmodium | [10.1016/j.actatropica.2026.108451](https://doi.org/10.1016/j.actatropica.2026.108451) |
-
 ## 2026-12-03
 
 | # | 标题 | 期刊 | 主题 | DOI |
@@ -90,10 +92,4 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Circular RNA vaccines encoding Pvs25 induce antibodies that block Plasmodium vivax transmission.](https://pubmed.ncbi.nlm.nih.gov/42849225/) | Vaccine | Malaria parasite | [10.1016/j.vaccine.2026.129221](https://doi.org/10.1016/j.vaccine.2026.129221) |
-
-## 2026-09-21
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Protocol for repeated Plasmodium chabaudi infection in a murine malaria model.](https://pubmed.ncbi.nlm.nih.gov/42766410/) | STAR protocols | Malaria parasite | [10.1016/j.xpro.2026.104850](https://doi.org/10.1016/j.xpro.2026.104850) |
+| 1 | [Circular RNA vaccines encoding Pvs25 induce antibodies that block Plasmodium vivax transmission.](https://pubmed.ncbi.nlm.nih.gov/42849225/) | Vaccine | Plasmodium · Malaria parasite | [10.1016/j.vaccine.2026.129221](https://doi.org/10.1016/j.vaccine.2026.129221) |
