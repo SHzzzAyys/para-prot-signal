@@ -1,643 +1,664 @@
-# AI & 半导体资讯 — 2026-12-30 06:59:22 +0000
+# AI & 半导体资讯 — 2026-12-31 07:03:43 +0000
 
-共 **723** 篇文章（AI 研究 629 · AI 产业 14 · 半导体 14 · 芯片/市场 66）
+共 **680** 篇文章（AI 研究 605 · AI 产业 13 · 半导体 8 · 芯片/市场 54）
 
 ---
+
+## 2026-12-31
+
+| # | 标题 | 来源 | 分类 |
+|---|------|------|------|
+| 1 | [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202) | ArXiv cs.AI | AI 研究 |
+| 2 | [Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making](https://arxiv.org/abs/2612.47203) | ArXiv cs.AI | AI 研究 |
+| 3 | [Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207) | ArXiv cs.AI | AI 研究 |
+| 4 | [Machine Studying](https://arxiv.org/abs/2612.47254) | ArXiv cs.AI | AI 研究 |
+| 5 | [Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265) | ArXiv cs.AI | AI 研究 |
+| 6 | [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277) | ArXiv cs.AI | AI 研究 |
+| 7 | [CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://arxiv.org/abs/2612.47348) | ArXiv cs.AI | AI 研究 |
+| 8 | [QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351) | ArXiv cs.AI | AI 研究 |
+| 9 | [Attention Residuals Work Better with Whole Transformer Blocks](https://arxiv.org/abs/2612.47402) | ArXiv cs.AI | AI 研究 |
+| 10 | [Unveil: Detecting Disguised Refusal Removal in Language Models](https://arxiv.org/abs/2612.47488) | ArXiv cs.AI | AI 研究 |
+| 11 | [An engine that derives its own scientific questions](https://arxiv.org/abs/2612.47516) | ArXiv cs.AI | AI 研究 |
+| 12 | [TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526) | ArXiv cs.AI | AI 研究 |
+| 13 | [Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560) | ArXiv cs.AI | AI 研究 |
+| 14 | [A Mathematical Theory of AI Flow for Communication](https://arxiv.org/abs/2612.47569) | ArXiv cs.AI | AI 研究 |
+| 15 | [An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems](https://arxiv.org/abs/2612.47599) | ArXiv cs.AI | AI 研究 |
+| 16 | [Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation](https://arxiv.org/abs/2612.47611) | ArXiv cs.AI | AI 研究 |
+| 17 | [Learning the dynamics of clinical trajectories during hospitalization](https://arxiv.org/abs/2612.47620) | ArXiv cs.AI | AI 研究 |
+| 18 | [Enabling LLM-Guided Algorithm Development in a Production MIP Solver](https://arxiv.org/abs/2612.47670) | ArXiv cs.AI | AI 研究 |
+| 19 | [Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls](https://arxiv.org/abs/2612.47695) | ArXiv cs.AI | AI 研究 |
+| 20 | [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](https://arxiv.org/abs/2612.47713) | ArXiv cs.AI | AI 研究 |
+| 21 | [How Much Speedup Is Left for Speculative Decoding on MoE Models?](https://arxiv.org/abs/2612.47734) | ArXiv cs.AI | AI 研究 |
+| 22 | [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735) | ArXiv cs.AI | AI 研究 |
+| 23 | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747) | ArXiv cs.AI | AI 研究 |
+| 24 | [SQLAct: SQL as the Action Space for Web Agents](https://arxiv.org/abs/2612.47759) | ArXiv cs.AI | AI 研究 |
+| 25 | [From $\mathcal{A}$ to $(\mathcal{A} \mid \boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models](https://arxiv.org/abs/2612.47763) | ArXiv cs.AI | AI 研究 |
+| 26 | [Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning](https://arxiv.org/abs/2612.47771) | ArXiv cs.AI | AI 研究 |
+| 27 | [VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree](https://arxiv.org/abs/2612.47801) | ArXiv cs.AI | AI 研究 |
+| 28 | [AoR: Always-on Real-world Environments from Everyday Occupational Workflows](https://arxiv.org/abs/2612.47814) | ArXiv cs.AI | AI 研究 |
+| 29 | [A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?](https://arxiv.org/abs/2612.47830) | ArXiv cs.AI | AI 研究 |
+| 30 | [Scaling by Stacking: From Repository History to ML System Design Tasks](https://arxiv.org/abs/2612.47838) | ArXiv cs.AI | AI 研究 |
+| 31 | [Training-Free One-Shot Learning Across Domains](https://arxiv.org/abs/2612.47854) | ArXiv cs.AI | AI 研究 |
+| 32 | [Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads](https://arxiv.org/abs/2612.47859) | ArXiv cs.AI | AI 研究 |
+| 33 | [Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents](https://arxiv.org/abs/2612.47866) | ArXiv cs.AI | AI 研究 |
+| 34 | [From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II](https://arxiv.org/abs/2612.47877) | ArXiv cs.AI | AI 研究 |
+| 35 | [NEBULA: A Spherical Representation for Panoramic Depth Estimation](https://arxiv.org/abs/2612.47882) | ArXiv cs.AI | AI 研究 |
+| 36 | [SoulStage: Interactive AI Companions in a Simulated Society](https://arxiv.org/abs/2612.47907) | ArXiv cs.AI | AI 研究 |
+| 37 | [Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks](https://arxiv.org/abs/2612.47918) | ArXiv cs.AI | AI 研究 |
+| 38 | [FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents](https://arxiv.org/abs/2612.47992) | ArXiv cs.AI | AI 研究 |
+| 39 | [Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails](https://arxiv.org/abs/2612.48039) | ArXiv cs.AI | AI 研究 |
+| 40 | [Temporal Logics on Finite Traces: Automata-Theoretic Reasoning and Synthesis](https://arxiv.org/abs/2612.48065) | ArXiv cs.AI | AI 研究 |
+| 41 | [OrganicBench: Can Large Language Models Reason Like Chemists?](https://arxiv.org/abs/2612.48086) | ArXiv cs.AI | AI 研究 |
+| 42 | [Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning](https://arxiv.org/abs/2612.48111) | ArXiv cs.AI | AI 研究 |
+| 43 | [BeyondHit: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO](https://arxiv.org/abs/2612.48115) | ArXiv cs.AI | AI 研究 |
+| 44 | [Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks](https://arxiv.org/abs/2612.48121) | ArXiv cs.AI | AI 研究 |
+| 45 | [From Mixed Readings to Reliable NO2 Estimates: Mechanism-Informed Historical Contribution Modeling for Mobile Sensor Calibration](https://arxiv.org/abs/2612.48127) | ArXiv cs.AI | AI 研究 |
+| 46 | [Can Large Language Models Learn to Infer Changing Latent States?](https://arxiv.org/abs/2612.48188) | ArXiv cs.AI | AI 研究 |
+| 47 | [Uncertainty-Aware Risk Control for AI Agents](https://arxiv.org/abs/2612.48205) | ArXiv cs.AI | AI 研究 |
+| 48 | [Not Every Loop Needs Every Bit: Adaptive Low-Bit Reuse for Looped Language Models](https://arxiv.org/abs/2612.48228) | ArXiv cs.AI | AI 研究 |
+| 49 | [The Broken-Window Effect: Post-Failure Safety Degradation in Language Models](https://arxiv.org/abs/2612.48235) | ArXiv cs.AI | AI 研究 |
+| 50 | [Automating Planning Research with AI Agents](https://arxiv.org/abs/2612.48240) | ArXiv cs.AI | AI 研究 |
+| 51 | [Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay](https://arxiv.org/abs/2612.48259) | ArXiv cs.AI | AI 研究 |
+| 52 | [What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET](https://arxiv.org/abs/2612.48281) | ArXiv cs.AI | AI 研究 |
+| 53 | [ChemScientistBench: can AI agents work as computational chemists?](https://arxiv.org/abs/2612.48285) | ArXiv cs.AI | AI 研究 |
+| 54 | [Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts](https://arxiv.org/abs/2612.48295) | ArXiv cs.AI | AI 研究 |
+| 55 | [How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization](https://arxiv.org/abs/2612.48333) | ArXiv cs.AI | AI 研究 |
+| 56 | [Better Pass@k, Worse Decisions: Identifiability and Auditing of Verifier-Guided Selection](https://arxiv.org/abs/2612.48338) | ArXiv cs.AI | AI 研究 |
+| 57 | [MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](https://arxiv.org/abs/2612.48363) | ArXiv cs.AI | AI 研究 |
+| 58 | [General-purpose LLMs outperform protein foundation models in designing protein circular permutation](https://arxiv.org/abs/2612.48402) | ArXiv cs.AI | AI 研究 |
+| 59 | [Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense](https://arxiv.org/abs/2612.48416) | ArXiv cs.AI | AI 研究 |
+| 60 | [Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution](https://arxiv.org/abs/2612.48423) | ArXiv cs.AI | AI 研究 |
+| 61 | [Can LLM agents collaborate rationally under a budget?](https://arxiv.org/abs/2612.48433) | ArXiv cs.AI | AI 研究 |
+| 62 | [Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games](https://arxiv.org/abs/2612.48435) | ArXiv cs.AI | AI 研究 |
+| 63 | [Robust Judges for Detecting Hallucinations and Biases in Multi-modal Educational Exams](https://arxiv.org/abs/2612.48457) | ArXiv cs.AI | AI 研究 |
+| 64 | [Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training](https://arxiv.org/abs/2612.48558) | ArXiv cs.AI | AI 研究 |
+| 65 | [Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System](https://arxiv.org/abs/2612.48596) | ArXiv cs.AI | AI 研究 |
+| 66 | [Selective Answer Replacement in Frozen Language Models](https://arxiv.org/abs/2612.48651) | ArXiv cs.AI | AI 研究 |
+| 67 | [TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System](https://arxiv.org/abs/2612.48712) | ArXiv cs.AI | AI 研究 |
+| 68 | [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739) | ArXiv cs.AI | AI 研究 |
+| 69 | [Scaling Laws for Evaluation Ambiguity in AI Control](https://arxiv.org/abs/2612.48776) | ArXiv cs.AI | AI 研究 |
+| 70 | [A Collaborative Platform for AI-Based Tourism Intelligence](https://arxiv.org/abs/2612.48867) | ArXiv cs.AI | AI 研究 |
+| 71 | [What Must an Agent Remember to Undo Its Work?](https://arxiv.org/abs/2612.48887) | ArXiv cs.AI | AI 研究 |
+| 72 | [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](https://arxiv.org/abs/2612.48915) | ArXiv cs.AI | AI 研究 |
+| 73 | [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](https://arxiv.org/abs/2612.48917) | ArXiv cs.AI | AI 研究 |
+| 74 | [AI Agents Replacing Human Players: Application in Game Balancing](https://arxiv.org/abs/2612.48927) | ArXiv cs.AI | AI 研究 |
+| 75 | [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](https://arxiv.org/abs/2612.48936) | ArXiv cs.AI | AI 研究 |
+| 76 | [Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records](https://arxiv.org/abs/2612.48954) | ArXiv cs.AI | AI 研究 |
+| 77 | [Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control](https://arxiv.org/abs/2612.48956) | ArXiv cs.AI | AI 研究 |
+| 78 | [Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes](https://arxiv.org/abs/2612.48968) | ArXiv cs.AI | AI 研究 |
+| 79 | [Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks](https://arxiv.org/abs/2612.48971) | ArXiv cs.AI | AI 研究 |
+| 80 | [Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections](https://arxiv.org/abs/2612.48986) | ArXiv cs.AI | AI 研究 |
+| 81 | [Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget](https://arxiv.org/abs/2612.49041) | ArXiv cs.AI | AI 研究 |
+| 82 | [Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench](https://arxiv.org/abs/2612.49047) | ArXiv cs.AI | AI 研究 |
+| 83 | [Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion](https://arxiv.org/abs/2612.49087) | ArXiv cs.AI | AI 研究 |
+| 84 | [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](https://arxiv.org/abs/2612.49102) | ArXiv cs.AI | AI 研究 |
+| 85 | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](https://arxiv.org/abs/2612.49141) | ArXiv cs.AI | AI 研究 |
+| 86 | [CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)](https://arxiv.org/abs/2612.47206) | ArXiv cs.AI | AI 研究 |
+| 87 | [Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information](https://arxiv.org/abs/2612.47284) | ArXiv cs.AI | AI 研究 |
+| 88 | [Multi-Hop Memory Propagation Attacks in Multi-Agent Systems](https://arxiv.org/abs/2612.47304) | ArXiv cs.AI | AI 研究 |
+| 89 | [Improved Budget-Feasible Mechanisms for Submodular Valuations: Beating 4 Deterministically in Linear Time](https://arxiv.org/abs/2612.47310) | ArXiv cs.AI | AI 研究 |
+| 90 | [SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration](https://arxiv.org/abs/2612.47315) | ArXiv cs.AI | AI 研究 |
+| 91 | [Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System](https://arxiv.org/abs/2612.47318) | ArXiv cs.AI | AI 研究 |
+| 92 | [Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies](https://arxiv.org/abs/2612.47323) | ArXiv cs.AI | AI 研究 |
+| 93 | [SUTRA: Sound Upstream Trajectories Reinforce Accuracy](https://arxiv.org/abs/2612.47325) | ArXiv cs.AI | AI 研究 |
+| 94 | [LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction](https://arxiv.org/abs/2612.47326) | ArXiv cs.AI | AI 研究 |
+| 95 | [COHERE: Coherent Response Transfer for Cross-Context Perturbation Prediction](https://arxiv.org/abs/2612.47327) | ArXiv cs.AI | AI 研究 |
+| 96 | [Spacetimer: Space-Time Video Reshooting from Correspondence Alone](https://arxiv.org/abs/2612.47338) | ArXiv cs.AI | AI 研究 |
+| 97 | [Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?](https://arxiv.org/abs/2612.47345) | ArXiv cs.AI | AI 研究 |
+| 98 | [Less Is More: Grounding Patient Simulators in Real Conversations](https://arxiv.org/abs/2612.47347) | ArXiv cs.AI | AI 研究 |
+| 99 | [Finishing Is Not Learning: Massive Personalized Learning as a Loop Between Learner, Teacher, and AI](https://arxiv.org/abs/2612.47352) | ArXiv cs.AI | AI 研究 |
+| 100 | [ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights](https://arxiv.org/abs/2612.47363) | ArXiv cs.AI | AI 研究 |
+| 101 | [What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation](https://arxiv.org/abs/2612.47398) | ArXiv cs.AI | AI 研究 |
+| 102 | [Learning What to Trust: From Heterogeneous Operational Feedback to Calibrated Reasoning-Enabled Security Triage](https://arxiv.org/abs/2612.47400) | ArXiv cs.AI | AI 研究 |
+| 103 | [Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO](https://arxiv.org/abs/2612.47436) | ArXiv cs.AI | AI 研究 |
+| 104 | [SignoffBench: What Do LLM Agents Say When They Ask for Approval?](https://arxiv.org/abs/2612.47438) | ArXiv cs.AI | AI 研究 |
+| 105 | [Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals](https://arxiv.org/abs/2612.47446) | ArXiv cs.AI | AI 研究 |
+| 106 | [DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems](https://arxiv.org/abs/2612.47482) | ArXiv cs.AI | AI 研究 |
+| 107 | [Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?](https://arxiv.org/abs/2612.47484) | ArXiv cs.AI | AI 研究 |
+| 108 | [Humanize 2: Flows as Programs for Large-Scale Agentic Work](https://arxiv.org/abs/2612.47497) | ArXiv cs.AI | AI 研究 |
+| 109 | [Search, Then Race: A Simulation-Optimization Approach to Hyperparameter Tuning under Evaluation Noise](https://arxiv.org/abs/2612.47502) | ArXiv cs.AI | AI 研究 |
+| 110 | [SAGA: Self-Improving Agents with Guarantees under Adversarial Validation](https://arxiv.org/abs/2612.47508) | ArXiv cs.AI | AI 研究 |
+| 111 | [ScheduleBench: Evaluating LLM-Generated Real-Time Schedulers](https://arxiv.org/abs/2612.47509) | ArXiv cs.AI | AI 研究 |
+| 112 | [DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints](https://arxiv.org/abs/2612.47551) | ArXiv cs.AI | AI 研究 |
+| 113 | [Bayesian Optimization for Full Scaling Analysis of Foundation Models](https://arxiv.org/abs/2612.47552) | ArXiv cs.AI | AI 研究 |
+| 114 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](https://arxiv.org/abs/2612.47575) | ArXiv cs.AI | AI 研究 |
+| 115 | [Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization](https://arxiv.org/abs/2612.47603) | ArXiv cs.AI | AI 研究 |
+| 116 | [Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers](https://arxiv.org/abs/2612.47634) | ArXiv cs.AI | AI 研究 |
+| 117 | [StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome](https://arxiv.org/abs/2612.47639) | ArXiv cs.AI | AI 研究 |
+| 118 | [Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding](https://arxiv.org/abs/2612.47640) | ArXiv cs.AI | AI 研究 |
+| 119 | [Block Recurrent Full-Bandwidth Transformer](https://arxiv.org/abs/2612.47666) | ArXiv cs.AI | AI 研究 |
+| 120 | [ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content](https://arxiv.org/abs/2612.47668) | ArXiv cs.AI | AI 研究 |
+| 121 | [Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets](https://arxiv.org/abs/2612.47674) | ArXiv cs.AI | AI 研究 |
+| 122 | [Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics](https://arxiv.org/abs/2612.47700) | ArXiv cs.AI | AI 研究 |
+| 123 | [P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs](https://arxiv.org/abs/2612.47714) | ArXiv cs.AI | AI 研究 |
+| 124 | [Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE](https://arxiv.org/abs/2612.47740) | ArXiv cs.AI | AI 研究 |
+| 125 | [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](https://arxiv.org/abs/2612.47745) | ArXiv cs.AI | AI 研究 |
+| 126 | [Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory](https://arxiv.org/abs/2612.47753) | ArXiv cs.AI | AI 研究 |
+| 127 | [AirDive: Selective Corrections for Frozen Robot Policies](https://arxiv.org/abs/2612.47757) | ArXiv cs.AI | AI 研究 |
+| 128 | [Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection](https://arxiv.org/abs/2612.47773) | ArXiv cs.AI | AI 研究 |
+| 129 | [BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing](https://arxiv.org/abs/2612.47797) | ArXiv cs.AI | AI 研究 |
+| 130 | [What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution](https://arxiv.org/abs/2612.47799) | ArXiv cs.AI | AI 研究 |
+| 131 | [Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage](https://arxiv.org/abs/2612.47810) | ArXiv cs.AI | AI 研究 |
+| 132 | [CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments](https://arxiv.org/abs/2612.47817) | ArXiv cs.AI | AI 研究 |
+| 133 | [SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models](https://arxiv.org/abs/2612.47836) | ArXiv cs.AI | AI 研究 |
+| 134 | [Graph Neural Diffusion as the Prior for In-Context Node Classification](https://arxiv.org/abs/2612.47843) | ArXiv cs.AI | AI 研究 |
+| 135 | [OCR Without Neural Nets](https://arxiv.org/abs/2612.47867) | ArXiv cs.AI | AI 研究 |
+| 136 | [Augmented Graph Neural Networks for chemical classification](https://arxiv.org/abs/2612.47896) | ArXiv cs.AI | AI 研究 |
+| 137 | [Universal law of double descent from a single eigenvalue](https://arxiv.org/abs/2612.47897) | ArXiv cs.AI | AI 研究 |
+| 138 | [SM-OPD: Style-Matched On-Policy Distillation by Steering the Teacher](https://arxiv.org/abs/2612.47903) | ArXiv cs.AI | AI 研究 |
+| 139 | [Measuring Gradient Geometry in Language-Model RLVR With Sketched Gradients](https://arxiv.org/abs/2612.47910) | ArXiv cs.AI | AI 研究 |
+| 140 | [PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](https://arxiv.org/abs/2612.47921) | ArXiv cs.AI | AI 研究 |
+| 141 | [RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps](https://arxiv.org/abs/2612.47970) | ArXiv cs.AI | AI 研究 |
+| 142 | [Unsure or Undecided?](https://arxiv.org/abs/2612.47999) | ArXiv cs.AI | AI 研究 |
+| 143 | [Toward Efficient LLM Agents for Emulator-Based Network Experiment Automation](https://arxiv.org/abs/2612.48025) | ArXiv cs.AI | AI 研究 |
+| 144 | [LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models](https://arxiv.org/abs/2612.48061) | ArXiv cs.AI | AI 研究 |
+| 145 | [When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot](https://arxiv.org/abs/2612.48064) | ArXiv cs.AI | AI 研究 |
+| 146 | [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085) | ArXiv cs.AI | AI 研究 |
+| 147 | [Loop Connections: Improving In-Context Learning with Layer-Wise Memory](https://arxiv.org/abs/2612.48093) | ArXiv cs.AI | AI 研究 |
+| 148 | [Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior](https://arxiv.org/abs/2612.48125) | ArXiv cs.AI | AI 研究 |
+| 149 | [Micro-Dynamic Diffusion: Learning 4D Micro-Expression Dynamics via One-Step Conditional Denoising](https://arxiv.org/abs/2612.48139) | ArXiv cs.AI | AI 研究 |
+| 150 | [A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142) | ArXiv cs.AI | AI 研究 |
+| 151 | [Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios](https://arxiv.org/abs/2612.48147) | ArXiv cs.AI | AI 研究 |
+| 152 | [Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents](https://arxiv.org/abs/2612.48151) | ArXiv cs.AI | AI 研究 |
+| 153 | [Flow Map Credit Assignment for Diffusion Reinforcement Learning](https://arxiv.org/abs/2612.48168) | ArXiv cs.AI | AI 研究 |
+| 154 | [TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents](https://arxiv.org/abs/2612.48189) | ArXiv cs.AI | AI 研究 |
+| 155 | [Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery](https://arxiv.org/abs/2612.48191) | ArXiv cs.AI | AI 研究 |
+| 156 | [Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs](https://arxiv.org/abs/2612.48193) | ArXiv cs.AI | AI 研究 |
+| 157 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](https://arxiv.org/abs/2612.48206) | ArXiv cs.AI | AI 研究 |
+| 158 | [Online Fair Division of Mixed Manna with Predictions](https://arxiv.org/abs/2612.48210) | ArXiv cs.AI | AI 研究 |
+| 159 | [vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models](https://arxiv.org/abs/2612.48215) | ArXiv cs.AI | AI 研究 |
+| 160 | [CodeDrive: An Agentic Code World Model for Autonomous Driving](https://arxiv.org/abs/2612.48247) | ArXiv cs.AI | AI 研究 |
+| 161 | [ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282) | ArXiv cs.AI | AI 研究 |
+| 162 | [Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions](https://arxiv.org/abs/2612.48287) | ArXiv cs.AI | AI 研究 |
+| 163 | [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312) | ArXiv cs.AI | AI 研究 |
+| 164 | [Learning from Failures: Verified Edit Distillation for Diffusion Language Models](https://arxiv.org/abs/2612.48324) | ArXiv cs.AI | AI 研究 |
+| 165 | [Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?](https://arxiv.org/abs/2612.48328) | ArXiv cs.AI | AI 研究 |
+| 166 | [Debiasing Text Representations with Modular Latent-Space Operations](https://arxiv.org/abs/2612.48342) | ArXiv cs.AI | AI 研究 |
+| 167 | [InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis](https://arxiv.org/abs/2612.48365) | ArXiv cs.AI | AI 研究 |
+| 168 | [Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks](https://arxiv.org/abs/2612.48396) | ArXiv cs.AI | AI 研究 |
+| 169 | [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](https://arxiv.org/abs/2612.48404) | ArXiv cs.AI | AI 研究 |
+| 170 | [Adaptive Random Forests from Online Learning and Testing by Betting](https://arxiv.org/abs/2612.48424) | ArXiv cs.AI | AI 研究 |
+| 171 | [Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication](https://arxiv.org/abs/2612.48473) | ArXiv cs.AI | AI 研究 |
+| 172 | [What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions](https://arxiv.org/abs/2612.48528) | ArXiv cs.AI | AI 研究 |
+| 173 | [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670) | ArXiv cs.AI | AI 研究 |
+| 174 | [Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence](https://arxiv.org/abs/2612.48680) | ArXiv cs.AI | AI 研究 |
+| 175 | [Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers](https://arxiv.org/abs/2612.48782) | ArXiv cs.AI | AI 研究 |
+| 176 | [Self-evolving AI agents acquire and transfer experimental know-how](https://arxiv.org/abs/2612.48797) | ArXiv cs.AI | AI 研究 |
+| 177 | [Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think](https://arxiv.org/abs/2612.48837) | ArXiv cs.AI | AI 研究 |
+| 178 | [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892) | ArXiv cs.AI | AI 研究 |
+| 179 | [Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts](https://arxiv.org/abs/2612.48925) | ArXiv cs.AI | AI 研究 |
+| 180 | [When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks](https://arxiv.org/abs/2612.48948) | ArXiv cs.AI | AI 研究 |
+| 181 | [LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier](https://arxiv.org/abs/2612.48987) | ArXiv cs.AI | AI 研究 |
+| 182 | [Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions](https://arxiv.org/abs/2612.49032) | ArXiv cs.AI | AI 研究 |
+| 183 | [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) | ArXiv cs.AI | AI 研究 |
+| 184 | [How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration](https://arxiv.org/abs/2612.49050) | ArXiv cs.AI | AI 研究 |
+| 185 | [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](https://arxiv.org/abs/2612.49083) | ArXiv cs.AI | AI 研究 |
+| 186 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124) | ArXiv cs.AI | AI 研究 |
+| 187 | [Threat Protection Configuration for AI-Assisted Programming](https://arxiv.org/abs/2612.49152) | ArXiv cs.AI | AI 研究 |
+| 188 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) | ArXiv cs.AI | AI 研究 |
+| 189 | [RLHF from Heterogeneous Feedback via Personalization and Preference Aggregation](https://arxiv.org/abs/2405.00254) | ArXiv cs.AI | AI 研究 |
+| 190 | [Critic Monotone Envelope for Assisting Reinforcement Learning Agents](https://arxiv.org/abs/2405.18118) | ArXiv cs.AI | AI 研究 |
+| 191 | [RL of Thoughts: Navigating LLM Reasoning with Inference-time Reinforcement Learning](https://arxiv.org/abs/2505.14140) | ArXiv cs.AI | AI 研究 |
+| 192 | [PhyX: Does Your Model Have the "Wits" for Physical Reasoning?](https://arxiv.org/abs/2505.15929) | ArXiv cs.AI | AI 研究 |
+| 193 | [AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition](https://arxiv.org/abs/2602.11348) | ArXiv cs.AI | AI 研究 |
+| 194 | [LithographyAgent: Diversity-Aware Neuro-Symbolic Search Agent for Lithography Discovery with Wet-lab Validation](https://arxiv.org/abs/2603.03686) | ArXiv cs.AI | AI 研究 |
+| 195 | [IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning](https://arxiv.org/abs/2604.15148) | ArXiv cs.AI | AI 研究 |
+| 196 | [Anon: Tunable Adaptivity with Convergence Guarantees](https://arxiv.org/abs/2605.02317) | ArXiv cs.AI | AI 研究 |
+| 197 | [Finite-Time Analysis of MCTS in Continuous POMDP Planning](https://arxiv.org/abs/2605.07703) | ArXiv cs.AI | AI 研究 |
+| 198 | [BenchCAD: A Comprehensive, Industry-Standard Benchmark for Programmatic CAD](https://arxiv.org/abs/2605.10865) | ArXiv cs.AI | AI 研究 |
+| 199 | [Selective Off-Policy Reference Tuning with Plan Guidance](https://arxiv.org/abs/2605.11505) | ArXiv cs.AI | AI 研究 |
+| 200 | [SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061) | ArXiv cs.AI | AI 研究 |
+| 201 | [Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs](https://arxiv.org/abs/2605.21602) | ArXiv cs.AI | AI 研究 |
+| 202 | [Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning](https://arxiv.org/abs/2605.22511) | ArXiv cs.AI | AI 研究 |
+| 203 | [Online Pandora's Box for Contextual LLM Cascading](https://arxiv.org/abs/2606.07392) | ArXiv cs.AI | AI 研究 |
+| 204 | [Mapping Jingle-Jangle Problems in Learner Agency and Autonomy: A Large-Scale Semantic Analysis](https://arxiv.org/abs/2606.10881) | ArXiv cs.AI | AI 研究 |
+| 205 | [Learning to Resolve Knowledge Conflicts: Inductive Rule Learning with Multi-Agent Reasoning](https://arxiv.org/abs/2606.20245) | ArXiv cs.AI | AI 研究 |
+| 206 | [The Human-AI Substitution Principle: When will you be replaced by AI in your organization?](https://arxiv.org/abs/2607.20781) | ArXiv cs.AI | AI 研究 |
+| 207 | [Searching Only Where Paths Branch: Key-Interval Graphs for Optimal Four-Connected Grid Pathfinding](https://arxiv.org/abs/2607.23393) | ArXiv cs.AI | AI 研究 |
+| 208 | [Intertemporal Preference Steering in Qwen3 via Contrastive Activation Addition](https://arxiv.org/abs/2608.03892) | ArXiv cs.AI | AI 研究 |
+| 209 | [KVDiagnosis: Diagnosing KV-Cache Compression Failures in Long-Context Language Models](https://arxiv.org/abs/2608.09412) | ArXiv cs.AI | AI 研究 |
+| 210 | [Who Leads Now? Token-Level Modality Arbitration for Chart-to-Code Generation](https://arxiv.org/abs/2608.15510) | ArXiv cs.AI | AI 研究 |
+| 211 | [Drive, Pack, Fly: The Travelling Thief Problem with Drone](https://arxiv.org/abs/2608.16435) | ArXiv cs.AI | AI 研究 |
+| 212 | [RePolicy: Learning to Select and Apply Safety Policies for Agent Safeguards](https://arxiv.org/abs/2608.24275) | ArXiv cs.AI | AI 研究 |
+| 213 | [Rethinking World Models for Safety-Critical Embodied Systems](https://arxiv.org/abs/2609.03774) | ArXiv cs.AI | AI 研究 |
+| 214 | [FinalityBench: An Effect-Level Benchmark for Agent Decisions Under Delayed and Conflicting Financial Finality](https://arxiv.org/abs/2609.04706) | ArXiv cs.AI | AI 研究 |
+| 215 | [Towards Scalable Data Diversification for Language Model Pretraining via Leverage Score Sampling](https://arxiv.org/abs/2609.32484) | ArXiv cs.AI | AI 研究 |
+| 216 | [ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction](https://arxiv.org/abs/2609.36835) | ArXiv cs.AI | AI 研究 |
+| 217 | [SkillFM: Generating Skills for LLM Agents via Latent Flow Matching](https://arxiv.org/abs/2609.39382) | ArXiv cs.AI | AI 研究 |
+| 218 | [Physics-guided agentic co-design of materials and structures for microwave absorption](https://arxiv.org/abs/2610.01119) | ArXiv cs.AI | AI 研究 |
+| 219 | [EvoCast: Reliable Autonomous Research Agents for Iterative Forecasting Architecture Evolution](https://arxiv.org/abs/2610.04517) | ArXiv cs.AI | AI 研究 |
+| 220 | [BoundaryEvo: Data-Model Co-Evolution at the Capability Boundary for Long-Chain Reasoning Distillation](https://arxiv.org/abs/2610.13285) | ArXiv cs.AI | AI 研究 |
+| 221 | [When Tool Knowledge Remains but Access Fails: Factorized Tool Memory for Continual Tool Learning](https://arxiv.org/abs/2610.15492) | ArXiv cs.AI | AI 研究 |
+| 222 | [EvoProbe: Evaluation-Driven Benchmark Evolution for Cybersecurity Agents](https://arxiv.org/abs/2610.19433) | ArXiv cs.AI | AI 研究 |
+| 223 | [RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport](https://arxiv.org/abs/2610.37281) | ArXiv cs.AI | AI 研究 |
+| 224 | [SEOYUN: Measuring answer recovery from exam pages with AI-Faker](https://arxiv.org/abs/2611.26033) | ArXiv cs.AI | AI 研究 |
+| 225 | [Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments](https://arxiv.org/abs/2611.37136) | ArXiv cs.AI | AI 研究 |
+| 226 | [Delegate Only the Hard Ones: Difficulty-Aware RL for Efficient Hybrid Intelligence](https://arxiv.org/abs/2612.01473) | ArXiv cs.AI | AI 研究 |
+| 227 | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](https://arxiv.org/abs/2612.03803) | ArXiv cs.AI | AI 研究 |
+| 228 | [Inferring cognitive profiles with cognition-conditioned deep inverse planning](https://arxiv.org/abs/2612.04336) | ArXiv cs.AI | AI 研究 |
+| 229 | [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005) | ArXiv cs.AI | AI 研究 |
+| 230 | [EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding](https://arxiv.org/abs/2612.09566) | ArXiv cs.AI | AI 研究 |
+| 231 | [From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials](https://arxiv.org/abs/2612.20010) | ArXiv cs.AI | AI 研究 |
+| 232 | [Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards](https://arxiv.org/abs/2612.21862) | ArXiv cs.AI | AI 研究 |
+| 233 | [Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28937) | ArXiv cs.AI | AI 研究 |
+| 234 | [A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation](https://arxiv.org/abs/2612.30235) | ArXiv cs.AI | AI 研究 |
+| 235 | [DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering](https://arxiv.org/abs/2612.31885) | ArXiv cs.AI | AI 研究 |
+| 236 | [LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models](https://arxiv.org/abs/2612.35269) | ArXiv cs.AI | AI 研究 |
+| 237 | [Model and Harness: Execution Repairs and Policy Adaptation in Pac-Man](https://arxiv.org/abs/2612.38505) | ArXiv cs.AI | AI 研究 |
+| 238 | [Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks](https://arxiv.org/abs/2612.38902) | ArXiv cs.AI | AI 研究 |
+| 239 | [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990) | ArXiv cs.AI | AI 研究 |
+| 240 | [KissChess: Two Paths to Victory](https://arxiv.org/abs/2612.41516) | ArXiv cs.AI | AI 研究 |
+| 241 | [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](https://arxiv.org/abs/2612.42483) | ArXiv cs.AI | AI 研究 |
+| 242 | [Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging](https://arxiv.org/abs/2612.45919) | ArXiv cs.AI | AI 研究 |
+| 243 | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](https://arxiv.org/abs/2612.47006) | ArXiv cs.AI | AI 研究 |
+| 244 | [TIGeR: Unifying Text-to-Image Generation and Retrieval with Large Multimodal Models](https://arxiv.org/abs/2406.05814) | ArXiv cs.AI | AI 研究 |
+| 245 | [Identifying and Solving Conditional Image Leakage in Image-to-Video Diffusion Model](https://arxiv.org/abs/2406.15735) | ArXiv cs.AI | AI 研究 |
+| 246 | [Mutual Theory of Mind in Human-AI Collaboration: An Empirical Study with LLM-driven AI Agents in a Real-time Shared Workspace Task](https://arxiv.org/abs/2409.08811) | ArXiv cs.AI | AI 研究 |
+| 247 | [Certified Training with Branch-and-Bound for Lyapunov-stable Neural Control](https://arxiv.org/abs/2411.18235) | ArXiv cs.AI | AI 研究 |
+| 248 | [OCRBench v2: An Improved Benchmark for Evaluating Large Multimodal Models on Visual Text Localization and Reasoning](https://arxiv.org/abs/2501.00321) | ArXiv cs.AI | AI 研究 |
+| 249 | [SageAttention2++: A More Efficient Implementation of SageAttention2](https://arxiv.org/abs/2505.21136) | ArXiv cs.AI | AI 研究 |
+| 250 | [Spectral-Inspired Neural Operator Learning with Limited Data and Unknown Physics](https://arxiv.org/abs/2505.21573) | ArXiv cs.AI | AI 研究 |
+| 251 | [LoopNav: Benchmarking Spatial Consistency in World Models](https://arxiv.org/abs/2505.22976) | ArXiv cs.AI | AI 研究 |
+| 252 | [Improving Reliability and Explainability of Medical Question Answering through Atomic Fact Checking in Retrieval-Augmented LLMs](https://arxiv.org/abs/2505.24830) | ArXiv cs.AI | AI 研究 |
+| 253 | [Constrained Sliced Wasserstein Embedding](https://arxiv.org/abs/2506.02203) | ArXiv cs.AI | AI 研究 |
+| 254 | [Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population](https://arxiv.org/abs/2506.03177) | ArXiv cs.AI | AI 研究 |
+| 255 | [One-Step Diffusion for Detail-Rich and Temporally Consistent Video Super-Resolution](https://arxiv.org/abs/2506.15591) | ArXiv cs.AI | AI 研究 |
+| 256 | [Rethinking Group Recommender Systems in the Era of Generative AI: From One-Shot Recommendations to Conversational Group Decision Support](https://arxiv.org/abs/2507.00535) | ArXiv cs.AI | AI 研究 |
+| 257 | [A Versatile Pathology Co-pilot via Reasoning Enhanced Multimodal Large Language Model](https://arxiv.org/abs/2507.17303) | ArXiv cs.AI | AI 研究 |
+| 258 | [ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks](https://arxiv.org/abs/2508.01943) | ArXiv cs.AI | AI 研究 |
+| 259 | [OPERA: A Reinforcement Learning--Enhanced Orchestrated Planner-Executor Architecture for Reasoning-Oriented Multi-Hop Retrieval](https://arxiv.org/abs/2508.16438) | ArXiv cs.AI | AI 研究 |
+| 260 | [SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse-Linear Attention](https://arxiv.org/abs/2509.24006) | ArXiv cs.AI | AI 研究 |
+| 261 | [SeMoBridge: A Semantic Modality Bridge for Intra-Modal Alignment in CLIP](https://arxiv.org/abs/2509.26036) | ArXiv cs.AI | AI 研究 |
+| 262 | [UniShield: An Adaptive Multi-Agent Framework for Unified Forgery Image Detection and Localization](https://arxiv.org/abs/2510.03161) | ArXiv cs.AI | AI 研究 |
+| 263 | [Contrastive Weak-to-strong Generalization](https://arxiv.org/abs/2510.07884) | ArXiv cs.AI | AI 研究 |
+| 264 | [Latent Diffusion Model without Variational Autoencoder](https://arxiv.org/abs/2510.15301) | ArXiv cs.AI | AI 研究 |
+| 265 | [MNO: Multiscale Neural Operator for 3D Computational Fluid Dynamics](https://arxiv.org/abs/2510.16071) | ArXiv cs.AI | AI 研究 |
+| 266 | [Hierarchical Spatial-Frequency Aggregation for Spectral Deconvolution Imaging](https://arxiv.org/abs/2511.06751) | ArXiv cs.AI | AI 研究 |
+| 267 | [Rectified SpaAttn: Revisiting Attention Sparsity for Efficient Video Generation](https://arxiv.org/abs/2511.19835) | ArXiv cs.AI | AI 研究 |
+| 268 | [REAP: Towards Effective Training-Free Chemical Reasoning with Explicit Atomic Priors](https://arxiv.org/abs/2512.19240) | ArXiv cs.AI | AI 研究 |
+| 269 | [LLM-I2I: Offline Data Augmentation with Large Language Models for Item-to-Item Retrieval](https://arxiv.org/abs/2512.21595) | ArXiv cs.AI | AI 研究 |
+| 270 | [Real-Time Wildfire Localization on the NASA Autonomous Modular Sensor using Deep Learning](https://arxiv.org/abs/2601.14475) | ArXiv cs.AI | AI 研究 |
+| 271 | [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/abs/2602.02276) | ArXiv cs.AI | AI 研究 |
+| 272 | [Improve Large Language Model Systems with User Logs](https://arxiv.org/abs/2602.06470) | ArXiv cs.AI | AI 研究 |
+| 273 | [Mitigating Translationese Bias in Multilingual LLM-as-a-Judge via Disentangled Information Bottleneck](https://arxiv.org/abs/2603.10351) | ArXiv cs.AI | AI 研究 |
+| 274 | [Modeling Stage-wise Evolution of User Interests for News Recommendation](https://arxiv.org/abs/2603.10471) | ArXiv cs.AI | AI 研究 |
+| 275 | [Psychophysics of Number in Language Models: Scale, Spread and Boundaries](https://arxiv.org/abs/2603.20642) | ArXiv cs.AI | AI 研究 |
+| 276 | [Bounding Shapley Shares in Redundant Teams by Solo, Removal and Half-Team Trials](https://arxiv.org/abs/2604.14386) | ArXiv cs.AI | AI 研究 |
+| 277 | [Rewarding the Scientific Process: Process-Level Reward Modeling for Agentic Data Analysis](https://arxiv.org/abs/2604.24198) | ArXiv cs.AI | AI 研究 |
+| 278 | [DeepTutor: Towards Agentic Personalized Tutoring](https://arxiv.org/abs/2604.26962) | ArXiv cs.AI | AI 研究 |
+| 279 | [Starting Times for Identical Jobs Whose Memory Use Grows Until They End](https://arxiv.org/abs/2605.00528) | ArXiv cs.AI | AI 研究 |
+| 280 | [Revisiting Mixture Policies in Entropy-Regularized Actor-Critic](https://arxiv.org/abs/2605.09157) | ArXiv cs.AI | AI 研究 |
+| 281 | [Are Exponential Schedules Best on Average?](https://arxiv.org/abs/2605.09781) | ArXiv cs.AI | AI 研究 |
+| 282 | [Same Past, Different Goal: Hybrid Career Recommendation with Learned Arrival Probabilities](https://arxiv.org/abs/2605.24155) | ArXiv cs.AI | AI 研究 |
+| 283 | [Class Coverage Drives Low-Budget Label-Free Context Selection for Tabular Foundation Models](https://arxiv.org/abs/2605.27254) | ArXiv cs.AI | AI 研究 |
+| 284 | [From Context Distillation to Latent Memory Management: Selecting and Activating Distilled Memories](https://arxiv.org/abs/2605.28889) | ArXiv cs.AI | AI 研究 |
+| 285 | [ESPO: Early-Stopping Proximal Policy Optimization](https://arxiv.org/abs/2605.29860) | ArXiv cs.AI | AI 研究 |
+| 286 | [Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference](https://arxiv.org/abs/2605.31239) | ArXiv cs.AI | AI 研究 |
+| 287 | [Agentic Authoring of Multiscale and Multiview Visualizations in Genomics](https://arxiv.org/abs/2606.00370) | ArXiv cs.AI | AI 研究 |
+| 288 | [The Score Hamiltonian: Mapping Diffusion to Adiabatic Transport](https://arxiv.org/abs/2606.05217) | ArXiv cs.AI | AI 研究 |
+| 289 | [Human genetic evidence is associated with drug approval across therapeutic areas: an observational analysis of 26,278 target-disease pairs with temporal validation and feature ablation](https://arxiv.org/abs/2606.14823) | ArXiv cs.AI | AI 研究 |
+| 290 | [Training and Evaluating Diffusion Policies with Long Context Lengths](https://arxiv.org/abs/2606.16447) | ArXiv cs.AI | AI 研究 |
+| 291 | [Inverting the Bellman Equation: From $Q$-Values to World Models](https://arxiv.org/abs/2606.21173) | ArXiv cs.AI | AI 研究 |
+| 292 | [FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement](https://arxiv.org/abs/2607.01111) | ArXiv cs.AI | AI 研究 |
+| 293 | [EvoGUI: An Evolution-Aware Benchmark for GUI State-Transition Understanding](https://arxiv.org/abs/2607.17050) | ArXiv cs.AI | AI 研究 |
+| 294 | [FL-OA: A Byzantine-Robust Federated Learning Framework with Outsourced Auditing for Intelligent Devices](https://arxiv.org/abs/2608.01095) | ArXiv cs.AI | AI 研究 |
+| 295 | [Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting](https://arxiv.org/abs/2608.01857) | ArXiv cs.AI | AI 研究 |
+| 296 | [Who Should Be Generated? Justifying Demographic Targets in Open-Ended Generation](https://arxiv.org/abs/2608.02551) | ArXiv cs.AI | AI 研究 |
+| 297 | [InternW0: A Foundational Physical World Model for Efficient Real-World Interactions](https://arxiv.org/abs/2609.27656) | ArXiv cs.AI | AI 研究 |
+| 298 | [DOHF: Online Diffusion Fine-tuning with Doob's h-transform Guidance](https://arxiv.org/abs/2609.31882) | ArXiv cs.AI | AI 研究 |
+| 299 | [CRJudgeBench: Can AI Detect Plausible but Invalid Code Reviews?](https://arxiv.org/abs/2609.37216) | ArXiv cs.AI | AI 研究 |
+| 300 | [Retrieval-Centric Deep Learning in Growing Nonparametric Neural Networks](https://arxiv.org/abs/2610.03858) | ArXiv cs.AI | AI 研究 |
+| 301 | [Emergent Inverse-Depth Scaling From Nonlinearity In Attention](https://arxiv.org/abs/2610.11063) | ArXiv cs.AI | AI 研究 |
+| 302 | [RELAY: Selective Self-Distillation with Adaptive Teacher Retirement for Rubric-Based Reinforcement Learning](https://arxiv.org/abs/2610.17623) | ArXiv cs.AI | AI 研究 |
+| 303 | [Mosaic: Multi-Session Agentic Reinforcement Learning](https://arxiv.org/abs/2610.22174) | ArXiv cs.AI | AI 研究 |
+| 304 | [One Evaluation Is Enough: Inversion-Free Image Editing with Trajectory Correction](https://arxiv.org/abs/2610.30827) | ArXiv cs.AI | AI 研究 |
+| 305 | [ChoreoStudio: Planning What, When, and Who in Music-Driven Group Choreography](https://arxiv.org/abs/2610.32325) | ArXiv cs.AI | AI 研究 |
+| 306 | [TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents](https://arxiv.org/abs/2610.40276) | ArXiv cs.AI | AI 研究 |
+| 307 | [EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models](https://arxiv.org/abs/2611.06748) | ArXiv cs.AI | AI 研究 |
+| 308 | [Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts](https://arxiv.org/abs/2611.28732) | ArXiv cs.AI | AI 研究 |
+| 309 | [Bridging the Semantic Gap from Natural Language Specifications to RTL with Layered Formal Guidance](https://arxiv.org/abs/2611.30766) | ArXiv cs.AI | AI 研究 |
+| 310 | [Predicting Rare-Mode Collapse in Recursive Generative Training from Single-Generation Calibration](https://arxiv.org/abs/2611.30897) | ArXiv cs.AI | AI 研究 |
+| 311 | [PEACE-TEST-PROTOCOL: Optical access to exam papers and the limits of text recovery](https://arxiv.org/abs/2611.31299) | ArXiv cs.AI | AI 研究 |
+| 312 | [MOSAIC: Memory-Organized Search with Anti-Imitation Crossover for Training-Free Microarchitecture Optimization](https://arxiv.org/abs/2611.31733) | ArXiv cs.AI | AI 研究 |
+| 313 | [Inferring Interatomic Potentials from Dynamical Observables without Differentiating Trajectories](https://arxiv.org/abs/2611.32851) | ArXiv cs.AI | AI 研究 |
+| 314 | [From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming](https://arxiv.org/abs/2611.37342) | ArXiv cs.AI | AI 研究 |
+| 315 | [Beyond Trip Completion: Evaluating User Experience with LLM Driving Agents in Dynamic Cities](https://arxiv.org/abs/2611.39889) | ArXiv cs.AI | AI 研究 |
+| 316 | [Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization](https://arxiv.org/abs/2612.00626) | ArXiv cs.AI | AI 研究 |
+| 317 | [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code](https://arxiv.org/abs/2612.01056) | ArXiv cs.AI | AI 研究 |
+| 318 | [Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414) | ArXiv cs.AI | AI 研究 |
+| 319 | [Learned Hindsight Credit Assignment for Long-Horizon LLM Agents](https://arxiv.org/abs/2612.09361) | ArXiv cs.AI | AI 研究 |
+| 320 | [MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892) | ArXiv cs.AI | AI 研究 |
+| 321 | [WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding](https://arxiv.org/abs/2612.21876) | ArXiv cs.AI | AI 研究 |
+| 322 | [Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective](https://arxiv.org/abs/2612.33022) | ArXiv cs.AI | AI 研究 |
+| 323 | [Multiplexer: Shaping Web Agents as Standing Information Needs Evolve](https://arxiv.org/abs/2612.33723) | ArXiv cs.AI | AI 研究 |
+| 324 | [AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills](https://arxiv.org/abs/2612.38166) | ArXiv cs.AI | AI 研究 |
+| 325 | [DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation](https://arxiv.org/abs/2612.40697) | ArXiv cs.AI | AI 研究 |
+| 326 | [MeshPrior: Training-Time 3D Supervision for Photorealistic Generation](https://arxiv.org/abs/2612.41529) | ArXiv cs.AI | AI 研究 |
+| 327 | [Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence](https://arxiv.org/abs/2612.44398) | ArXiv cs.AI | AI 研究 |
+| 328 | [A Few Advantage Signs Can Make or Break On-Policy Distillation](https://arxiv.org/abs/2612.44503) | ArXiv cs.AI | AI 研究 |
+| 329 | [PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair](https://arxiv.org/abs/2612.44616) | ArXiv cs.AI | AI 研究 |
+| 330 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) | ArXiv cs.AI | AI 研究 |
+| 331 | [A test suite for reconciling quantum theory and gravity](https://arxiv.org/abs/2612.45221) | ArXiv cs.AI | AI 研究 |
+| 332 | [When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data](https://arxiv.org/abs/2612.47037) | ArXiv cs.AI | AI 研究 |
+| 333 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086) | ArXiv cs.AI | AI 研究 |
+| 334 | [Rotary Transformers Recognize No New Regular Languages](https://arxiv.org/abs/2612.47198) | ArXiv cs.LG | AI 研究 |
+| 335 | [EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction](https://arxiv.org/abs/2612.47216) | ArXiv cs.LG | AI 研究 |
+| 336 | [CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing](https://arxiv.org/abs/2612.47239) | ArXiv cs.LG | AI 研究 |
+| 337 | [Lost in Discretization: Which Conservation Laws Survive Gradient Steps?](https://arxiv.org/abs/2612.47272) | ArXiv cs.LG | AI 研究 |
+| 338 | [Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix](https://arxiv.org/abs/2612.47336) | ArXiv cs.LG | AI 研究 |
+| 339 | [SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification](https://arxiv.org/abs/2612.47360) | ArXiv cs.LG | AI 研究 |
+| 340 | [A Paraconsistent Logic of Contexts for Feed-forward Neural Networks: a Kochen-Specker Analogue of Layerwise Representation and Reconciliation](https://arxiv.org/abs/2612.47385) | ArXiv cs.LG | AI 研究 |
+| 341 | [GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation](https://arxiv.org/abs/2612.47387) | ArXiv cs.LG | AI 研究 |
+| 342 | [What Layer Imbalances Guarantee in Deep Linear Networks](https://arxiv.org/abs/2612.47420) | ArXiv cs.LG | AI 研究 |
+| 343 | [Hardness Is Not Enough: What Contrastive Error Audits Identify](https://arxiv.org/abs/2612.47423) | ArXiv cs.LG | AI 研究 |
+| 344 | [User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages](https://arxiv.org/abs/2612.47464) | ArXiv cs.LG | AI 研究 |
+| 345 | [Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation](https://arxiv.org/abs/2612.47477) | ArXiv cs.LG | AI 研究 |
+| 346 | [Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion](https://arxiv.org/abs/2612.47489) | ArXiv cs.LG | AI 研究 |
+| 347 | [Foresighter: Thinking Beyond the Next Token](https://arxiv.org/abs/2612.47510) | ArXiv cs.LG | AI 研究 |
+| 348 | [Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition](https://arxiv.org/abs/2612.47530) | ArXiv cs.LG | AI 研究 |
+| 349 | [Neural Transition Stitching: Offline RL without Deep Value Functions](https://arxiv.org/abs/2612.47550) | ArXiv cs.LG | AI 研究 |
+| 350 | [Recovering Pruned MoEs by Adapting Expert Outputs](https://arxiv.org/abs/2612.47585) | ArXiv cs.LG | AI 研究 |
+| 351 | [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](https://arxiv.org/abs/2612.47605) | ArXiv cs.LG | AI 研究 |
+| 352 | [PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding](https://arxiv.org/abs/2612.47627) | ArXiv cs.LG | AI 研究 |
+| 353 | [Attribution-Constrained SMOTE: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification](https://arxiv.org/abs/2612.47659) | ArXiv cs.LG | AI 研究 |
+| 354 | [A causal residual-state correction framework for industrial time-series forecasting: Coordinating observation feedback and operating-state constraints](https://arxiv.org/abs/2612.47692) | ArXiv cs.LG | AI 研究 |
+| 355 | [Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters](https://arxiv.org/abs/2612.47706) | ArXiv cs.LG | AI 研究 |
+| 356 | [AutoCLS: Automated Transfer of Contrastive Learning Strategies Across Time Series Datasets](https://arxiv.org/abs/2612.47726) | ArXiv cs.LG | AI 研究 |
+| 357 | [Predicting Missing Link Weights in Dynamically Weighted Directed Networks via Bilinear-Coupled Nonlinear Tensor Factorization](https://arxiv.org/abs/2612.47728) | ArXiv cs.LG | AI 研究 |
+| 358 | [Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network](https://arxiv.org/abs/2612.47737) | ArXiv cs.LG | AI 研究 |
+| 359 | [ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction](https://arxiv.org/abs/2612.47778) | ArXiv cs.LG | AI 研究 |
+| 360 | [More Models or More Samples? Budget-Aware Selection for Correlated LLM Ensembles](https://arxiv.org/abs/2612.47784) | ArXiv cs.LG | AI 研究 |
+| 361 | [DrTab: Adapting Tabular Foundation Models for General, Industrial, and Scientific Applications via Diagnosis, Revision, and Re-reading](https://arxiv.org/abs/2612.47794) | ArXiv cs.LG | AI 研究 |
+| 362 | [PRISM: Pseudo-label Reliability and Imbalance-Sensitive Modeling for Stream Classification](https://arxiv.org/abs/2612.47849) | ArXiv cs.LG | AI 研究 |
+| 363 | [ADAPTIVE: Geometry-Aware Compression for Offline Distillation](https://arxiv.org/abs/2612.47858) | ArXiv cs.LG | AI 研究 |
+| 364 | [The Topology and Geometry of Error Floors in Learning: SCNNs and Other Causal Learners under Noisy Hodge Laplacian Feedback](https://arxiv.org/abs/2612.47871) | ArXiv cs.LG | AI 研究 |
+| 365 | [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) | ArXiv cs.LG | AI 研究 |
+| 366 | [RL-SPAI: Algebraically Guided Reinforcement Learning for Sparse Approximate Inverse Preconditioning](https://arxiv.org/abs/2612.47904) | ArXiv cs.LG | AI 研究 |
+| 367 | [Beyond Expensive Simulations: Trustworthy Machine Learning Surrogates for Scalable Geophysical Predictions](https://arxiv.org/abs/2612.47914) | ArXiv cs.LG | AI 研究 |
+| 368 | [Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection](https://arxiv.org/abs/2612.47955) | ArXiv cs.LG | AI 研究 |
+| 369 | [Graded Sigma-Pi Layers: Optimal Width and Sharp Quadratic Approximation](https://arxiv.org/abs/2612.48013) | ArXiv cs.LG | AI 研究 |
+| 370 | [Rethinking Historical Exogenous Sequence Encoding for Time Series Forecasting with Known Future Exogenous Variables](https://arxiv.org/abs/2612.48031) | ArXiv cs.LG | AI 研究 |
+| 371 | [WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention](https://arxiv.org/abs/2612.48034) | ArXiv cs.LG | AI 研究 |
+| 372 | [Canopy Gradient Descent Achieves a $T^{-27/20}$ Rate with Randomized Step Lengths](https://arxiv.org/abs/2612.48042) | ArXiv cs.LG | AI 研究 |
+| 373 | [Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models](https://arxiv.org/abs/2612.48044) | ArXiv cs.LG | AI 研究 |
+| 374 | [Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes](https://arxiv.org/abs/2612.48056) | ArXiv cs.LG | AI 研究 |
+| 375 | [The Precision Trap in Continual Low-Precision Adaptation](https://arxiv.org/abs/2612.48059) | ArXiv cs.LG | AI 研究 |
+| 376 | [DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation](https://arxiv.org/abs/2612.48082) | ArXiv cs.LG | AI 研究 |
+| 377 | [PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents](https://arxiv.org/abs/2612.48089) | ArXiv cs.LG | AI 研究 |
+| 378 | [Certified Deep Large-Margin SVDD for Robust Anomaly Detection](https://arxiv.org/abs/2612.48106) | ArXiv cs.LG | AI 研究 |
+| 379 | [Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling](https://arxiv.org/abs/2612.48169) | ArXiv cs.LG | AI 研究 |
+| 380 | [Does the Validation Protocol Change the Verdict? Spatial and Temporal Transferability of Machine-Learning Air-Quality Models Across Beijing's Monitoring Network](https://arxiv.org/abs/2612.48175) | ArXiv cs.LG | AI 研究 |
+| 381 | [Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching](https://arxiv.org/abs/2612.48177) | ArXiv cs.LG | AI 研究 |
+| 382 | [The Price of Batching in Top-k Selection](https://arxiv.org/abs/2612.48209) | ArXiv cs.LG | AI 研究 |
+| 383 | [What Heuristic Learning Leaves Behind](https://arxiv.org/abs/2612.48218) | ArXiv cs.LG | AI 研究 |
+| 384 | [HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting](https://arxiv.org/abs/2612.48250) | ArXiv cs.LG | AI 研究 |
+| 385 | [Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.48261) | ArXiv cs.LG | AI 研究 |
+| 386 | [Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies](https://arxiv.org/abs/2612.48263) | ArXiv cs.LG | AI 研究 |
+| 387 | [Kill Matching: learning to generate structured data with killed Markov chains](https://arxiv.org/abs/2612.48278) | ArXiv cs.LG | AI 研究 |
+| 388 | [JOEP: Joint Observation-Extrapolation Planning for Diffusion Caching](https://arxiv.org/abs/2612.48391) | ArXiv cs.LG | AI 研究 |
+| 389 | [Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding](https://arxiv.org/abs/2612.48395) | ArXiv cs.LG | AI 研究 |
+| 390 | [tabrun: A Speedrun for Tabular Foundation Models](https://arxiv.org/abs/2612.48398) | ArXiv cs.LG | AI 研究 |
+| 391 | [Tensor Compression and Mixture-of-Paths Sampling for Density Ratio Estimation under Weak Overlap](https://arxiv.org/abs/2612.48405) | ArXiv cs.LG | AI 研究 |
+| 392 | [When to Check in Batched pass@k](https://arxiv.org/abs/2612.48406) | ArXiv cs.LG | AI 研究 |
+| 393 | [Rescue, Don't Spoil: Expected Gain Ranking for Single-Check Routing to the Cloud](https://arxiv.org/abs/2612.48412) | ArXiv cs.LG | AI 研究 |
+| 394 | [PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.48432) | ArXiv cs.LG | AI 研究 |
+| 395 | [KL convergence of SGLD algorithm under a fourth-moment stochastic-gradient noise assumption](https://arxiv.org/abs/2612.48437) | ArXiv cs.LG | AI 研究 |
+| 396 | [Which Answers Must Be Kept Exactly?](https://arxiv.org/abs/2612.48463) | ArXiv cs.LG | AI 研究 |
+| 397 | [Successor Targets for Representation Alignment in Decoder-Free World Models](https://arxiv.org/abs/2612.48464) | ArXiv cs.LG | AI 研究 |
+| 398 | [Minimax Universal Encoder Libraries](https://arxiv.org/abs/2612.48516) | ArXiv cs.LG | AI 研究 |
+| 399 | [Sleep Is All You Need](https://arxiv.org/abs/2612.48527) | ArXiv cs.LG | AI 研究 |
+| 400 | [Diffusion-Conditioned QUBO Refinement for Capacitated Vehicle Routing](https://arxiv.org/abs/2612.48532) | ArXiv cs.LG | AI 研究 |
+| 401 | [Risk-Averse Counterfactual Decision-Making under Bandit Feedback](https://arxiv.org/abs/2612.48563) | ArXiv cs.LG | AI 研究 |
+| 402 | [What a Clustering Quote Is Worth: A Resolution Floor and a Sampling Certificate for Label-Free Selection](https://arxiv.org/abs/2612.48568) | ArXiv cs.LG | AI 研究 |
+| 403 | [They Train the Fusion. We Measure It](https://arxiv.org/abs/2612.48577) | ArXiv cs.LG | AI 研究 |
+| 404 | [MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference](https://arxiv.org/abs/2612.48579) | ArXiv cs.LG | AI 研究 |
+| 405 | [Visualizing the Evolution of High-Dimensional Data with Temporal UMAP](https://arxiv.org/abs/2612.48599) | ArXiv cs.LG | AI 研究 |
+| 406 | [Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers](https://arxiv.org/abs/2612.48620) | ArXiv cs.LG | AI 研究 |
+| 407 | [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://arxiv.org/abs/2612.48633) | ArXiv cs.LG | AI 研究 |
+| 408 | [AdaWrite: Adaptive Write Depth Routing for Test-Time Training](https://arxiv.org/abs/2612.48634) | ArXiv cs.LG | AI 研究 |
+| 409 | [Boundary-Conditioned Learning of Muscle Capacity Dynamics from Sparse MVC Measurements and sEMG:A Pontryagin Boundary-Value Network for Predicting Post-Activity Maximal Voluntary Contraction](https://arxiv.org/abs/2612.48664) | ArXiv cs.LG | AI 研究 |
+| 410 | [AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads](https://arxiv.org/abs/2612.48724) | ArXiv cs.LG | AI 研究 |
+| 411 | [Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search](https://arxiv.org/abs/2612.48763) | ArXiv cs.LG | AI 研究 |
+| 412 | [Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory](https://arxiv.org/abs/2612.48768) | ArXiv cs.LG | AI 研究 |
+| 413 | [LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing](https://arxiv.org/abs/2612.48787) | ArXiv cs.LG | AI 研究 |
+| 414 | [InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains](https://arxiv.org/abs/2612.48839) | ArXiv cs.LG | AI 研究 |
+| 415 | [Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI](https://arxiv.org/abs/2612.48861) | ArXiv cs.LG | AI 研究 |
+| 416 | [HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.48879) | ArXiv cs.LG | AI 研究 |
+| 417 | [Reproducing Three Knowledge Tracing Models](https://arxiv.org/abs/2612.48888) | ArXiv cs.LG | AI 研究 |
+| 418 | [How Robust are Diffusion Classifiers to Data Poisoning Attacks?](https://arxiv.org/abs/2612.48958) | ArXiv cs.LG | AI 研究 |
+| 419 | [Sublinear Regret for Online Distributionally Robust Average-Reward MDPs](https://arxiv.org/abs/2612.48973) | ArXiv cs.LG | AI 研究 |
+| 420 | [In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations](https://arxiv.org/abs/2612.48998) | ArXiv cs.LG | AI 研究 |
+| 421 | [Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses](https://arxiv.org/abs/2612.49010) | ArXiv cs.LG | AI 研究 |
+| 422 | [Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning](https://arxiv.org/abs/2612.49037) | ArXiv cs.LG | AI 研究 |
+| 423 | [Depth Bounds for 1-Lipschitz Neural Networks](https://arxiv.org/abs/2612.49038) | ArXiv cs.LG | AI 研究 |
+| 424 | [AGAM: Alignment-Gated Momentum For Deep Learning Optimization](https://arxiv.org/abs/2612.49043) | ArXiv cs.LG | AI 研究 |
+| 425 | [Learning with empirical measures: practical transformers with universality guarantees](https://arxiv.org/abs/2612.49054) | ArXiv cs.LG | AI 研究 |
+| 426 | [Multiscale Label Manifolds for Label Distribution Learning](https://arxiv.org/abs/2612.49103) | ArXiv cs.LG | AI 研究 |
+| 427 | [When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing](https://arxiv.org/abs/2612.49105) | ArXiv cs.LG | AI 研究 |
+| 428 | [Learning When to Forget at Long Contexts](https://arxiv.org/abs/2612.49109) | ArXiv cs.LG | AI 研究 |
+| 429 | [Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models](https://arxiv.org/abs/2612.49111) | ArXiv cs.LG | AI 研究 |
+| 430 | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](https://arxiv.org/abs/2612.49125) | ArXiv cs.LG | AI 研究 |
+| 431 | [Steering and certified editing with nearest prototypes](https://arxiv.org/abs/2612.49148) | ArXiv cs.LG | AI 研究 |
+| 432 | [Reinforcement Learning Control of Information Erasure in Quantum Error Correction](https://arxiv.org/abs/2611.38575) | ArXiv cs.LG | AI 研究 |
+| 433 | [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167) | ArXiv cs.LG | AI 研究 |
+| 434 | [Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips](https://arxiv.org/abs/2612.47238) | ArXiv cs.LG | AI 研究 |
+| 435 | [Physics-informed learning of molecular mechanics force fields from first principles](https://arxiv.org/abs/2612.47270) | ArXiv cs.LG | AI 研究 |
+| 436 | [Sparse by design: block preconditioners for gated extreme learning machines](https://arxiv.org/abs/2612.47275) | ArXiv cs.LG | AI 研究 |
+| 437 | [Recovering variant-effect signals beyond protein language model likelihood](https://arxiv.org/abs/2612.47314) | ArXiv cs.LG | AI 研究 |
+| 438 | [OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE](https://arxiv.org/abs/2612.47335) | ArXiv cs.LG | AI 研究 |
+| 439 | [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](https://arxiv.org/abs/2612.47340) | ArXiv cs.LG | AI 研究 |
+| 440 | [SHIFT: Variance-aware Flow Transport in Gene Space for Single-Cell Perturbation Response Prediction](https://arxiv.org/abs/2612.47357) | ArXiv cs.LG | AI 研究 |
+| 441 | [Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime](https://arxiv.org/abs/2612.47364) | ArXiv cs.LG | AI 研究 |
+| 442 | [Causal Mask in One Neuron](https://arxiv.org/abs/2612.47381) | ArXiv cs.LG | AI 研究 |
+| 443 | [Weighted Entropic Optimal Transport: iterative learning algorithm for data quality scoring](https://arxiv.org/abs/2612.47394) | ArXiv cs.LG | AI 研究 |
+| 444 | [Outcome Testing and Grounding for Action-Conditioned Video World Models](https://arxiv.org/abs/2612.47408) | ArXiv cs.LG | AI 研究 |
+| 445 | [DECOY: Decoy Image Pairs for Robust Vision-Language Judge Rewards](https://arxiv.org/abs/2612.47409) | ArXiv cs.LG | AI 研究 |
+| 446 | [Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling](https://arxiv.org/abs/2612.47415) | ArXiv cs.LG | AI 研究 |
+| 447 | [Zero-shot Puncture Detection for Soft Robots with a Single IMU](https://arxiv.org/abs/2612.47452) | ArXiv cs.LG | AI 研究 |
+| 448 | [What You See Is What You Fix: Measuring the Blind Spots of Concept Drift Adaptation](https://arxiv.org/abs/2612.47456) | ArXiv cs.LG | AI 研究 |
+| 449 | [Propagate Till You Make It: Fine Shape Registration via Horizontal Random Walks in Shape Space](https://arxiv.org/abs/2612.47479) | ArXiv cs.LG | AI 研究 |
+| 450 | [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505) | ArXiv cs.LG | AI 研究 |
+| 451 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](https://arxiv.org/abs/2612.47553) | ArXiv cs.LG | AI 研究 |
+| 452 | [SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models](https://arxiv.org/abs/2612.47561) | ArXiv cs.LG | AI 研究 |
+| 453 | [Hamiltonian mechanics of second-order optimizers and the Green function of training-data attribution](https://arxiv.org/abs/2612.47586) | ArXiv cs.LG | AI 研究 |
+| 454 | [Object-Specific Spatial Biases in Diffusion Noise](https://arxiv.org/abs/2612.47593) | ArXiv cs.LG | AI 研究 |
+| 455 | [When Do Spatial Relations Become Predictable in Diffusion Models?](https://arxiv.org/abs/2612.47597) | ArXiv cs.LG | AI 研究 |
+| 456 | [Learning Constrained Transport Maps for Generative Models](https://arxiv.org/abs/2612.47619) | ArXiv cs.LG | AI 研究 |
+| 457 | [One Slot for Delayed Expert Feedback: Calibrating Requests with Duration Signals](https://arxiv.org/abs/2612.47656) | ArXiv cs.LG | AI 研究 |
+| 458 | [ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation](https://arxiv.org/abs/2612.47658) | ArXiv cs.LG | AI 研究 |
+| 459 | [VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression](https://arxiv.org/abs/2612.47676) | ArXiv cs.LG | AI 研究 |
+| 460 | [When Does Lower Variance Mean Fewer Ranking Reversals in Grouped Cross-Validation?](https://arxiv.org/abs/2612.47677) | ArXiv cs.LG | AI 研究 |
+| 461 | [Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models](https://arxiv.org/abs/2612.47696) | ArXiv cs.LG | AI 研究 |
+| 462 | [Causal Discovery from Batched Marginal Tables: Information loss, sharp thresholds and finite-sample recovery](https://arxiv.org/abs/2612.47709) | ArXiv cs.LG | AI 研究 |
+| 463 | [PATCH: Patch Attacks, Transfer, Controls, and Hardening](https://arxiv.org/abs/2612.47746) | ArXiv cs.LG | AI 研究 |
+| 464 | [Self-Supervised Object-Centric Cross-View Reasoning from a Single Image](https://arxiv.org/abs/2612.47774) | ArXiv cs.LG | AI 研究 |
+| 465 | [Near-Optimal Independence for Fooling Gaussian PTFs](https://arxiv.org/abs/2612.47788) | ArXiv cs.LG | AI 研究 |
+| 466 | [Heterogeneous Joint Detection for Uplink NOMA with Coexisting Semantic and Bit Users](https://arxiv.org/abs/2612.47796) | ArXiv cs.LG | AI 研究 |
+| 467 | [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800) | ArXiv cs.LG | AI 研究 |
+| 468 | [Certifying the Optimality of a Stopping Policy](https://arxiv.org/abs/2612.47818) | ArXiv cs.LG | AI 研究 |
+| 469 | [DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.47820) | ArXiv cs.LG | AI 研究 |
+| 470 | [TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning](https://arxiv.org/abs/2612.47826) | ArXiv cs.LG | AI 研究 |
+| 471 | [HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models](https://arxiv.org/abs/2612.47860) | ArXiv cs.LG | AI 研究 |
+| 472 | [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | ArXiv cs.LG | AI 研究 |
+| 473 | [Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space](https://arxiv.org/abs/2612.47920) | ArXiv cs.LG | AI 研究 |
+| 474 | [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](https://arxiv.org/abs/2612.47922) | ArXiv cs.LG | AI 研究 |
+| 475 | [Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry](https://arxiv.org/abs/2612.47924) | ArXiv cs.LG | AI 研究 |
+| 476 | [Persian Half-Spaces Expose Answer Instability and Tokenization Sensitivity in Language Models](https://arxiv.org/abs/2612.47931) | ArXiv cs.LG | AI 研究 |
+| 477 | [Beyond Global Noise Matching: Regional Noise Magnitude in Low-Dose CT Robustness Assessment of Lung Nodule Detection](https://arxiv.org/abs/2612.47995) | ArXiv cs.LG | AI 研究 |
+| 478 | [SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models](https://arxiv.org/abs/2612.48084) | ArXiv cs.LG | AI 研究 |
+| 479 | [Wavelet-Domain Multi-Scale Enhancement and Spectral Regularization for Semi-Supervised Ultrasound Image Segmentation](https://arxiv.org/abs/2612.48107) | ArXiv cs.LG | AI 研究 |
+| 480 | [Adversarially Robust Failure Monitoring for Vision--Language--Action Policies](https://arxiv.org/abs/2612.48217) | ArXiv cs.LG | AI 研究 |
+| 481 | [Teaching Video Agents When and Where to Look with Counterfactual Information Gain](https://arxiv.org/abs/2612.48290) | ArXiv cs.LG | AI 研究 |
+| 482 | [Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees](https://arxiv.org/abs/2612.48316) | ArXiv cs.LG | AI 研究 |
+| 483 | [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374) | ArXiv cs.LG | AI 研究 |
+| 484 | [Principled generative data assimilation through interacting particle sampling](https://arxiv.org/abs/2612.48399) | ArXiv cs.LG | AI 研究 |
+| 485 | [Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video](https://arxiv.org/abs/2612.48414) | ArXiv cs.LG | AI 研究 |
+| 486 | [SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval](https://arxiv.org/abs/2612.48467) | ArXiv cs.LG | AI 研究 |
+| 487 | [S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468) | ArXiv cs.LG | AI 研究 |
+| 488 | [An AI Emulator of State-of-the-Art Climate Models with Increased Agilities](https://arxiv.org/abs/2612.48496) | ArXiv cs.LG | AI 研究 |
+| 489 | [When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning](https://arxiv.org/abs/2612.48549) | ArXiv cs.LG | AI 研究 |
+| 490 | [Detecting a scalar source in turbulent flow over an open cavity: where and when should we measure?](https://arxiv.org/abs/2612.48574) | ArXiv cs.LG | AI 研究 |
+| 491 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | ArXiv cs.LG | AI 研究 |
+| 492 | [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653) | ArXiv cs.LG | AI 研究 |
+| 493 | [When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement](https://arxiv.org/abs/2612.48676) | ArXiv cs.LG | AI 研究 |
+| 494 | [Steerable convolution kernels for a single linear operator: an elementary linear-algebraic account](https://arxiv.org/abs/2612.48701) | ArXiv cs.LG | AI 研究 |
+| 495 | [Pretraining Supplies the Target in Dimension Reduction](https://arxiv.org/abs/2612.48748) | ArXiv cs.LG | AI 研究 |
+| 496 | [Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex](https://arxiv.org/abs/2612.48753) | ArXiv cs.LG | AI 研究 |
+| 497 | [Gaussian Process Covariances for the Prediction Error of Boosted Trees](https://arxiv.org/abs/2612.48777) | ArXiv cs.LG | AI 研究 |
+| 498 | [What machine learning learns about topological phases: gauge structure and principles of explainability](https://arxiv.org/abs/2612.48781) | ArXiv cs.LG | AI 研究 |
+| 499 | [Beyond Prompt Activations: Steering Language Models with Completion Trajectories](https://arxiv.org/abs/2612.48826) | ArXiv cs.LG | AI 研究 |
+| 500 | [FidOpt: A frictionless research exchange for biomedical imaging](https://arxiv.org/abs/2612.48856) | ArXiv cs.LG | AI 研究 |
+| 501 | [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](https://arxiv.org/abs/2612.48890) | ArXiv cs.LG | AI 研究 |
+| 502 | [Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds](https://arxiv.org/abs/2612.48891) | ArXiv cs.LG | AI 研究 |
+| 503 | [Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery](https://arxiv.org/abs/2612.48949) | ArXiv cs.LG | AI 研究 |
+| 504 | [ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation](https://arxiv.org/abs/2612.48955) | ArXiv cs.LG | AI 研究 |
+| 505 | [Best-Of-Both-Worlds Causal Bandits With Mediator Feedback](https://arxiv.org/abs/2612.48989) | ArXiv cs.LG | AI 研究 |
+| 506 | [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](https://arxiv.org/abs/2612.48995) | ArXiv cs.LG | AI 研究 |
+| 507 | [Shape optimization of waveguide junctions with Boundary Integral Neural Networks](https://arxiv.org/abs/2612.49000) | ArXiv cs.LG | AI 研究 |
+| 508 | [Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective](https://arxiv.org/abs/2612.49009) | ArXiv cs.LG | AI 研究 |
+| 509 | [Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache](https://arxiv.org/abs/2612.49014) | ArXiv cs.LG | AI 研究 |
+| 510 | [Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](https://arxiv.org/abs/2612.49036) | ArXiv cs.LG | AI 研究 |
+| 511 | [Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification](https://arxiv.org/abs/2612.49058) | ArXiv cs.LG | AI 研究 |
+| 512 | [CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.49068) | ArXiv cs.LG | AI 研究 |
+| 513 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114) | ArXiv cs.LG | AI 研究 |
+| 514 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119) | ArXiv cs.LG | AI 研究 |
+| 515 | [An Optimal Memory Lower Bound for Learning Parity with Noise](https://arxiv.org/abs/2612.49123) | ArXiv cs.LG | AI 研究 |
+| 516 | [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145) | ArXiv cs.LG | AI 研究 |
+| 517 | [Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/abs/2612.49149) | ArXiv cs.LG | AI 研究 |
+| 518 | [In-context calibration enables universal motor decoding across individuals, tasks and species](https://arxiv.org/abs/2612.49156) | ArXiv cs.LG | AI 研究 |
+| 519 | [TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis](https://arxiv.org/abs/2210.02186) | ArXiv cs.LG | AI 研究 |
+| 520 | [TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling](https://arxiv.org/abs/2402.02475) | ArXiv cs.LG | AI 研究 |
+| 521 | [Taming Update Drift in Asynchronous Federated Learning via Orthogonal Calibration](https://arxiv.org/abs/2502.15940) | ArXiv cs.LG | AI 研究 |
+| 522 | [A new architecture of high-order deep neural networks that learn martingales](https://arxiv.org/abs/2505.03789) | ArXiv cs.LG | AI 研究 |
+| 523 | [Recent Developments in Computational Drug Discovery Based on Graph Neural Networks](https://arxiv.org/abs/2506.01302) | ArXiv cs.LG | AI 研究 |
+| 524 | [The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)](https://arxiv.org/abs/2508.05905) | ArXiv cs.LG | AI 研究 |
+| 525 | [Lightweight Problem-Informed Customization of Deep Operator Networks](https://arxiv.org/abs/2509.01679) | ArXiv cs.LG | AI 研究 |
+| 526 | [Optimal hypersurface decision trees](https://arxiv.org/abs/2509.12057) | ArXiv cs.LG | AI 研究 |
+| 527 | [3D-GSRD: 3D Molecular Graph Auto-Encoder with Selective Re-mask Decoding](https://arxiv.org/abs/2510.16780) | ArXiv cs.LG | AI 研究 |
+| 528 | [Efficient Swap Multicalibration of Elicitable Properties](https://arxiv.org/abs/2511.04907) | ArXiv cs.LG | AI 研究 |
+| 529 | [Distribution-Guided and Constrained Quantum Machine Unlearning](https://arxiv.org/abs/2601.04413) | ArXiv cs.LG | AI 研究 |
+| 530 | [Enhance the Safety in Reinforcement Learning by ADRC Lagrangian Methods](https://arxiv.org/abs/2601.18142) | ArXiv cs.LG | AI 研究 |
+| 531 | [Quantum Generator Kernels](https://arxiv.org/abs/2602.00361) | ArXiv cs.LG | AI 研究 |
+| 532 | [When Are Compositional Problems Learnable from Verifiable Rewards?](https://arxiv.org/abs/2602.07992) | ArXiv cs.LG | AI 研究 |
+| 533 | [SFed-LoRA: A Client-Size and Rank-Aware Scaling Law for the Stability of Linear Federated Low-Rank Adaptation](https://arxiv.org/abs/2603.08058) | ArXiv cs.LG | AI 研究 |
+| 534 | [Temporal Straightening for Latent Planning](https://arxiv.org/abs/2603.12231) | ArXiv cs.LG | AI 研究 |
+| 535 | [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111) | ArXiv cs.LG | AI 研究 |
+| 536 | [Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima](https://arxiv.org/abs/2604.09258) | ArXiv cs.LG | AI 研究 |
+| 537 | [Mean Flow Policy Optimization](https://arxiv.org/abs/2604.14698) | ArXiv cs.LG | AI 研究 |
+| 538 | [TopoNTK: A Neural Tangent Kernel Theory of Higher-Order Learning](https://arxiv.org/abs/2605.01110) | ArXiv cs.LG | AI 研究 |
+| 539 | [StreamPhy: Streaming Inference of High-Dimensional Physical Dynamics via State Space Models](https://arxiv.org/abs/2605.07384) | ArXiv cs.LG | AI 研究 |
+| 540 | [Tracing the Emergence of Chirality in SMILES Translation Models](https://arxiv.org/abs/2605.09949) | ArXiv cs.LG | AI 研究 |
+| 541 | [RocketPFN: Accurate Time Series Classification via In-Context Learning](https://arxiv.org/abs/2606.21786) | ArXiv cs.LG | AI 研究 |
+| 542 | [Inventory-Based Execution and Reinforcement Learning in Automated Market Makers](https://arxiv.org/abs/2607.10960) | ArXiv cs.LG | AI 研究 |
+| 543 | [One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse](https://arxiv.org/abs/2608.02091) | ArXiv cs.LG | AI 研究 |
+| 544 | [Adaptive Sampling for Automated Post-Disaster Rapid Damage Assessment via Level-Set Cost-Aware Bayesian Optimization](https://arxiv.org/abs/2608.02868) | ArXiv cs.LG | AI 研究 |
+| 545 | [The Safety Relay in Roleplay Jailbreaks: A Component-Resolved Causal Analysis of Harm Recognition and Refusal](https://arxiv.org/abs/2608.30585) | ArXiv cs.LG | AI 研究 |
+| 546 | [Kolmogorov--Arnold against bounded translations](https://arxiv.org/abs/2608.30710) | ArXiv cs.LG | AI 研究 |
+| 547 | [Hessian-Informed Conformation Augmentation for Potential Energy Surface Curvature in Machine Learning Interatomic Potentials](https://arxiv.org/abs/2609.05233) | ArXiv cs.LG | AI 研究 |
+| 548 | [Optimal No-Regret Learning for Repeated Prophet Inequality](https://arxiv.org/abs/2609.23265) | ArXiv cs.LG | AI 研究 |
+| 549 | [What Converges in the Platonic Representation Hypothesis? Structure over Geometry](https://arxiv.org/abs/2609.27252) | ArXiv cs.LG | AI 研究 |
+| 550 | [Backward-State Policy Is Part of the Learning Algorithm](https://arxiv.org/abs/2609.39813) | ArXiv cs.LG | AI 研究 |
+| 551 | [Adaptive Model Inversion Attacks Generalize a Privacy-Robustness Tradeoff](https://arxiv.org/abs/2610.07677) | ArXiv cs.LG | AI 研究 |
+| 552 | [Efficient Preconditioned Optimization Methods with Frequent Directions](https://arxiv.org/abs/2610.16792) | ArXiv cs.LG | AI 研究 |
+| 553 | [NBCLT: Parameter-Agnostic Norm-Ball Clipped Local Training](https://arxiv.org/abs/2610.17913) | ArXiv cs.LG | AI 研究 |
+| 554 | [Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models](https://arxiv.org/abs/2610.25723) | ArXiv cs.LG | AI 研究 |
+| 555 | [LinMix: Data Mixing as Linear Domain Attribution](https://arxiv.org/abs/2610.37390) | ArXiv cs.LG | AI 研究 |
+| 556 | [Fisher-Glass Learning: Classification Bounds and Subpopulation Audits](https://arxiv.org/abs/2611.12702) | ArXiv cs.LG | AI 研究 |
+| 557 | [Simpler Tiny Recursive Models](https://arxiv.org/abs/2611.23677) | ArXiv cs.LG | AI 研究 |
+| 558 | [Dynamic Memory-enhanced Pattern Relevance Prediction for Long-tailed Graph Classification](https://arxiv.org/abs/2611.27141) | ArXiv cs.LG | AI 研究 |
+| 559 | [Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL](https://arxiv.org/abs/2611.30702) | ArXiv cs.LG | AI 研究 |
+| 560 | [SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes](https://arxiv.org/abs/2612.12149) | ArXiv cs.LG | AI 研究 |
+| 561 | [Looped Transformers Share One Feature Space and Repair Removed Features](https://arxiv.org/abs/2612.21288) | ArXiv cs.LG | AI 研究 |
+| 562 | [Emergent Effective Physics Inside Frozen Neural World Models](https://arxiv.org/abs/2612.25794) | ArXiv cs.LG | AI 研究 |
+| 563 | [When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators](https://arxiv.org/abs/2612.28750) | ArXiv cs.LG | AI 研究 |
+| 564 | [Personalized Content Generation as Preference Distribution Completion](https://arxiv.org/abs/2612.30034) | ArXiv cs.LG | AI 研究 |
+| 565 | [Rigorous State Evolution for General-Core Asymmetric Multilinear AMP](https://arxiv.org/abs/2612.32051) | ArXiv cs.LG | AI 研究 |
+| 566 | [WorldOPD: On-Policy Distillation for Agents in Teacher-Simulated Worlds](https://arxiv.org/abs/2612.33946) | ArXiv cs.LG | AI 研究 |
+| 567 | [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738) | ArXiv cs.LG | AI 研究 |
+| 568 | [Open PIM: A Benchmark for External PIM Cancellation and a Bridge Between Signal Processing and Machine Learning](https://arxiv.org/abs/2612.42050) | ArXiv cs.LG | AI 研究 |
+| 569 | [Which Geometry Predicts Generalization Depends on What You Vary --- Activation or Optimizer?](https://arxiv.org/abs/2612.42428) | ArXiv cs.LG | AI 研究 |
+| 570 | [Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks](https://arxiv.org/abs/2612.43045) | ArXiv cs.LG | AI 研究 |
+| 571 | [Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases](https://arxiv.org/abs/2612.46479) | ArXiv cs.LG | AI 研究 |
+| 572 | [Bayesian Detection of Mesoscale Structures in Pathway Data on Graphs](https://arxiv.org/abs/2301.11120) | ArXiv cs.LG | AI 研究 |
+| 573 | [Neural network function learning in finite and infinite dimensions via empirical measures: generalisation error control and convergence](https://arxiv.org/abs/2306.13784) | ArXiv cs.LG | AI 研究 |
+| 574 | [Standardization of Weighted Ranking Correlation Coefficients](https://arxiv.org/abs/2504.08428) | ArXiv cs.LG | AI 研究 |
+| 575 | [PQS-BFL: A Post-Quantum Secure Blockchain-Based Federated Learning Framework](https://arxiv.org/abs/2505.01866) | ArXiv cs.LG | AI 研究 |
+| 576 | [Counterfactual optimization for fault mitigation in offshore wind turbines](https://arxiv.org/abs/2507.08849) | ArXiv cs.LG | AI 研究 |
+| 577 | [QUASAR: An Evolutionary Algorithm to Accelerate High-Dimensional Numerical Optimization](https://arxiv.org/abs/2511.13843) | ArXiv cs.LG | AI 研究 |
+| 578 | [Structural Controllability of Large-Scale Hypergraphs](https://arxiv.org/abs/2603.19955) | ArXiv cs.LG | AI 研究 |
+| 579 | [Yau's Affine Normal Descent: Algorithmic Framework and Convergence Analysis](https://arxiv.org/abs/2603.28448) | ArXiv cs.LG | AI 研究 |
+| 580 | [Bridging data-driven priors via the score function for posterior sampling -- Comparative review and experimental study](https://arxiv.org/abs/2606.14800) | ArXiv cs.LG | AI 研究 |
+| 581 | [KATANA: A Fast, Low-Power Mapping of Kalman Filters onto Edge NPUs for Real-Time Tracking](https://arxiv.org/abs/2606.14992) | ArXiv cs.LG | AI 研究 |
+| 582 | [Revisiting One-Zero and Two-Zero Neutrino Mass Textures in Light of Recent Oscillation and Cosmological Data](https://arxiv.org/abs/2607.08384) | ArXiv cs.LG | AI 研究 |
+| 583 | [JKO-RAG: Distributional Retrieval as Wasserstein Free-Energy Gradient Flow](https://arxiv.org/abs/2607.24776) | ArXiv cs.LG | AI 研究 |
+| 584 | [Flipping Minds by Flipping Bits: Decision-Level Cognitive Hijacking of Large Language Models](https://arxiv.org/abs/2607.25227) | ArXiv cs.LG | AI 研究 |
+| 585 | [Conformalized Rate-Adaptive Sensing](https://arxiv.org/abs/2607.26887) | ArXiv cs.LG | AI 研究 |
+| 586 | [DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs](https://arxiv.org/abs/2607.28848) | ArXiv cs.LG | AI 研究 |
+| 587 | [Adaptive Heterogeneous Compression for Resource-Efficient Federated Knowledge Distillation](https://arxiv.org/abs/2608.15660) | ArXiv cs.LG | AI 研究 |
+| 588 | [Exact Bayes Regret and Asymptotic Optimality in High-Dimensional Gaussian Bandits](https://arxiv.org/abs/2609.28718) | ArXiv cs.LG | AI 研究 |
+| 589 | [Adaptive Random Matrices in Gaussian Bandits: Spectral Universality and Selection-Induced Outliers](https://arxiv.org/abs/2609.30321) | ArXiv cs.LG | AI 研究 |
+| 590 | [Beyond Empirical Support: Structured Outlier Generation via Sinkhorn Optimal Transport](https://arxiv.org/abs/2609.31470) | ArXiv cs.LG | AI 研究 |
+| 591 | [Denoising Implicit Variational Inference](https://arxiv.org/abs/2610.24509) | ArXiv cs.LG | AI 研究 |
+| 592 | [From Tokens to Files: An Empirical Study of AI-Involved Code Detection and Localization](https://arxiv.org/abs/2610.27863) | ArXiv cs.LG | AI 研究 |
+| 593 | [OpenEBFM: Energy-based Foundation Models Are Scalable Architecture](https://arxiv.org/abs/2610.33005) | ArXiv cs.LG | AI 研究 |
+| 594 | [Hidden Tails: Certifying Tail-Risk Claims under Selective Labels](https://arxiv.org/abs/2611.12713) | ArXiv cs.LG | AI 研究 |
+| 595 | [ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation](https://arxiv.org/abs/2611.19153) | ArXiv cs.LG | AI 研究 |
+| 596 | [Sup-norm convergence rates of nonparametric least squares estimators via local perturbations](https://arxiv.org/abs/2612.09358) | ArXiv cs.LG | AI 研究 |
+| 597 | [Pressure Reconstruction in Pipe Fittings by Separating the Mean and Transferring Spatial Profiles](https://arxiv.org/abs/2612.09377) | ArXiv cs.LG | AI 研究 |
+| 598 | [Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M](https://arxiv.org/abs/2612.13092) | ArXiv cs.LG | AI 研究 |
+| 599 | [Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts](https://arxiv.org/abs/2612.16455) | ArXiv cs.LG | AI 研究 |
+| 600 | [CoGCo: Codec Guided Training-free Video-LLM Token Compressor](https://arxiv.org/abs/2612.32460) | ArXiv cs.LG | AI 研究 |
+| 601 | [DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation](https://arxiv.org/abs/2612.42339) | ArXiv cs.LG | AI 研究 |
+| 602 | [What Physics Do Embodied In-Context Learners Infer from Demonstrations?](https://arxiv.org/abs/2612.42983) | ArXiv cs.LG | AI 研究 |
+| 603 | [Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields](https://arxiv.org/abs/2612.44466) | ArXiv cs.LG | AI 研究 |
+| 604 | [Evaluation of post hoc explanations: fusing fidelity, concentration and robustness](https://arxiv.org/abs/2612.46405) | ArXiv cs.LG | AI 研究 |
+| 605 | [Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk](https://arxiv.org/abs/2612.46775) | ArXiv cs.LG | AI 研究 |
 
 ## 2026-12-30
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468) | ArXiv cs.AI | AI 研究 |
-| 2 | [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484) | ArXiv cs.AI | AI 研究 |
-| 3 | [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506) | ArXiv cs.AI | AI 研究 |
-| 4 | [ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design](https://arxiv.org/abs/2612.45519) | ArXiv cs.AI | AI 研究 |
-| 5 | [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553) | ArXiv cs.AI | AI 研究 |
-| 6 | [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556) | ArXiv cs.AI | AI 研究 |
-| 7 | [From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation](https://arxiv.org/abs/2612.45560) | ArXiv cs.AI | AI 研究 |
-| 8 | [Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601) | ArXiv cs.AI | AI 研究 |
-| 9 | [Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611) | ArXiv cs.AI | AI 研究 |
-| 10 | [The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels](https://arxiv.org/abs/2612.45685) | ArXiv cs.AI | AI 研究 |
-| 11 | [RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692) | ArXiv cs.AI | AI 研究 |
-| 12 | [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) | ArXiv cs.AI | AI 研究 |
-| 13 | [Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange](https://arxiv.org/abs/2612.45723) | ArXiv cs.AI | AI 研究 |
-| 14 | [Neo-Vitalist Intuitions About AI Consciousness](https://arxiv.org/abs/2612.45740) | ArXiv cs.AI | AI 研究 |
-| 15 | [Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789) | ArXiv cs.AI | AI 研究 |
-| 16 | [World Models as Version Spaces: Safe Tool Use under Hidden Rules](https://arxiv.org/abs/2612.45800) | ArXiv cs.AI | AI 研究 |
-| 17 | [The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants](https://arxiv.org/abs/2612.45853) | ArXiv cs.AI | AI 研究 |
-| 18 | [TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft](https://arxiv.org/abs/2612.45869) | ArXiv cs.AI | AI 研究 |
-| 19 | [CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation](https://arxiv.org/abs/2612.45872) | ArXiv cs.AI | AI 研究 |
-| 20 | [SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer](https://arxiv.org/abs/2612.45890) | ArXiv cs.AI | AI 研究 |
-| 21 | [ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation](https://arxiv.org/abs/2612.45895) | ArXiv cs.AI | AI 研究 |
-| 22 | [CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation](https://arxiv.org/abs/2612.45905) | ArXiv cs.AI | AI 研究 |
-| 23 | [HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents](https://arxiv.org/abs/2612.45906) | ArXiv cs.AI | AI 研究 |
-| 24 | [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) | ArXiv cs.AI | AI 研究 |
-| 25 | [Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging](https://arxiv.org/abs/2612.45919) | ArXiv cs.AI | AI 研究 |
-| 26 | [Evaluating Fluency and Knowledge Transfer in LLM Weight Editing](https://arxiv.org/abs/2612.45923) | ArXiv cs.AI | AI 研究 |
-| 27 | [Self-Editing of Small Open-Weight Language Models with Trial Forward Passes](https://arxiv.org/abs/2612.45929) | ArXiv cs.AI | AI 研究 |
-| 28 | [Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](https://arxiv.org/abs/2612.45942) | ArXiv cs.AI | AI 研究 |
-| 29 | [Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization](https://arxiv.org/abs/2612.45967) | ArXiv cs.AI | AI 研究 |
-| 30 | [BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks](https://arxiv.org/abs/2612.45996) | ArXiv cs.AI | AI 研究 |
-| 31 | [Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization](https://arxiv.org/abs/2612.45999) | ArXiv cs.AI | AI 研究 |
-| 32 | [PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering](https://arxiv.org/abs/2612.46021) | ArXiv cs.AI | AI 研究 |
-| 33 | [Physically Aware Post-Training for Diffusion-Based Protein Dynamics](https://arxiv.org/abs/2612.46024) | ArXiv cs.AI | AI 研究 |
-| 34 | [vNeuro: Foundation for EEG Vision Models](https://arxiv.org/abs/2612.46051) | ArXiv cs.AI | AI 研究 |
-| 35 | [Cadence: bounded two-tempo recursive self-improvement in language-model agents](https://arxiv.org/abs/2612.46053) | ArXiv cs.AI | AI 研究 |
-| 36 | [From Pixels to Sounds -- Towards Native Omni-Modal Understanding](https://arxiv.org/abs/2612.46057) | ArXiv cs.AI | AI 研究 |
-| 37 | [Gongwen's Last Exam: When Should a Chinese Administrative Draft Change?](https://arxiv.org/abs/2612.46061) | ArXiv cs.AI | AI 研究 |
-| 38 | [LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments](https://arxiv.org/abs/2612.46075) | ArXiv cs.AI | AI 研究 |
-| 39 | [Neural-to-Symbolic Web Content Extraction at Billion Scale](https://arxiv.org/abs/2612.46084) | ArXiv cs.AI | AI 研究 |
-| 40 | [VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning](https://arxiv.org/abs/2612.46157) | ArXiv cs.AI | AI 研究 |
-| 41 | [Diffusion Language Models Can Align as Well with Less Faithful Replay: Evidence from Preference Gradients and Policy Returns](https://arxiv.org/abs/2612.46174) | ArXiv cs.AI | AI 研究 |
-| 42 | [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](https://arxiv.org/abs/2612.46180) | ArXiv cs.AI | AI 研究 |
-| 43 | [BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention](https://arxiv.org/abs/2612.46190) | ArXiv cs.AI | AI 研究 |
-| 44 | [Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning](https://arxiv.org/abs/2612.46216) | ArXiv cs.AI | AI 研究 |
-| 45 | [DCA$^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference](https://arxiv.org/abs/2612.46222) | ArXiv cs.AI | AI 研究 |
-| 46 | [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | ArXiv cs.AI | AI 研究 |
-| 47 | [Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation](https://arxiv.org/abs/2612.46268) | ArXiv cs.AI | AI 研究 |
-| 48 | [Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting](https://arxiv.org/abs/2612.46279) | ArXiv cs.AI | AI 研究 |
-| 49 | [ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping](https://arxiv.org/abs/2612.46307) | ArXiv cs.AI | AI 研究 |
-| 50 | [Towards Green JPEG AI Decoding via Dual-Stage Mixed-Norm Clipping](https://arxiv.org/abs/2612.46319) | ArXiv cs.AI | AI 研究 |
-| 51 | [What Models Leave Behind: Building Richer CoT Traces from Answers and Actions](https://arxiv.org/abs/2612.46337) | ArXiv cs.AI | AI 研究 |
-| 52 | [Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel](https://arxiv.org/abs/2612.46393) | ArXiv cs.AI | AI 研究 |
-| 53 | [Continual Self-Improvement for Personal Agents](https://arxiv.org/abs/2612.46397) | ArXiv cs.AI | AI 研究 |
-| 54 | [Obstacle Shape Optimization with Differentiable Voronoi Mesher](https://arxiv.org/abs/2612.46453) | ArXiv cs.AI | AI 研究 |
-| 55 | [Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration](https://arxiv.org/abs/2612.46468) | ArXiv cs.AI | AI 研究 |
-| 56 | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | ArXiv cs.AI | AI 研究 |
-| 57 | [CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.46493) | ArXiv cs.AI | AI 研究 |
-| 58 | [When Mismatches Overlap: Concurrent Verification for Speculative Decoding](https://arxiv.org/abs/2612.46503) | ArXiv cs.AI | AI 研究 |
-| 59 | [Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI](https://arxiv.org/abs/2612.46532) | ArXiv cs.AI | AI 研究 |
-| 60 | [DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions](https://arxiv.org/abs/2612.46573) | ArXiv cs.AI | AI 研究 |
-| 61 | [Derivation-SQL: A Cost-Effective Graph-Based Framework for Text-to-SQL](https://arxiv.org/abs/2612.46600) | ArXiv cs.AI | AI 研究 |
-| 62 | [PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design](https://arxiv.org/abs/2612.46612) | ArXiv cs.AI | AI 研究 |
-| 63 | [From Queries to Missions: Learning When and What to Assess in Disaster Agents](https://arxiv.org/abs/2612.46636) | ArXiv cs.AI | AI 研究 |
-| 64 | [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://arxiv.org/abs/2612.46643) | ArXiv cs.AI | AI 研究 |
-| 65 | [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](https://arxiv.org/abs/2612.46670) | ArXiv cs.AI | AI 研究 |
-| 66 | [The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation](https://arxiv.org/abs/2612.46713) | ArXiv cs.AI | AI 研究 |
-| 67 | [MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World](https://arxiv.org/abs/2612.46738) | ArXiv cs.AI | AI 研究 |
-| 68 | [A Deep Dive into Privileged Critics for Agentic RL](https://arxiv.org/abs/2612.46772) | ArXiv cs.AI | AI 研究 |
-| 69 | [REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash](https://arxiv.org/abs/2612.46785) | ArXiv cs.AI | AI 研究 |
-| 70 | [Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling](https://arxiv.org/abs/2612.46786) | ArXiv cs.AI | AI 研究 |
-| 71 | [AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs](https://arxiv.org/abs/2612.46789) | ArXiv cs.AI | AI 研究 |
-| 72 | [TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps](https://arxiv.org/abs/2612.46826) | ArXiv cs.AI | AI 研究 |
-| 73 | [Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](https://arxiv.org/abs/2612.46899) | ArXiv cs.AI | AI 研究 |
-| 74 | [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](https://arxiv.org/abs/2612.46910) | ArXiv cs.AI | AI 研究 |
-| 75 | [Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input](https://arxiv.org/abs/2612.46915) | ArXiv cs.AI | AI 研究 |
-| 76 | [Self-improving AI successfully performs spine interventions](https://arxiv.org/abs/2612.46970) | ArXiv cs.AI | AI 研究 |
-| 77 | [Hidden in the Picture: Can Agents Secretly Communicate Through Images?](https://arxiv.org/abs/2612.46990) | ArXiv cs.AI | AI 研究 |
-| 78 | [Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization](https://arxiv.org/abs/2612.46991) | ArXiv cs.AI | AI 研究 |
-| 79 | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](https://arxiv.org/abs/2612.47006) | ArXiv cs.AI | AI 研究 |
-| 80 | [Russian and Brazilian draughts are solved](https://arxiv.org/abs/2612.47009) | ArXiv cs.AI | AI 研究 |
-| 81 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147) | ArXiv cs.AI | AI 研究 |
-| 82 | [Sign Language Recognition using Bidirectional Reservoir Computing](https://arxiv.org/abs/2512.00777) | ArXiv cs.AI | AI 研究 |
-| 83 | [Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?](https://arxiv.org/abs/2612.45398) | ArXiv cs.AI | AI 研究 |
-| 84 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](https://arxiv.org/abs/2612.45409) | ArXiv cs.AI | AI 研究 |
-| 85 | [Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents](https://arxiv.org/abs/2612.45476) | ArXiv cs.AI | AI 研究 |
-| 86 | [Machine Learning-Based Radon Monitoring System](https://arxiv.org/abs/2612.45478) | ArXiv cs.AI | AI 研究 |
-| 87 | [Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation](https://arxiv.org/abs/2612.45514) | ArXiv cs.AI | AI 研究 |
-| 88 | [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://arxiv.org/abs/2612.45524) | ArXiv cs.AI | AI 研究 |
-| 89 | [Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs](https://arxiv.org/abs/2612.45533) | ArXiv cs.AI | AI 研究 |
-| 90 | [CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference](https://arxiv.org/abs/2612.45583) | ArXiv cs.AI | AI 研究 |
-| 91 | [Can Large Language Models Directly Construct Neural Robot Policies?](https://arxiv.org/abs/2612.45610) | ArXiv cs.AI | AI 研究 |
-| 92 | [When Offline Evaluation Picks the Wrong In-Context Agent](https://arxiv.org/abs/2612.45616) | ArXiv cs.AI | AI 研究 |
-| 93 | [Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges](https://arxiv.org/abs/2612.45628) | ArXiv cs.AI | AI 研究 |
-| 94 | [GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions](https://arxiv.org/abs/2612.45632) | ArXiv cs.AI | AI 研究 |
-| 95 | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](https://arxiv.org/abs/2612.45641) | ArXiv cs.AI | AI 研究 |
-| 96 | [More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification](https://arxiv.org/abs/2612.45653) | ArXiv cs.AI | AI 研究 |
-| 97 | [For Whom the Skill Tolls: Disability and the Unaided Baseline in Artificial Intelligence Deskilling Research](https://arxiv.org/abs/2612.45664) | ArXiv cs.AI | AI 研究 |
-| 98 | [Same Weights, Different Dynamics: From an Ergodic Model with Descending Neurons to Its Spiking Realization](https://arxiv.org/abs/2612.45668) | ArXiv cs.AI | AI 研究 |
-| 99 | [When Is It Worth Recognizing an Image Again? Balanced Circular Returns for Visual Screening](https://arxiv.org/abs/2612.45674) | ArXiv cs.AI | AI 研究 |
-| 100 | [TitleBridge: Recovering Missing Documents for Two-Hop Retrieval with Title Mentions](https://arxiv.org/abs/2612.45681) | ArXiv cs.AI | AI 研究 |
-| 101 | [From Goal Competence to Predictive World Models in POMDPs](https://arxiv.org/abs/2612.45693) | ArXiv cs.AI | AI 研究 |
-| 102 | [Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale](https://arxiv.org/abs/2612.45694) | ArXiv cs.AI | AI 研究 |
-| 103 | [Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents](https://arxiv.org/abs/2612.45701) | ArXiv cs.AI | AI 研究 |
-| 104 | [AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement](https://arxiv.org/abs/2612.45715) | ArXiv cs.AI | AI 研究 |
-| 105 | [Leveraging Large Multimodal Models for Road Safety Assessment: Data Mining and Risk Profiling Using Street-Level Imagery](https://arxiv.org/abs/2612.45726) | ArXiv cs.AI | AI 研究 |
-| 106 | [Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis](https://arxiv.org/abs/2612.45735) | ArXiv cs.AI | AI 研究 |
-| 107 | [Why Silicon Sampling Fails](https://arxiv.org/abs/2612.45751) | ArXiv cs.AI | AI 研究 |
-| 108 | [Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework](https://arxiv.org/abs/2612.45764) | ArXiv cs.AI | AI 研究 |
-| 109 | [Moodist: GPU Collectives as CPU-Driven Compiled Plans](https://arxiv.org/abs/2612.45769) | ArXiv cs.AI | AI 研究 |
-| 110 | [SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction](https://arxiv.org/abs/2612.45780) | ArXiv cs.AI | AI 研究 |
-| 111 | [BaseQuant: High-Fidelity Quantisation for Local LLM Inference](https://arxiv.org/abs/2612.45785) | ArXiv cs.AI | AI 研究 |
-| 112 | [When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models](https://arxiv.org/abs/2612.45801) | ArXiv cs.AI | AI 研究 |
-| 113 | [Physics of interacting agents: fluctuation and phase transition](https://arxiv.org/abs/2612.45807) | ArXiv cs.AI | AI 研究 |
-| 114 | [Data-driven equation discovery with parameterized sparse regression and large language models](https://arxiv.org/abs/2612.45851) | ArXiv cs.AI | AI 研究 |
-| 115 | [MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories](https://arxiv.org/abs/2612.45866) | ArXiv cs.AI | AI 研究 |
-| 116 | [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) | ArXiv cs.AI | AI 研究 |
-| 117 | [Domain-Specific Attacks are Necessary for Measuring Agent Robustness](https://arxiv.org/abs/2612.45896) | ArXiv cs.AI | AI 研究 |
-| 118 | [MedRule: Rethinking rule-based medical image analysis in the era of large language models](https://arxiv.org/abs/2612.45907) | ArXiv cs.AI | AI 研究 |
-| 119 | [ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation](https://arxiv.org/abs/2612.45908) | ArXiv cs.AI | AI 研究 |
-| 120 | [Scalable photonic neural processing on networking chiplets](https://arxiv.org/abs/2612.45924) | ArXiv cs.AI | AI 研究 |
-| 121 | [Autoregressive Models Represent Multi-Token Numbers as Place-Scaled Helices](https://arxiv.org/abs/2612.45987) | ArXiv cs.AI | AI 研究 |
-| 122 | [Tiny Chess Networks Without Explicit Search](https://arxiv.org/abs/2612.45989) | ArXiv cs.AI | AI 研究 |
-| 123 | [Marker-Free Infrastructure-Based Localization of Multiple Ground Robots with Two Stereo Depth Cameras](https://arxiv.org/abs/2612.46003) | ArXiv cs.AI | AI 研究 |
-| 124 | [How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents](https://arxiv.org/abs/2612.46034) | ArXiv cs.AI | AI 研究 |
-| 125 | [OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models](https://arxiv.org/abs/2612.46040) | ArXiv cs.AI | AI 研究 |
-| 126 | [Thinking with Noise and Reflection for Creative Writing](https://arxiv.org/abs/2612.46083) | ArXiv cs.AI | AI 研究 |
-| 127 | [Structural Neglect Matters: Overfitting and Its Mitigation in Graph Contrastive Learning](https://arxiv.org/abs/2612.46091) | ArXiv cs.AI | AI 研究 |
-| 128 | [Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training](https://arxiv.org/abs/2612.46119) | ArXiv cs.AI | AI 研究 |
-| 129 | [Online Learning of Reliable Shortest Paths: A Combinatorial Bandit Approach](https://arxiv.org/abs/2612.46123) | ArXiv cs.AI | AI 研究 |
-| 130 | [LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields](https://arxiv.org/abs/2612.46125) | ArXiv cs.AI | AI 研究 |
-| 131 | [Zero-Shot Evaluation of Originality in Fluent Creative Writing](https://arxiv.org/abs/2612.46127) | ArXiv cs.AI | AI 研究 |
-| 132 | [Who Is "You"? What Context Interventions Reveal About Language Model Self-Reports](https://arxiv.org/abs/2612.46129) | ArXiv cs.AI | AI 研究 |
-| 133 | [Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets](https://arxiv.org/abs/2612.46131) | ArXiv cs.AI | AI 研究 |
-| 134 | [Do Not Cross the Boundary: Within-Class Whitening for Test-Time Adaptation](https://arxiv.org/abs/2612.46136) | ArXiv cs.AI | AI 研究 |
-| 135 | [Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation](https://arxiv.org/abs/2612.46155) | ArXiv cs.AI | AI 研究 |
-| 136 | [TydFlow 1.0: Sign-Equivariant Multi-Resolution Causal State Models with Non-Parametric Series Memory for Universal Time-Series Forecasting](https://arxiv.org/abs/2612.46161) | ArXiv cs.AI | AI 研究 |
-| 137 | [Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft](https://arxiv.org/abs/2612.46165) | ArXiv cs.AI | AI 研究 |
-| 138 | [Macular Thickness and Centre-Involving Diabetic Macular Edema from Infrared Fundus Images: A Controlled Benchmark of OCT-Supervised Methods on Public Data](https://arxiv.org/abs/2612.46172) | ArXiv cs.AI | AI 研究 |
-| 139 | [Explainable Multiclass Classification of Hematological Malignancies with Quantitative Attribution Analysis](https://arxiv.org/abs/2612.46177) | ArXiv cs.AI | AI 研究 |
-| 140 | [Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss](https://arxiv.org/abs/2612.46181) | ArXiv cs.AI | AI 研究 |
-| 141 | [OR-Talk: Occlusion-Robust Lip Synchronization via Selective Appearance Transport](https://arxiv.org/abs/2612.46199) | ArXiv cs.AI | AI 研究 |
-| 142 | [U3M: Unbiased Multiscale Modal Fusion Model for Multimodal Semantic Segmentation](https://arxiv.org/abs/2612.46215) | ArXiv cs.AI | AI 研究 |
-| 143 | [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224) | ArXiv cs.AI | AI 研究 |
-| 144 | [Bounded Observation and Evidence-Strength Matching in Automated Web Testing](https://arxiv.org/abs/2612.46261) | ArXiv cs.AI | AI 研究 |
-| 145 | [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278) | ArXiv cs.AI | AI 研究 |
-| 146 | [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) | ArXiv cs.AI | AI 研究 |
-| 147 | [Demystifying Maximum Attention-Logit Dynamics in Muon Training](https://arxiv.org/abs/2612.46356) | ArXiv cs.AI | AI 研究 |
-| 148 | [More Information Can Worsen Alignment in Spectral JEPAs](https://arxiv.org/abs/2612.46358) | ArXiv cs.AI | AI 研究 |
-| 149 | [DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization](https://arxiv.org/abs/2612.46383) | ArXiv cs.AI | AI 研究 |
-| 150 | [Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents](https://arxiv.org/abs/2612.46389) | ArXiv cs.AI | AI 研究 |
-| 151 | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.46404) | ArXiv cs.AI | AI 研究 |
-| 152 | [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) | ArXiv cs.AI | AI 研究 |
-| 153 | [The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives](https://arxiv.org/abs/2612.46421) | ArXiv cs.AI | AI 研究 |
-| 154 | [From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy](https://arxiv.org/abs/2612.46433) | ArXiv cs.AI | AI 研究 |
-| 155 | [Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation](https://arxiv.org/abs/2612.46439) | ArXiv cs.AI | AI 研究 |
-| 156 | [RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps](https://arxiv.org/abs/2612.46444) | ArXiv cs.AI | AI 研究 |
-| 157 | [Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning](https://arxiv.org/abs/2612.46472) | ArXiv cs.AI | AI 研究 |
-| 158 | [Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding](https://arxiv.org/abs/2612.46497) | ArXiv cs.AI | AI 研究 |
-| 159 | [A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results](https://arxiv.org/abs/2612.46500) | ArXiv cs.AI | AI 研究 |
-| 160 | [Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL](https://arxiv.org/abs/2612.46539) | ArXiv cs.AI | AI 研究 |
-| 161 | [Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization](https://arxiv.org/abs/2612.46560) | ArXiv cs.AI | AI 研究 |
-| 162 | [Look Twice: Extending the Reach of Compact Detection Transformers](https://arxiv.org/abs/2612.46568) | ArXiv cs.AI | AI 研究 |
-| 163 | [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | ArXiv cs.AI | AI 研究 |
-| 164 | [Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem](https://arxiv.org/abs/2612.46586) | ArXiv cs.AI | AI 研究 |
-| 165 | [TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data](https://arxiv.org/abs/2612.46607) | ArXiv cs.AI | AI 研究 |
-| 166 | [Content and context in a computational model of cortical hierarchy](https://arxiv.org/abs/2612.46620) | ArXiv cs.AI | AI 研究 |
-| 167 | [Draft Sparse Attention for Parallel Speculative Decoding](https://arxiv.org/abs/2612.46644) | ArXiv cs.AI | AI 研究 |
-| 168 | [OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree](https://arxiv.org/abs/2612.46645) | ArXiv cs.AI | AI 研究 |
-| 169 | [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](https://arxiv.org/abs/2612.46686) | ArXiv cs.AI | AI 研究 |
-| 170 | [The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports](https://arxiv.org/abs/2612.46721) | ArXiv cs.AI | AI 研究 |
-| 171 | [FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding](https://arxiv.org/abs/2612.46736) | ArXiv cs.AI | AI 研究 |
-| 172 | [A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity](https://arxiv.org/abs/2612.46741) | ArXiv cs.AI | AI 研究 |
-| 173 | [When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models](https://arxiv.org/abs/2612.46760) | ArXiv cs.AI | AI 研究 |
-| 174 | [Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control](https://arxiv.org/abs/2612.46770) | ArXiv cs.AI | AI 研究 |
-| 175 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | ArXiv cs.AI | AI 研究 |
-| 176 | [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) | ArXiv cs.AI | AI 研究 |
-| 177 | [Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective](https://arxiv.org/abs/2612.46804) | ArXiv cs.AI | AI 研究 |
-| 178 | [Discovering explicit mechanics formulations with agentic AI](https://arxiv.org/abs/2612.46805) | ArXiv cs.AI | AI 研究 |
-| 179 | [Tropical Cyclone Recurving Detection Using Deep Learning](https://arxiv.org/abs/2612.46806) | ArXiv cs.AI | AI 研究 |
-| 180 | [Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference](https://arxiv.org/abs/2612.46814) | ArXiv cs.AI | AI 研究 |
-| 181 | [Political Cycles in AI Safety Research](https://arxiv.org/abs/2612.46833) | ArXiv cs.AI | AI 研究 |
-| 182 | [Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations](https://arxiv.org/abs/2612.46852) | ArXiv cs.AI | AI 研究 |
-| 183 | [How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models](https://arxiv.org/abs/2612.46860) | ArXiv cs.AI | AI 研究 |
-| 184 | [Emergence of Consciousness Traits in a SLM](https://arxiv.org/abs/2612.46902) | ArXiv cs.AI | AI 研究 |
-| 185 | [MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory](https://arxiv.org/abs/2612.46914) | ArXiv cs.AI | AI 研究 |
-| 186 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933) | ArXiv cs.AI | AI 研究 |
-| 187 | [InStep: Inline Non-intrusive Step Token for Error Prediction](https://arxiv.org/abs/2612.46940) | ArXiv cs.AI | AI 研究 |
-| 188 | [Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution](https://arxiv.org/abs/2612.47016) | ArXiv cs.AI | AI 研究 |
-| 189 | [On JEPA Isotropy](https://arxiv.org/abs/2612.47036) | ArXiv cs.AI | AI 研究 |
-| 190 | [When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data](https://arxiv.org/abs/2612.47037) | ArXiv cs.AI | AI 研究 |
-| 191 | [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](https://arxiv.org/abs/2612.47039) | ArXiv cs.AI | AI 研究 |
-| 192 | [DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker](https://arxiv.org/abs/2612.47046) | ArXiv cs.AI | AI 研究 |
-| 193 | [Discovering Efficient Formulas from Code World Models](https://arxiv.org/abs/2612.47064) | ArXiv cs.AI | AI 研究 |
-| 194 | [Rethinking Evaluation Awareness in LLMs: What are we Measuring?](https://arxiv.org/abs/2612.47083) | ArXiv cs.AI | AI 研究 |
-| 195 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086) | ArXiv cs.AI | AI 研究 |
-| 196 | [EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots](https://arxiv.org/abs/2612.47105) | ArXiv cs.AI | AI 研究 |
-| 197 | [Widening Mathematics: On the Two Foci of Mathematics in the Age of AI](https://arxiv.org/abs/2612.47111) | ArXiv cs.AI | AI 研究 |
-| 198 | [Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems](https://arxiv.org/abs/2612.47113) | ArXiv cs.AI | AI 研究 |
-| 199 | [Grounding Video Understanding in 4D Motion Evidence](https://arxiv.org/abs/2612.47136) | ArXiv cs.AI | AI 研究 |
-| 200 | [Trojan Workers in Decentralized LLM Inference](https://arxiv.org/abs/2612.47153) | ArXiv cs.AI | AI 研究 |
-| 201 | [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](https://arxiv.org/abs/2612.47157) | ArXiv cs.AI | AI 研究 |
-| 202 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164) | ArXiv cs.AI | AI 研究 |
-| 203 | [Selection Regret: Validating Automatic Evaluators for Robot Policies](https://arxiv.org/abs/2612.47170) | ArXiv cs.AI | AI 研究 |
-| 204 | [Bridging Perceptual and Analytic Dynamics via Function Alignment](https://arxiv.org/abs/2612.47187) | ArXiv cs.AI | AI 研究 |
-| 205 | [AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba](https://arxiv.org/abs/2106.01686) | ArXiv cs.AI | AI 研究 |
-| 206 | [Alto: Orchestrating Distributed Compound AI Systems with Nested Ancestry](https://arxiv.org/abs/2403.04311) | ArXiv cs.AI | AI 研究 |
-| 207 | [Revelations: A Decidable Class of POMDPs with Omega-Regular Objectives](https://arxiv.org/abs/2412.12063) | ArXiv cs.AI | AI 研究 |
-| 208 | [Churn-Aware Recommendation Planning under Aggregated Preferences](https://arxiv.org/abs/2507.04513) | ArXiv cs.AI | AI 研究 |
-| 209 | [Analysis of approximate linear programming solution to Markov decision problem with log barrier function](https://arxiv.org/abs/2509.19800) | ArXiv cs.AI | AI 研究 |
-| 210 | [The Emergence of Altruism in Large-Language-Model Agents Society](https://arxiv.org/abs/2509.22537) | ArXiv cs.AI | AI 研究 |
-| 211 | [Fast dynamical similarity analysis](https://arxiv.org/abs/2511.22828) | ArXiv cs.AI | AI 研究 |
-| 212 | [Towards Few-shot Transferable Group Anomaly Detection on Graphs](https://arxiv.org/abs/2601.10193) | ArXiv cs.AI | AI 研究 |
-| 213 | [A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5](https://arxiv.org/abs/2601.10527) | ArXiv cs.AI | AI 研究 |
-| 214 | [Beyond Dense States: Sparse Transcoders as Causally Testable Operators for LLM Latent Reasoning](https://arxiv.org/abs/2602.01695) | ArXiv cs.AI | AI 研究 |
-| 215 | [Are Universal Time Series Foundation Models Based on a Category Error?](https://arxiv.org/abs/2602.05287) | ArXiv cs.AI | AI 研究 |
-| 216 | [HiRO: Hybrid ReasOning Enables Efficient Embodied Navigation](https://arxiv.org/abs/2604.08232) | ArXiv cs.AI | AI 研究 |
-| 217 | [SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration](https://arxiv.org/abs/2605.14089) | ArXiv cs.AI | AI 研究 |
-| 218 | [Learn-by-Wire Training Control: A Framework for Supervising and Verifying Optimizer Updates](https://arxiv.org/abs/2605.19008) | ArXiv cs.AI | AI 研究 |
-| 219 | [When Tabular Foundation Models Meet Strategic Tabular Data: A Prior Alignment Approach](https://arxiv.org/abs/2605.19662) | ArXiv cs.AI | AI 研究 |
-| 220 | [ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling](https://arxiv.org/abs/2605.22102) | ArXiv cs.AI | AI 研究 |
-| 221 | [When Should Models Change Their Minds? Contextual Belief Management in Large Language Models](https://arxiv.org/abs/2605.30219) | ArXiv cs.AI | AI 研究 |
-| 222 | [Repair Before Veto: Repair-Augmented Constraint Learning for Contextual Decisions](https://arxiv.org/abs/2606.02326) | ArXiv cs.AI | AI 研究 |
-| 223 | [CARVE-Q: Quantum-Proposed, Classically Certified Interactive Driving Repair](https://arxiv.org/abs/2606.06531) | ArXiv cs.AI | AI 研究 |
-| 224 | [Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics](https://arxiv.org/abs/2606.12828) | ArXiv cs.AI | AI 研究 |
-| 225 | [SPADE: Structure-Prior Adaptive Decision Estimation](https://arxiv.org/abs/2606.23219) | ArXiv cs.AI | AI 研究 |
-| 226 | [How Much, Then Where: Credit-Conserving Action-to-Token Allocation for Multi-Turn Agent Reinforcement Learning](https://arxiv.org/abs/2608.07118) | ArXiv cs.AI | AI 研究 |
-| 227 | [Decode-Branch Transformers: Decoupling the Primary Prefill Path from Additional Decode Computation](https://arxiv.org/abs/2608.12385) | ArXiv cs.AI | AI 研究 |
-| 228 | [When Local GUI Agents Lose Control: Understanding and Mitigating Cross-Step Failures](https://arxiv.org/abs/2608.25777) | ArXiv cs.AI | AI 研究 |
-| 229 | [Reconciling Process Supervision with Outcome-Based Credit in Agentic Policy Optimization](https://arxiv.org/abs/2608.31077) | ArXiv cs.AI | AI 研究 |
-| 230 | [EvoSteer: Online Self-Evolving Graph Orchestration via Reference-Anchored Credit Assignment](https://arxiv.org/abs/2609.38661) | ArXiv cs.AI | AI 研究 |
-| 231 | [WorkGenesis: Building the Worlds That Teach Agents to Work](https://arxiv.org/abs/2609.39325) | ArXiv cs.AI | AI 研究 |
-| 232 | [AdaC-GRPO: Towards Mastering Long-Horizon Visual Sudoku Puzzles via Adaptive Curriculum Learning](https://arxiv.org/abs/2610.13184) | ArXiv cs.AI | AI 研究 |
-| 233 | [Learning Perception to Action Rules through Reinforcement Learning for Theory-of-Mind Reasoning](https://arxiv.org/abs/2610.19796) | ArXiv cs.AI | AI 研究 |
-| 234 | [Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence](https://arxiv.org/abs/2610.22139) | ArXiv cs.AI | AI 研究 |
-| 235 | [Procedural Memory for Language Agents: A Neurosymbolic Perspective on Explicit Goal Structure](https://arxiv.org/abs/2610.25996) | ArXiv cs.AI | AI 研究 |
-| 236 | [LLM-Enhanced Heterogeneous Graph Learning with Business Semantics for Financial Fraud Detection](https://arxiv.org/abs/2610.35298) | ArXiv cs.AI | AI 研究 |
-| 237 | [RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport](https://arxiv.org/abs/2610.37281) | ArXiv cs.AI | AI 研究 |
-| 238 | [Personalized Affective Perception via Continual Learning in Human-Agent Negotiation](https://arxiv.org/abs/2611.14247) | ArXiv cs.AI | AI 研究 |
-| 239 | [Adding Tasks to Distilled LLM Workflows](https://arxiv.org/abs/2611.19299) | ArXiv cs.AI | AI 研究 |
-| 240 | [MH-RAG-DIVE: Dynamic and Cost-Efficient Multi-Hop RAG Evaluation via Tree-Cached Dialogue Simulation](https://arxiv.org/abs/2611.30335) | ArXiv cs.AI | AI 研究 |
-| 241 | [Verified Proof Refactoring with Codex and Qwen](https://arxiv.org/abs/2611.31762) | ArXiv cs.AI | AI 研究 |
-| 242 | [LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark](https://arxiv.org/abs/2611.35892) | ArXiv cs.AI | AI 研究 |
-| 243 | [Learning in the Tropics: Max-Plus Algebra as a Fast Simulator for Reinforcement Learning](https://arxiv.org/abs/2611.38683) | ArXiv cs.AI | AI 研究 |
-| 244 | [Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models](https://arxiv.org/abs/2612.04583) | ArXiv cs.AI | AI 研究 |
-| 245 | [LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces](https://arxiv.org/abs/2612.09085) | ArXiv cs.AI | AI 研究 |
-| 246 | [Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697) | ArXiv cs.AI | AI 研究 |
-| 247 | [Forging Obstacles into Reasoning via Guided Exploration](https://arxiv.org/abs/2612.27975) | ArXiv cs.AI | AI 研究 |
-| 248 | [SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models](https://arxiv.org/abs/2612.33738) | ArXiv cs.AI | AI 研究 |
-| 249 | [From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents](https://arxiv.org/abs/2612.34191) | ArXiv cs.AI | AI 研究 |
-| 250 | [Utilizing Explainable AI Concepts for Audio Emotion detection](https://arxiv.org/abs/2612.35203) | ArXiv cs.AI | AI 研究 |
-| 251 | [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713) | ArXiv cs.AI | AI 研究 |
-| 252 | [ERP-JEPA: A Latent World Model for Planning in Enterprise Software](https://arxiv.org/abs/2612.38630) | ArXiv cs.AI | AI 研究 |
-| 253 | [Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning](https://arxiv.org/abs/2612.42206) | ArXiv cs.AI | AI 研究 |
-| 254 | [SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models](https://arxiv.org/abs/2612.43735) | ArXiv cs.AI | AI 研究 |
-| 255 | [When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245) | ArXiv cs.AI | AI 研究 |
-| 256 | [A Utility-Grounded Language Model for Mode Choice Across Heterogeneous Travel Surveys](https://arxiv.org/abs/2612.45041) | ArXiv cs.AI | AI 研究 |
-| 257 | [Fuzzy Tiling Activations: A Simple Approach to Learning Sparse Representations Online](https://arxiv.org/abs/1911.08068) | ArXiv cs.AI | AI 研究 |
-| 258 | [Fairness Score and Process Standardization: Framework for Fairness Certification in Artificial Intelligence Systems](https://arxiv.org/abs/2201.06952) | ArXiv cs.AI | AI 研究 |
-| 259 | [A Theoretical Analysis of Optimistic Proximal Policy Optimization in Linear Markov Decision Processes](https://arxiv.org/abs/2305.08841) | ArXiv cs.AI | AI 研究 |
-| 260 | [The Expressive Power of Low-Rank Adaptation](https://arxiv.org/abs/2310.17513) | ArXiv cs.AI | AI 研究 |
-| 261 | [Mitigating Object Dependencies: Improving Point Cloud Self-Supervised Learning through Object Exchange](https://arxiv.org/abs/2404.07504) | ArXiv cs.AI | AI 研究 |
-| 262 | [StableNormal: Reducing Diffusion Variance for Stable and Sharp Normal](https://arxiv.org/abs/2406.16864) | ArXiv cs.AI | AI 研究 |
-| 263 | [Masked Image Modeling: A Survey](https://arxiv.org/abs/2408.06687) | ArXiv cs.AI | AI 研究 |
-| 264 | [Practical Continual Forgetting for Pre-trained Vision Models](https://arxiv.org/abs/2501.09705) | ArXiv cs.AI | AI 研究 |
-| 265 | [Prompt-Driven Continual Graph Learning](https://arxiv.org/abs/2502.06327) | ArXiv cs.AI | AI 研究 |
-| 266 | [Large Language Models for Dynamic Text-Attributed Graphs: Comprehensive Evaluation and a Cross-Domain Solution](https://arxiv.org/abs/2503.03258) | ArXiv cs.AI | AI 研究 |
-| 267 | [Regularization as a Differential Privacy Mechanism in Bandits and RLHF](https://arxiv.org/abs/2505.18407) | ArXiv cs.AI | AI 研究 |
-| 268 | [ZINA: Multimodal Fine-grained Hallucination Detection and Editing](https://arxiv.org/abs/2506.13130) | ArXiv cs.AI | AI 研究 |
-| 269 | [When Geometry Matches Language: A Controlled Re-evaluation of InstructNav for ObjectNav](https://arxiv.org/abs/2507.20021) | ArXiv cs.AI | AI 研究 |
-| 270 | [Survey of NLU Benchmarks Diagnosing Linguistic Phenomena: Why not Standardize Diagnostics Benchmarks?](https://arxiv.org/abs/2507.20419) | ArXiv cs.AI | AI 研究 |
-| 271 | [Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue](https://arxiv.org/abs/2508.07520) | ArXiv cs.AI | AI 研究 |
-| 272 | [Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing](https://arxiv.org/abs/2509.12040) | ArXiv cs.AI | AI 研究 |
-| 273 | [Intelligent Optimization of Wireless Access Point Deployment for Communication-Based Train Control Systems Using Deep Reinforcement Learning](https://arxiv.org/abs/2509.24819) | ArXiv cs.AI | AI 研究 |
-| 274 | [OceanGym: A Benchmark Environment for Underwater Embodied Agents](https://arxiv.org/abs/2509.26536) | ArXiv cs.AI | AI 研究 |
-| 275 | [ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context](https://arxiv.org/abs/2510.04246) | ArXiv cs.AI | AI 研究 |
-| 276 | [Revisiting Entropy Regularization: Adaptive Coefficient Unlocks Its Potential for LLM Reinforcement Learning](https://arxiv.org/abs/2510.10959) | ArXiv cs.AI | AI 研究 |
-| 277 | [Toward Robust Multilingual Adaptation of LLMs for Low-Resource Languages](https://arxiv.org/abs/2510.14466) | ArXiv cs.AI | AI 研究 |
-| 278 | [Perturbation-Resilient Autonomous Navigation with Distributionally Robust Reinforcement Learning](https://arxiv.org/abs/2512.00030) | ArXiv cs.AI | AI 研究 |
-| 279 | [Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification](https://arxiv.org/abs/2512.00812) | ArXiv cs.AI | AI 研究 |
-| 280 | [Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency](https://arxiv.org/abs/2601.05905) | ArXiv cs.AI | AI 研究 |
-| 281 | [Lost in Space? VLMs Know Spatial Relations but Lose Them Across Views](https://arxiv.org/abs/2601.22228) | ArXiv cs.AI | AI 研究 |
-| 282 | [Towards Convergence of PPO: An Approximate Ascent Approach](https://arxiv.org/abs/2602.03386) | ArXiv cs.AI | AI 研究 |
-| 283 | [On Randomness in Agentic Evals](https://arxiv.org/abs/2602.07150) | ArXiv cs.AI | AI 研究 |
-| 284 | [TIFO: Time-Invariant Frequency Operator for Stationarity-Aware Representation Learning in Time Series](https://arxiv.org/abs/2602.17122) | ArXiv cs.AI | AI 研究 |
-| 285 | [LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance](https://arxiv.org/abs/2603.00200) | ArXiv cs.AI | AI 研究 |
-| 286 | [HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios](https://arxiv.org/abs/2603.11975) | ArXiv cs.AI | AI 研究 |
-| 287 | [ST-GDance++: A Scalable Spatial-Temporal Diffusion for Long-Duration Group Choreography](https://arxiv.org/abs/2603.22316) | ArXiv cs.AI | AI 研究 |
-| 288 | [The Newton-Muon Optimizer](https://arxiv.org/abs/2604.01472) | ArXiv cs.AI | AI 研究 |
-| 289 | [Cluster Attention for Graph Machine Learning](https://arxiv.org/abs/2604.07492) | ArXiv cs.AI | AI 研究 |
-| 290 | [Collective Opinion Dynamics in Structured LLM Populations](https://arxiv.org/abs/2604.11312) | ArXiv cs.AI | AI 研究 |
-| 291 | [Opposed Values, Shared Choices: Value-Following and Rationalization in 7-9B LLM Policy Councils](https://arxiv.org/abs/2604.26561) | ArXiv cs.AI | AI 研究 |
-| 292 | [OceanPile: A Large-Scale Multimodal Ocean Corpus for Foundation Models](https://arxiv.org/abs/2605.00877) | ArXiv cs.AI | AI 研究 |
-| 293 | [SAM 3D Animal: Promptable Animal 3D Reconstruction from Images in the Wild](https://arxiv.org/abs/2605.07604) | ArXiv cs.AI | AI 研究 |
-| 294 | [Quantile Geometry Regularization for Distributional Reinforcement Learning](https://arxiv.org/abs/2605.08182) | ArXiv cs.AI | AI 研究 |
-| 295 | [No Attack Required: Semantic Fuzzing for Specification Violations in Agent Skills](https://arxiv.org/abs/2605.13044) | ArXiv cs.AI | AI 研究 |
-| 296 | [Multi-LLM Systems Exhibit Robust Semantic Collapse](https://arxiv.org/abs/2605.17193) | ArXiv cs.AI | AI 研究 |
-| 297 | [EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421) | ArXiv cs.AI | AI 研究 |
-| 298 | [Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.22263) | ArXiv cs.AI | AI 研究 |
-| 299 | [Implicit Regularization of Mini-Batch Training in Graph Neural Networks](https://arxiv.org/abs/2605.22480) | ArXiv cs.AI | AI 研究 |
-| 300 | [Same Past, Different Goal: Hybrid Career Recommendation with Learned Arrival Probabilities](https://arxiv.org/abs/2605.24155) | ArXiv cs.AI | AI 研究 |
-| 301 | [MyoSem: Aligning Electromyography with Natural-Language Action Semantics](https://arxiv.org/abs/2606.00174) | ArXiv cs.AI | AI 研究 |
-| 302 | [CARVE: Certified Affordable Repair of Vetoed Maneuvers via Envelopes for Interactive Driving](https://arxiv.org/abs/2606.02641) | ArXiv cs.AI | AI 研究 |
-| 303 | [Enhancing Speech Recognition with Conversations That Never Happened](https://arxiv.org/abs/2606.03957) | ArXiv cs.AI | AI 研究 |
-| 304 | [Repair Before Veto, When Repair Is Hidden: Quantum-Accessible Features for Repair-Augmented Constraint Learning](https://arxiv.org/abs/2606.08020) | ArXiv cs.AI | AI 研究 |
-| 305 | [Who Earns the Safety? Intervention-Aware Quantum Predictive Control with Safety Attribution](https://arxiv.org/abs/2606.09778) | ArXiv cs.AI | AI 研究 |
-| 306 | [Physics-Grounded Causal Auditing of End-to-End Driving Planners](https://arxiv.org/abs/2606.14438) | ArXiv cs.AI | AI 研究 |
-| 307 | [Where Is My Physics Wrong? Localized and Identifiable Discovery of Model Discrepancy](https://arxiv.org/abs/2606.23215) | ArXiv cs.AI | AI 研究 |
-| 308 | [Resolving superposition uncovers biological relationships encoded by deep learning models](https://arxiv.org/abs/2606.31394) | ArXiv cs.AI | AI 研究 |
-| 309 | [Weak-to-Strong Generalization via Direct On-Policy Distillation](https://arxiv.org/abs/2607.05394) | ArXiv cs.AI | AI 研究 |
-| 310 | [JOR-Bench: A Japanese-English Operations Research Benchmark Revealing Language-Conditioned Failure Modes in LLMs](https://arxiv.org/abs/2607.16777) | ArXiv cs.AI | AI 研究 |
-| 311 | [Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings](https://arxiv.org/abs/2608.01260) | ArXiv cs.AI | AI 研究 |
-| 312 | [GROW: Group-Relative Advantage-Weighted On-Policy Reinforcement Learning of Autoregressive-Diffusion Text-to-Speech model](https://arxiv.org/abs/2608.03215) | ArXiv cs.AI | AI 研究 |
-| 313 | [Trident : How to Break Deep Reinforcement Learning Cyber Defenses (Agentic)](https://arxiv.org/abs/2608.04317) | ArXiv cs.AI | AI 研究 |
-| 314 | [Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale](https://arxiv.org/abs/2608.25735) | ArXiv cs.AI | AI 研究 |
-| 315 | [When LLM Decompilers Recompile More and Preserve Less](https://arxiv.org/abs/2609.05370) | ArXiv cs.AI | AI 研究 |
-| 316 | [Recursive Self-Improvement in AI](https://arxiv.org/abs/2609.11873) | ArXiv cs.AI | AI 研究 |
-| 317 | [Carryover Drafting: Recycling Rejected States for Speculative Decoding](https://arxiv.org/abs/2609.14717) | ArXiv cs.AI | AI 研究 |
-| 318 | [Beyond Outcomes: Dual-View Relational Learning for Efficient Agent Benchmarking](https://arxiv.org/abs/2609.18909) | ArXiv cs.AI | AI 研究 |
-| 319 | [CompKV: Compensation-Aware KV Selection for Long-Context LLM Inference](https://arxiv.org/abs/2609.26300) | ArXiv cs.AI | AI 研究 |
-| 320 | [CyberClear: A Benchmark for LLM Agent Systems on APT Attack Chain Provenance](https://arxiv.org/abs/2609.32424) | ArXiv cs.AI | AI 研究 |
-| 321 | [Beyond Oracle Communication: Benchmarking Interactive Intent Alignment Under Miscommunication and Evolving User Intent](https://arxiv.org/abs/2609.38604) | ArXiv cs.AI | AI 研究 |
-| 322 | [Hierarchical Continuous Diffusion Language Models](https://arxiv.org/abs/2610.02193) | ArXiv cs.AI | AI 研究 |
-| 323 | [Training-Loss Guarantees for Muon with Finite-Step Newton--Schulz Orthogonalization](https://arxiv.org/abs/2610.03306) | ArXiv cs.AI | AI 研究 |
-| 324 | [TierLook: Tier-Aligned Multimodal Re-observation over Hierarchical Video Memory](https://arxiv.org/abs/2610.06672) | ArXiv cs.AI | AI 研究 |
-| 325 | [OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners](https://arxiv.org/abs/2610.24087) | ArXiv cs.AI | AI 研究 |
-| 326 | [Stable Signer V3: 4D Deformable Primitive Splatting Is All You Need for Sign Language Production](https://arxiv.org/abs/2610.24926) | ArXiv cs.AI | AI 研究 |
-| 327 | [ChoreoStudio: Planning What, When, and Who in Music-Driven Group Choreography](https://arxiv.org/abs/2610.32325) | ArXiv cs.AI | AI 研究 |
-| 328 | [TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents](https://arxiv.org/abs/2610.40276) | ArXiv cs.AI | AI 研究 |
-| 329 | [DyRadio: Spatiotemporal Diffusion for Dynamic Radio Map Reconstruction](https://arxiv.org/abs/2611.01603) | ArXiv cs.AI | AI 研究 |
-| 330 | [Coarse Semantic Blocks for Efficient Training-Free Sparse Attention](https://arxiv.org/abs/2611.04313) | ArXiv cs.AI | AI 研究 |
-| 331 | [PhiJEPA: Robust Visual Representations for World Models via Denoising Latent Predictions](https://arxiv.org/abs/2611.27516) | ArXiv cs.AI | AI 研究 |
-| 332 | [PaMuk-Bench: A Parallel Multilingual Multitask Benchmark for Vision-Language Tasks](https://arxiv.org/abs/2611.27521) | ArXiv cs.AI | AI 研究 |
-| 333 | [ContextFact: Remembering Facts in Context for Long-Term Conversational Agents](https://arxiv.org/abs/2611.29155) | ArXiv cs.AI | AI 研究 |
-| 334 | [ThinkMorph-SSL: Scaling Interleaved Multimodal Reasoning with Pretext Tasks](https://arxiv.org/abs/2611.32183) | ArXiv cs.AI | AI 研究 |
-| 335 | [Towards 360$^\circ$ Embodied UAV Tracking Without Turning](https://arxiv.org/abs/2611.33934) | ArXiv cs.AI | AI 研究 |
-| 336 | [Quantum learning survives any memory loss short of total](https://arxiv.org/abs/2611.34474) | ArXiv cs.AI | AI 研究 |
-| 337 | [What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling](https://arxiv.org/abs/2611.35059) | ArXiv cs.AI | AI 研究 |
-| 338 | [Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport](https://arxiv.org/abs/2611.40883) | ArXiv cs.AI | AI 研究 |
-| 339 | [Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414) | ArXiv cs.AI | AI 研究 |
-| 340 | [Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space](https://arxiv.org/abs/2612.07173) | ArXiv cs.AI | AI 研究 |
-| 341 | [One View Does Not Fit All: Adaptive Memory Transformation Routing for LLM Agents](https://arxiv.org/abs/2612.10320) | ArXiv cs.AI | AI 研究 |
-| 342 | [CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://arxiv.org/abs/2612.18082) | ArXiv cs.AI | AI 研究 |
-| 343 | [SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](https://arxiv.org/abs/2612.23840) | ArXiv cs.AI | AI 研究 |
-| 344 | [RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717) | ArXiv cs.AI | AI 研究 |
-| 345 | [How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior](https://arxiv.org/abs/2612.27328) | ArXiv cs.AI | AI 研究 |
-| 346 | [Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary](https://arxiv.org/abs/2612.33806) | ArXiv cs.AI | AI 研究 |
-| 347 | [DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation](https://arxiv.org/abs/2612.34367) | ArXiv cs.AI | AI 研究 |
-| 348 | [Bidirectional Latent World Models](https://arxiv.org/abs/2612.34388) | ArXiv cs.AI | AI 研究 |
-| 349 | [VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering](https://arxiv.org/abs/2612.34757) | ArXiv cs.AI | AI 研究 |
-| 350 | [Language-Reasoning JEPA: A Latent World Model for Planning over Language](https://arxiv.org/abs/2612.35332) | ArXiv cs.AI | AI 研究 |
-| 351 | [ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation](https://arxiv.org/abs/2612.39196) | ArXiv cs.AI | AI 研究 |
-| 352 | [Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://arxiv.org/abs/2612.41890) | ArXiv cs.AI | AI 研究 |
-| 353 | [A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning](https://arxiv.org/abs/2612.42781) | ArXiv cs.AI | AI 研究 |
-| 354 | [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893) | ArXiv cs.AI | AI 研究 |
-| 355 | [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359) | ArXiv cs.AI | AI 研究 |
-| 356 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) | ArXiv cs.AI | AI 研究 |
-| 357 | [OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws](https://arxiv.org/abs/2612.44876) | ArXiv cs.AI | AI 研究 |
-| 358 | [An $H$-space structure on $S^7$ in homotopy type theory](https://arxiv.org/abs/2612.45268) | ArXiv cs.AI | AI 研究 |
-| 359 | [Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models](https://arxiv.org/abs/2612.45397) | ArXiv cs.LG | AI 研究 |
-| 360 | [Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges](https://arxiv.org/abs/2612.45402) | ArXiv cs.LG | AI 研究 |
-| 361 | [Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data](https://arxiv.org/abs/2612.45444) | ArXiv cs.LG | AI 研究 |
-| 362 | [Parsimonious Bounded-Spectrum Diffusion for Graph Generation](https://arxiv.org/abs/2612.45481) | ArXiv cs.LG | AI 研究 |
-| 363 | [Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations](https://arxiv.org/abs/2612.45490) | ArXiv cs.LG | AI 研究 |
-| 364 | [Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models](https://arxiv.org/abs/2612.45532) | ArXiv cs.LG | AI 研究 |
-| 365 | [A two-level graph-kernel Fourier neural operator for multiscale operator learning](https://arxiv.org/abs/2612.45564) | ArXiv cs.LG | AI 研究 |
-| 366 | [Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU](https://arxiv.org/abs/2612.45579) | ArXiv cs.LG | AI 研究 |
-| 367 | [Binarization in low-rank approximation and non-negative matrix factorization](https://arxiv.org/abs/2612.45586) | ArXiv cs.LG | AI 研究 |
-| 368 | [ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models](https://arxiv.org/abs/2612.45595) | ArXiv cs.LG | AI 研究 |
-| 369 | [Fixed-Budget Target-Time Best-Arm Identification in Temporally Evolving Bandits](https://arxiv.org/abs/2612.45596) | ArXiv cs.LG | AI 研究 |
-| 370 | [Identical Schedules with Different Accuracy: Evaluation of Time Quantum Prediction for Round Robin Scheduling Using Cluster Traces](https://arxiv.org/abs/2612.45606) | ArXiv cs.LG | AI 研究 |
-| 371 | [On Euler Spline Networks as Implicit Neural Representations](https://arxiv.org/abs/2612.45608) | ArXiv cs.LG | AI 研究 |
-| 372 | [Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty](https://arxiv.org/abs/2612.45630) | ArXiv cs.LG | AI 研究 |
-| 373 | [Latent Twins for Delay Differential Equations](https://arxiv.org/abs/2612.45654) | ArXiv cs.LG | AI 研究 |
-| 374 | [CarbonMapper: A Domain-Adaptive Framework for Scalable Soil Carbon Monitoring and Policy Evaluation](https://arxiv.org/abs/2612.45658) | ArXiv cs.LG | AI 研究 |
-| 375 | [Explanation Multiplicity](https://arxiv.org/abs/2612.45706) | ArXiv cs.LG | AI 研究 |
-| 376 | [Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog](https://arxiv.org/abs/2612.45732) | ArXiv cs.LG | AI 研究 |
-| 377 | [KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning](https://arxiv.org/abs/2612.45743) | ArXiv cs.LG | AI 研究 |
-| 378 | [A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications](https://arxiv.org/abs/2612.45749) | ArXiv cs.LG | AI 研究 |
-| 379 | [Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models](https://arxiv.org/abs/2612.45750) | ArXiv cs.LG | AI 研究 |
-| 380 | [TRIAGE: Deciding Where to Act under Distribution Shift without Target Labels in Wearable Activity Recognition](https://arxiv.org/abs/2612.45803) | ArXiv cs.LG | AI 研究 |
-| 381 | [LIMUNE: Likelihood-Integrated Multi-Scale Neighbour Embedding for Local and Global Structure](https://arxiv.org/abs/2612.45805) | ArXiv cs.LG | AI 研究 |
-| 382 | [TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training](https://arxiv.org/abs/2612.45839) | ArXiv cs.LG | AI 研究 |
-| 383 | [Classical-Quantum Hybrid Support Vector Regression Based on Quantum Regression Loss Function](https://arxiv.org/abs/2612.45881) | ArXiv cs.LG | AI 研究 |
-| 384 | [Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing](https://arxiv.org/abs/2612.45899) | ArXiv cs.LG | AI 研究 |
-| 385 | [Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction](https://arxiv.org/abs/2612.45901) | ArXiv cs.LG | AI 研究 |
-| 386 | [Learning spatiotemporal preferences from online travelogues for tourist itinerary planning](https://arxiv.org/abs/2612.45916) | ArXiv cs.LG | AI 研究 |
-| 387 | [Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.45930) | ArXiv cs.LG | AI 研究 |
-| 388 | [Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation](https://arxiv.org/abs/2612.45937) | ArXiv cs.LG | AI 研究 |
-| 389 | [Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting](https://arxiv.org/abs/2612.45944) | ArXiv cs.LG | AI 研究 |
-| 390 | [QuadScan: Four-way prefix trees for hybrid language models](https://arxiv.org/abs/2612.45954) | ArXiv cs.LG | AI 研究 |
-| 391 | [Online Streaming Feature Selection Based on Pareto-Markov Blanket](https://arxiv.org/abs/2612.45968) | ArXiv cs.LG | AI 研究 |
-| 392 | [Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning](https://arxiv.org/abs/2612.45970) | ArXiv cs.LG | AI 研究 |
-| 393 | [Train on the Detour: Forward-Efficient Data Selection from Label-Anchored Flows](https://arxiv.org/abs/2612.45975) | ArXiv cs.LG | AI 研究 |
-| 394 | [Late-Life Prediction of Turbofan Remaining Useful Life from Multisensor Records across Operating Regimes](https://arxiv.org/abs/2612.45985) | ArXiv cs.LG | AI 研究 |
-| 395 | [LeapStep: Learning to Reduce Recurrent Computation in Looped Transformers](https://arxiv.org/abs/2612.45988) | ArXiv cs.LG | AI 研究 |
-| 396 | [Early Data Order Shifts Induction Attention Between Layers in Small Transformers](https://arxiv.org/abs/2612.45995) | ArXiv cs.LG | AI 研究 |
-| 397 | [Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning](https://arxiv.org/abs/2612.46050) | ArXiv cs.LG | AI 研究 |
-| 398 | [Interpretation of nonlinear relationships in process data using random forests](https://arxiv.org/abs/2612.46055) | ArXiv cs.LG | AI 研究 |
-| 399 | [Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments](https://arxiv.org/abs/2612.46058) | ArXiv cs.LG | AI 研究 |
-| 400 | [Implicit Variance Reduction via Algorithmic Stability: Minibatch-Prox for Nonconvex Stochastic Optimization](https://arxiv.org/abs/2612.46078) | ArXiv cs.LG | AI 研究 |
-| 401 | [Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094) | ArXiv cs.LG | AI 研究 |
-| 402 | [Derivative-Informed Operator Learning without Derivative Data](https://arxiv.org/abs/2612.46102) | ArXiv cs.LG | AI 研究 |
-| 403 | [One-Step Latent-free EEG Generation with Mean-Field Flow](https://arxiv.org/abs/2612.46144) | ArXiv cs.LG | AI 研究 |
-| 404 | [TROPICS: Tropical Geometry for Structured Neural Network Compression through Zonotope Approximation](https://arxiv.org/abs/2612.46192) | ArXiv cs.LG | AI 研究 |
-| 405 | [What Does It Cost to Trust a Prediction? An Efficient Frontier for Best-Arm Identification with Advice](https://arxiv.org/abs/2612.46213) | ArXiv cs.LG | AI 研究 |
-| 406 | [Forecast: Today's Query Is Tomorrow's Key](https://arxiv.org/abs/2612.46228) | ArXiv cs.LG | AI 研究 |
-| 407 | [Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It](https://arxiv.org/abs/2612.46242) | ArXiv cs.LG | AI 研究 |
-| 408 | [When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks](https://arxiv.org/abs/2612.46254) | ArXiv cs.LG | AI 研究 |
-| 409 | [A Square Law for Directional Curvature in Deep Linear Networks](https://arxiv.org/abs/2612.46266) | ArXiv cs.LG | AI 研究 |
-| 410 | [Rate, class, and a pinned token: an exact stability threshold in the attention flow](https://arxiv.org/abs/2612.46267) | ArXiv cs.LG | AI 研究 |
-| 411 | [Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models](https://arxiv.org/abs/2612.46309) | ArXiv cs.LG | AI 研究 |
-| 412 | [A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs](https://arxiv.org/abs/2612.46328) | ArXiv cs.LG | AI 研究 |
-| 413 | [Learning ReLU Networks with Few Negative Output Weights in Polynomial Time](https://arxiv.org/abs/2612.46329) | ArXiv cs.LG | AI 研究 |
-| 414 | [Scaling General Architectures and Optimizers with Automatic Parameterization](https://arxiv.org/abs/2612.46437) | ArXiv cs.LG | AI 研究 |
-| 415 | [Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases](https://arxiv.org/abs/2612.46479) | ArXiv cs.LG | AI 研究 |
-| 416 | [Deterministic Addresses Constrain Reads, Not Ordinary Writes: Deletion Boundaries in Conditional-Memory Language Models](https://arxiv.org/abs/2612.46491) | ArXiv cs.LG | AI 研究 |
-| 417 | [GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields](https://arxiv.org/abs/2612.46515) | ArXiv cs.LG | AI 研究 |
-| 418 | [Task-Aware Embedding Sanitization for Utility Preservation and Reduced Record Linkage](https://arxiv.org/abs/2612.46544) | ArXiv cs.LG | AI 研究 |
-| 419 | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551) | ArXiv cs.LG | AI 研究 |
-| 420 | [Temperature-Conditional GFlowNets via Convex Doob Potentials](https://arxiv.org/abs/2612.46556) | ArXiv cs.LG | AI 研究 |
-| 421 | [DStream: Parallel Speculative Decoding with Streaming Target Features](https://arxiv.org/abs/2612.46599) | ArXiv cs.LG | AI 研究 |
-| 422 | [TempusRADAR: Exploiting Multi-View Complementarity by Inferring Target-Forecast Geometry for Time Series Forecasting](https://arxiv.org/abs/2612.46635) | ArXiv cs.LG | AI 研究 |
-| 423 | [Understanding the Role of History in Time Series Foundation Models](https://arxiv.org/abs/2612.46637) | ArXiv cs.LG | AI 研究 |
-| 424 | [Clustering and trainability thresholds for deep stochastic transformers](https://arxiv.org/abs/2612.46652) | ArXiv cs.LG | AI 研究 |
-| 425 | [Stronger Baselines for Text-Guided Protein Design](https://arxiv.org/abs/2612.46659) | ArXiv cs.LG | AI 研究 |
-| 426 | [Sharp Bounds for High-Dimensional Online Calibration](https://arxiv.org/abs/2612.46695) | ArXiv cs.LG | AI 研究 |
-| 427 | [Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents](https://arxiv.org/abs/2612.46720) | ArXiv cs.LG | AI 研究 |
-| 428 | [Lower Bounds for Memorization, Privacy and Replicability from Not-So-Strong Data Processing Inequalities](https://arxiv.org/abs/2612.46744) | ArXiv cs.LG | AI 研究 |
-| 429 | [PowerStateBench: Benchmarking State Inference under Limited Observations in Power Systems](https://arxiv.org/abs/2612.46749) | ArXiv cs.LG | AI 研究 |
-| 430 | [One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well](https://arxiv.org/abs/2612.46812) | ArXiv cs.LG | AI 研究 |
-| 431 | [Minimax-Optimal Average-Reward RL via $\lambda$-Targeted Q-Learning](https://arxiv.org/abs/2612.46828) | ArXiv cs.LG | AI 研究 |
-| 432 | [Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task](https://arxiv.org/abs/2612.46838) | ArXiv cs.LG | AI 研究 |
-| 433 | [Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability](https://arxiv.org/abs/2612.46850) | ArXiv cs.LG | AI 研究 |
-| 434 | [LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery](https://arxiv.org/abs/2612.46862) | ArXiv cs.LG | AI 研究 |
-| 435 | [A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift](https://arxiv.org/abs/2612.46883) | ArXiv cs.LG | AI 研究 |
-| 436 | [TabVeto: Overruling Missing Values That Switch Sides in TabPFN](https://arxiv.org/abs/2612.46917) | ArXiv cs.LG | AI 研究 |
-| 437 | [Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity](https://arxiv.org/abs/2612.47026) | ArXiv cs.LG | AI 研究 |
-| 438 | [Orbit: State Tracking with Orthogonal and Triangular State-Space Models](https://arxiv.org/abs/2612.47027) | ArXiv cs.LG | AI 研究 |
-| 439 | [Towards Efficient Consistency Models via Variance-Reduced Distillation](https://arxiv.org/abs/2612.47028) | ArXiv cs.LG | AI 研究 |
-| 440 | [Unlocking Precomputation for Temporal Link Prediction](https://arxiv.org/abs/2612.47049) | ArXiv cs.LG | AI 研究 |
-| 441 | [False Witnesses: When Irrelevant Facts Change Transformer Answers](https://arxiv.org/abs/2612.47085) | ArXiv cs.LG | AI 研究 |
-| 442 | [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](https://arxiv.org/abs/2612.47121) | ArXiv cs.LG | AI 研究 |
-| 443 | [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137) | ArXiv cs.LG | AI 研究 |
-| 444 | [Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](https://arxiv.org/abs/2612.47169) | ArXiv cs.LG | AI 研究 |
-| 445 | [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](https://arxiv.org/abs/2612.47173) | ArXiv cs.LG | AI 研究 |
-| 446 | [Toner: Improving Muon and AdamW with Input Geometry](https://arxiv.org/abs/2612.47176) | ArXiv cs.LG | AI 研究 |
-| 447 | [Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry](https://arxiv.org/abs/2612.38047) | ArXiv cs.LG | AI 研究 |
-| 448 | [Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation](https://arxiv.org/abs/2612.45446) | ArXiv cs.LG | AI 研究 |
-| 449 | [Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin](https://arxiv.org/abs/2612.45470) | ArXiv cs.LG | AI 研究 |
-| 450 | [Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity](https://arxiv.org/abs/2612.45480) | ArXiv cs.LG | AI 研究 |
-| 451 | [FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL](https://arxiv.org/abs/2612.45543) | ArXiv cs.LG | AI 研究 |
-| 452 | [Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting](https://arxiv.org/abs/2612.45550) | ArXiv cs.LG | AI 研究 |
-| 453 | [Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks](https://arxiv.org/abs/2612.45566) | ArXiv cs.LG | AI 研究 |
-| 454 | [Convergence and Divergence of a Single-Loop Policy Gradient Method for Discrete-Time $H_\infty$ State-Feedback Control](https://arxiv.org/abs/2612.45609) | ArXiv cs.LG | AI 研究 |
-| 455 | [SWIRL: Isometry-Invariant Kernel Tests for Stochastic Trajectories](https://arxiv.org/abs/2612.45634) | ArXiv cs.LG | AI 研究 |
-| 456 | [TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers](https://arxiv.org/abs/2612.45637) | ArXiv cs.LG | AI 研究 |
-| 457 | [A Framework for Prompt Optimization and Translation Across Foundation Models](https://arxiv.org/abs/2612.45639) | ArXiv cs.LG | AI 研究 |
-| 458 | [PRISM: Precision Recovery through Importance and Sensitivity Mapping in Quantized DINOv3 Vision Models](https://arxiv.org/abs/2612.45643) | ArXiv cs.LG | AI 研究 |
-| 459 | [When Do Unadjusted Langevin Algorithms Mix Abruptly?](https://arxiv.org/abs/2612.45645) | ArXiv cs.LG | AI 研究 |
-| 460 | [ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection](https://arxiv.org/abs/2612.45647) | ArXiv cs.LG | AI 研究 |
-| 461 | [How Much Context Do 3D Object Detectors Need? An Oracle-Based Sensitivity Analysis](https://arxiv.org/abs/2612.45651) | ArXiv cs.LG | AI 研究 |
-| 462 | [Statistical Mechanics of Guided Reasoning](https://arxiv.org/abs/2612.45656) | ArXiv cs.LG | AI 研究 |
-| 463 | [What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators](https://arxiv.org/abs/2612.45686) | ArXiv cs.LG | AI 研究 |
-| 464 | [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](https://arxiv.org/abs/2612.45727) | ArXiv cs.LG | AI 研究 |
-| 465 | [Energy-efficient SDN routing with deep learning for data center networks](https://arxiv.org/abs/2612.45731) | ArXiv cs.LG | AI 研究 |
-| 466 | [Position-Based Tie-Breaking Distorts Rank-Based Component Selection Even After Recalibration](https://arxiv.org/abs/2612.45779) | ArXiv cs.LG | AI 研究 |
-| 467 | [Simulation-free calibration for detecting common structure in correlation-based PCA](https://arxiv.org/abs/2612.45783) | ArXiv cs.LG | AI 研究 |
-| 468 | [What Must Cross a Narrow Perception Interface Depends on What the Sender Lacks](https://arxiv.org/abs/2612.45790) | ArXiv cs.LG | AI 研究 |
-| 469 | [Adaptive operator inference via transport of learned dynamics across evolving subspaces](https://arxiv.org/abs/2612.45835) | ArXiv cs.LG | AI 研究 |
-| 470 | [Optimal Gaussian Approximations Can Jump in R\'enyi Variational Inference](https://arxiv.org/abs/2612.45843) | ArXiv cs.LG | AI 研究 |
-| 471 | [Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis](https://arxiv.org/abs/2612.45877) | ArXiv cs.LG | AI 研究 |
-| 472 | [Is Preventing Model Distillation Possible? A Theoretical Perspective](https://arxiv.org/abs/2612.45912) | ArXiv cs.LG | AI 研究 |
-| 473 | [Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates](https://arxiv.org/abs/2612.45945) | ArXiv cs.LG | AI 研究 |
-| 474 | [Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction](https://arxiv.org/abs/2612.45963) | ArXiv cs.LG | AI 研究 |
-| 475 | [God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels](https://arxiv.org/abs/2612.45971) | ArXiv cs.LG | AI 研究 |
-| 476 | [Auditing world models with limited controller access](https://arxiv.org/abs/2612.45978) | ArXiv cs.LG | AI 研究 |
-| 477 | [Failure-Driven Flywheel](https://arxiv.org/abs/2612.46009) | ArXiv cs.LG | AI 研究 |
-| 478 | [Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning](https://arxiv.org/abs/2612.46019) | ArXiv cs.LG | AI 研究 |
-| 479 | [ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition](https://arxiv.org/abs/2612.46020) | ArXiv cs.LG | AI 研究 |
-| 480 | [Parity Learning Beyond Constant Passes](https://arxiv.org/abs/2612.46031) | ArXiv cs.LG | AI 研究 |
-| 481 | [FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding](https://arxiv.org/abs/2612.46042) | ArXiv cs.LG | AI 研究 |
-| 482 | [Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/abs/2612.46062) | ArXiv cs.LG | AI 研究 |
-| 483 | [TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models](https://arxiv.org/abs/2612.46070) | ArXiv cs.LG | AI 研究 |
-| 484 | [A high-performance language neuroprosthesis using precentral gyrus activity](https://arxiv.org/abs/2612.46087) | ArXiv cs.LG | AI 研究 |
-| 485 | [REVEAL: Vision-Language Models Encode More Graph Information Than Their Answers Suggest](https://arxiv.org/abs/2612.46100) | ArXiv cs.LG | AI 研究 |
-| 486 | [Few Seeds Are Not Enough: Prompt Expansion for Speculative Drafter Adaptation](https://arxiv.org/abs/2612.46107) | ArXiv cs.LG | AI 研究 |
-| 487 | [Rare or Absent? Label-Shift Correction for Source-Free Domain Adaptation with Possibly Missing Classes](https://arxiv.org/abs/2612.46109) | ArXiv cs.LG | AI 研究 |
-| 488 | [RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation](https://arxiv.org/abs/2612.46184) | ArXiv cs.LG | AI 研究 |
-| 489 | [SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback](https://arxiv.org/abs/2612.46196) | ArXiv cs.LG | AI 研究 |
-| 490 | [Weight approximation error is a poor guide to image quality in diffusion U-Nets](https://arxiv.org/abs/2612.46198) | ArXiv cs.LG | AI 研究 |
-| 491 | [Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies](https://arxiv.org/abs/2612.46317) | ArXiv cs.LG | AI 研究 |
-| 492 | [Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them](https://arxiv.org/abs/2612.46372) | ArXiv cs.LG | AI 研究 |
-| 493 | [Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning](https://arxiv.org/abs/2612.46395) | ArXiv cs.LG | AI 研究 |
-| 494 | [Evaluation of post hoc explanations: fusing fidelity, explainability and robustness](https://arxiv.org/abs/2612.46405) | ArXiv cs.LG | AI 研究 |
-| 495 | [From Training to Formulas: Rethinking Linear Probing](https://arxiv.org/abs/2612.46473) | ArXiv cs.LG | AI 研究 |
-| 496 | [Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing](https://arxiv.org/abs/2612.46518) | ArXiv cs.LG | AI 研究 |
-| 497 | [ViT Attention Weight as a Hierarchical Tree](https://arxiv.org/abs/2612.46668) | ArXiv cs.LG | AI 研究 |
-| 498 | [Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization](https://arxiv.org/abs/2612.46706) | ArXiv cs.LG | AI 研究 |
-| 499 | [Randomized Subspace Gradient Descent without Smoothness Information: Adapting to Matrix Smoothness](https://arxiv.org/abs/2612.46709) | ArXiv cs.LG | AI 研究 |
-| 500 | [Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation](https://arxiv.org/abs/2612.46726) | ArXiv cs.LG | AI 研究 |
-| 501 | [Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments](https://arxiv.org/abs/2612.46727) | ArXiv cs.LG | AI 研究 |
-| 502 | [Interpretable and Efficient Equivariant State Representations for Locomotion Policies](https://arxiv.org/abs/2612.46728) | ArXiv cs.LG | AI 研究 |
-| 503 | [Repeated Linear Contract under Joint Learning](https://arxiv.org/abs/2612.46752) | ArXiv cs.LG | AI 研究 |
-| 504 | [Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk](https://arxiv.org/abs/2612.46775) | ArXiv cs.LG | AI 研究 |
-| 505 | [Reading Behavior from Frozen Video Tokens via Structured Slot Readouts](https://arxiv.org/abs/2612.46810) | ArXiv cs.LG | AI 研究 |
-| 506 | [A kernel-based approach to clustering nonlinear functional time series](https://arxiv.org/abs/2612.46839) | ArXiv cs.LG | AI 研究 |
-| 507 | [Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models](https://arxiv.org/abs/2612.46864) | ArXiv cs.LG | AI 研究 |
-| 508 | [Higher Order Quantum Boltzmann Machines](https://arxiv.org/abs/2612.46871) | ArXiv cs.LG | AI 研究 |
-| 509 | [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | ArXiv cs.LG | AI 研究 |
-| 510 | [Trial Complexity of Multi-Platform Autobidding with Predictions and Aggregate Feedback](https://arxiv.org/abs/2612.46923) | ArXiv cs.LG | AI 研究 |
-| 511 | [A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI](https://arxiv.org/abs/2612.46926) | ArXiv cs.LG | AI 研究 |
-| 512 | [First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems](https://arxiv.org/abs/2612.46962) | ArXiv cs.LG | AI 研究 |
-| 513 | [After the First Misread: Local Error Propagation in Rewritable Associative Memory](https://arxiv.org/abs/2612.46963) | ArXiv cs.LG | AI 研究 |
-| 514 | [Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles](https://arxiv.org/abs/2612.47032) | ArXiv cs.LG | AI 研究 |
-| 515 | [Clew: Using Predicted Flag Effects to Reduce Code Size](https://arxiv.org/abs/2612.47047) | ArXiv cs.LG | AI 研究 |
-| 516 | [Neural networks in contact geometry](https://arxiv.org/abs/2612.47119) | ArXiv cs.LG | AI 研究 |
-| 517 | [Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities](https://arxiv.org/abs/2612.47148) | ArXiv cs.LG | AI 研究 |
-| 518 | [Poisson Limits of Bernoulli Bandits](https://arxiv.org/abs/2612.47167) | ArXiv cs.LG | AI 研究 |
-| 519 | [Unleashing the Power of Graph Data Augmentation on Covariate Distribution Shift](https://arxiv.org/abs/2211.02843) | ArXiv cs.LG | AI 研究 |
-| 520 | [TALENT: A Tabular Analytics and Learning Toolbox](https://arxiv.org/abs/2407.04057) | ArXiv cs.LG | AI 研究 |
-| 521 | [Unifying Causal Representation Learning with the Invariance Principle](https://arxiv.org/abs/2409.02772) | ArXiv cs.LG | AI 研究 |
-| 522 | [LASERS: LAtent Space Encoding for Representations with Sparsity for Generative Modeling](https://arxiv.org/abs/2409.11184) | ArXiv cs.LG | AI 研究 |
-| 523 | [TabPFN Unleashed: A Scalable and Effective Solution to Tabular Classification Problems](https://arxiv.org/abs/2502.02527) | ArXiv cs.LG | AI 研究 |
-| 524 | [Leveraging Deep Operator Networks (DeepONet) for Acoustic Full Waveform Inversion (FWI)](https://arxiv.org/abs/2504.10720) | ArXiv cs.LG | AI 研究 |
-| 525 | [Neural Network Reprogrammability: A Unified Theme on Model Reprogramming, Prompt Tuning, and In-Context Learning](https://arxiv.org/abs/2506.04650) | ArXiv cs.LG | AI 研究 |
-| 526 | [Transformers Meet In-Context Learning: A Universal Approximation Theory](https://arxiv.org/abs/2506.05200) | ArXiv cs.LG | AI 研究 |
-| 527 | [Masked Training for Robust Arrhythmia Detection from Digitalized Multiple Layout ECG Images](https://arxiv.org/abs/2508.09165) | ArXiv cs.LG | AI 研究 |
-| 528 | [Beyond Regularity: Modeling Chaotic Mobility Patterns for Next Location Prediction](https://arxiv.org/abs/2509.11713) | ArXiv cs.LG | AI 研究 |
-| 529 | [Informed Asymmetric Actor-Critic: Leveraging Privileged Signals Beyond Full-State Access](https://arxiv.org/abs/2509.26000) | ArXiv cs.LG | AI 研究 |
-| 530 | [Breaking the Gradient Barrier: Unveiling Large Language Models for Strategic Classification](https://arxiv.org/abs/2511.06979) | ArXiv cs.LG | AI 研究 |
-| 531 | [ReJump: A Tree-Jump Representation for Analyzing and Improving LLM Reasoning](https://arxiv.org/abs/2512.00831) | ArXiv cs.LG | AI 研究 |
-| 532 | [Outlier-robust Diffusion Posterior Sampling for Bayesian Inverse Problems](https://arxiv.org/abs/2602.02045) | ArXiv cs.LG | AI 研究 |
-| 533 | [Single-Exam Mammography Risk Prediction with Privileged History Distillation](https://arxiv.org/abs/2603.15814) | ArXiv cs.LG | AI 研究 |
-| 534 | [A graph neural network based chemical mechanism reduction method for combustion applications](https://arxiv.org/abs/2603.22318) | ArXiv cs.LG | AI 研究 |
-| 535 | [Can we generate portable representations for clinical time series data using LLMs?](https://arxiv.org/abs/2603.23987) | ArXiv cs.LG | AI 研究 |
-| 536 | [PubSwap: Public-Data Off-Policy Coordination for Federated RLVR](https://arxiv.org/abs/2604.12160) | ArXiv cs.LG | AI 研究 |
-| 537 | [RCProb: Probabilistic rule extraction from classification tree ensembles](https://arxiv.org/abs/2604.25304) | ArXiv cs.LG | AI 研究 |
-| 538 | [KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels](https://arxiv.org/abs/2605.04956) | ArXiv cs.LG | AI 研究 |
-| 539 | [VisMMOE: Exploiting Visual-Expert Affinity for Efficient Visual-Language MoE Offloading](https://arxiv.org/abs/2605.05899) | ArXiv cs.LG | AI 研究 |
-| 540 | [Unifying Latent Collapse Metrics: What They Measure and What They Miss](https://arxiv.org/abs/2605.15965) | ArXiv cs.LG | AI 研究 |
-| 541 | [Reconciling Causality and Non-Equilibrium Thermodynamics with Hamiltonian Causal Models](https://arxiv.org/abs/2606.04822) | ArXiv cs.LG | AI 研究 |
-| 542 | [Is Spurious Correlation Removal Always Learnable?](https://arxiv.org/abs/2606.12930) | ArXiv cs.LG | AI 研究 |
-| 543 | [Scalar-Stepsize Nonuniform Monte Carlo Optimistic Policy Iteration](https://arxiv.org/abs/2606.15978) | ArXiv cs.LG | AI 研究 |
-| 544 | [When Dynamics Models Read the Wrong Time Steps: Label-Free Event Credit Re-Anchoring for Robust Global Readouts](https://arxiv.org/abs/2606.17572) | ArXiv cs.LG | AI 研究 |
-| 545 | [Entanglement and noise as spectral knobs of quantum kernel classifiers](https://arxiv.org/abs/2606.20183) | ArXiv cs.LG | AI 研究 |
-| 546 | [The Inference-Compute Frontier for Limit Order Book Prediction](https://arxiv.org/abs/2606.25986) | ArXiv cs.LG | AI 研究 |
-| 547 | [CertMix: Certified, Data-Efficient Metamaterial Design by Affine Mixing of Aligned Neural-Implicit Weight Spaces](https://arxiv.org/abs/2607.04123) | ArXiv cs.LG | AI 研究 |
-| 548 | [Disentangling 3D Modeling from Spatial Reasoning](https://arxiv.org/abs/2608.05242) | ArXiv cs.LG | AI 研究 |
-| 549 | [Fiber Fingerprints of Hidden Learning-State Dynamics](https://arxiv.org/abs/2608.15976) | ArXiv cs.LG | AI 研究 |
-| 550 | [Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining](https://arxiv.org/abs/2608.28442) | ArXiv cs.LG | AI 研究 |
-| 551 | [One Capability or Many? How the Scale of Benchmark Scores Shapes What AI Leaderboards Appear to Measure](https://arxiv.org/abs/2608.29420) | ArXiv cs.LG | AI 研究 |
-| 552 | [When the Martingale Never Stops Firing: Anytime-Valid Gating on Real Forecast Streams](https://arxiv.org/abs/2608.30502) | ArXiv cs.LG | AI 研究 |
-| 553 | [Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models](https://arxiv.org/abs/2609.24422) | ArXiv cs.LG | AI 研究 |
-| 554 | [Muon Sublates the Edge of Stability in LLM Pretraining: What Persists and What Changes](https://arxiv.org/abs/2609.34915) | ArXiv cs.LG | AI 研究 |
-| 555 | [Ranking-Aware Machine Unlearning for Molecular Geometry Selection](https://arxiv.org/abs/2609.35635) | ArXiv cs.LG | AI 研究 |
-| 556 | [Ranking Checkpoints by Source Reliability for Domain Generalization](https://arxiv.org/abs/2609.39934) | ArXiv cs.LG | AI 研究 |
-| 557 | [Sharp Non-Asymptotic Analysis of the Penalized Challenger in $\beta$-EB-TCI for Bernoulli Bandits](https://arxiv.org/abs/2610.01951) | ArXiv cs.LG | AI 研究 |
-| 558 | [SCAD: Structured Credit Assignment and Distillation for Long-Horizon Agents](https://arxiv.org/abs/2610.03372) | ArXiv cs.LG | AI 研究 |
-| 559 | [COPC: Coupled Off-Policy Correction for Asynchronous LLM Reinforcement Learning](https://arxiv.org/abs/2610.09597) | ArXiv cs.LG | AI 研究 |
-| 560 | [FedPCD: Priority-Constrained Federated Aggregation](https://arxiv.org/abs/2610.13508) | ArXiv cs.LG | AI 研究 |
-| 561 | [When Does Task-Aware Imputation Matter? An Analysis of Robustness Under Train-Test Mismatch](https://arxiv.org/abs/2610.20342) | ArXiv cs.LG | AI 研究 |
-| 562 | [Kolmogorov-Arnold Networks: Curse of Dimensionality and Structural Bias](https://arxiv.org/abs/2610.21480) | ArXiv cs.LG | AI 研究 |
-| 563 | [Activation-Adjacent Layer Normalization: Effects on Approximation Power](https://arxiv.org/abs/2610.21527) | ArXiv cs.LG | AI 研究 |
-| 564 | [PRISM: Prior Relational Information for Self-supervised Modeling to Enhance Solubility OOD Generalization](https://arxiv.org/abs/2610.25605) | ArXiv cs.LG | AI 研究 |
-| 565 | [Self-Evolution Reasoner: Continuous Optimization via Policy-Intrinsic Exploration and Exploitation](https://arxiv.org/abs/2610.34137) | ArXiv cs.LG | AI 研究 |
-| 566 | [Get Hint-Augmented GRPO Done Right Through Activation Steering](https://arxiv.org/abs/2611.23124) | ArXiv cs.LG | AI 研究 |
-| 567 | [The Rotation Blind Spot: Why LLM Order Averaging Needs Reversal](https://arxiv.org/abs/2611.40896) | ArXiv cs.LG | AI 研究 |
-| 568 | [Efficient Algorithms for Bandit Convex Optimization on General Convex Bodies](https://arxiv.org/abs/2612.04942) | ArXiv cs.LG | AI 研究 |
-| 569 | [Learning One Decision Tree Across Survival Prediction Horizons](https://arxiv.org/abs/2612.11676) | ArXiv cs.LG | AI 研究 |
-| 570 | [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080) | ArXiv cs.LG | AI 研究 |
-| 571 | [Random Splits Overstate Knowledge Tracing](https://arxiv.org/abs/2612.17303) | ArXiv cs.LG | AI 研究 |
-| 572 | [Unified Weakly Modular Function Guarantees](https://arxiv.org/abs/2612.22912) | ArXiv cs.LG | AI 研究 |
-| 573 | [Suppressed, Not Removed: Clean Mentions Confine a Pretraining Backdoor to Where Its Poisons Sat](https://arxiv.org/abs/2612.29300) | ArXiv cs.LG | AI 研究 |
-| 574 | [A Cold-Start, Regime-Aware Workflow for Time-Series Decomposition](https://arxiv.org/abs/2612.29912) | ArXiv cs.LG | AI 研究 |
-| 575 | [Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://arxiv.org/abs/2612.32252) | ArXiv cs.LG | AI 研究 |
-| 576 | [HoSAFC: Adaptive Structure-Attribute Fusion with Cut-Guided Learning for Attributed Bipartite Graph Clustering (Full Paper)](https://arxiv.org/abs/2612.33810) | ArXiv cs.LG | AI 研究 |
-| 577 | [Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits](https://arxiv.org/abs/2612.34328) | ArXiv cs.LG | AI 研究 |
-| 578 | [GP-JEPA: Probabilistic World Models under Partial Observability](https://arxiv.org/abs/2612.36031) | ArXiv cs.LG | AI 研究 |
-| 579 | [RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion](https://arxiv.org/abs/2612.38938) | ArXiv cs.LG | AI 研究 |
-| 580 | [Certifying Multiple Instance Learning under Sparse Attention Score Perturbations](https://arxiv.org/abs/2612.40613) | ArXiv cs.LG | AI 研究 |
-| 581 | [How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction](https://arxiv.org/abs/2612.41725) | ArXiv cs.LG | AI 研究 |
-| 582 | [How Wrong Can the Standard Error of Cross-Validation Be? Sharp Bounds for Fitting, Choosing, and Testing on the Same Labels](https://arxiv.org/abs/2612.42377) | ArXiv cs.LG | AI 研究 |
-| 583 | [When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels](https://arxiv.org/abs/2612.42836) | ArXiv cs.LG | AI 研究 |
-| 584 | [PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression](https://arxiv.org/abs/2612.42842) | ArXiv cs.LG | AI 研究 |
-| 585 | [Statistical Inference for Federated Learning with Compressed Communication and Decayed Error Feedback](https://arxiv.org/abs/2612.43280) | ArXiv cs.LG | AI 研究 |
-| 586 | [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518) | ArXiv cs.LG | AI 研究 |
-| 587 | [CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation](https://arxiv.org/abs/2504.13201) | ArXiv cs.LG | AI 研究 |
-| 588 | [Inverse design of the transmission matrix in a random system using Machine Learning](https://arxiv.org/abs/2506.13057) | ArXiv cs.LG | AI 研究 |
-| 589 | [Derandomizing Simultaneous Confidence Regions for Band-Limited Functions by Improved Norm Bounds and Majority-Voting Schemes](https://arxiv.org/abs/2506.17764) | ArXiv cs.LG | AI 研究 |
-| 590 | [Agentic World Modeling for Multi-Horizon Forecasting and Resource Planning in O-RAN](https://arxiv.org/abs/2511.02748) | ArXiv cs.LG | AI 研究 |
-| 591 | [BalLOT: Balanced $k$-means clustering with optimal transport](https://arxiv.org/abs/2512.05926) | ArXiv cs.LG | AI 研究 |
-| 592 | [Sampling via Stochastic Interpolants by Langevin-based Velocity and Initialization Estimation in Flow ODEs](https://arxiv.org/abs/2601.08527) | ArXiv cs.LG | AI 研究 |
-| 593 | [SPOT-Occ: Sparse Prototype-guided Transformer for Camera-based 3D Occupancy Prediction](https://arxiv.org/abs/2602.04240) | ArXiv cs.LG | AI 研究 |
-| 594 | [SoberDSE: Sample-Efficient Design Space Exploration via Learning-Based Algorithm Selection](https://arxiv.org/abs/2603.00986) | ArXiv cs.LG | AI 研究 |
-| 595 | [Roots Beneath the Cut: Uncovering the Risk of Concept Revival in Pruning-Based Unlearning for Diffusion Models](https://arxiv.org/abs/2603.06640) | ArXiv cs.LG | AI 研究 |
-| 596 | [Initialisation Determines the Basin: Efficient Codebook Optimisation for Extreme LLM Quantization](https://arxiv.org/abs/2604.08118) | ArXiv cs.LG | AI 研究 |
-| 597 | [The Feedback Hamiltonian is the Score Function: A Diffusion-Model Framework for Quantum Trajectory Reversal](https://arxiv.org/abs/2604.21210) | ArXiv cs.LG | AI 研究 |
-| 598 | [Multi-fidelity surrogates for mechanics of composites: from co-kriging to multi-fidelity neural networks](https://arxiv.org/abs/2605.02871) | ArXiv cs.LG | AI 研究 |
-| 599 | [Robust stochastic first order methods in heavy-tailed noise via medoid mini-batch gradient sampling](https://arxiv.org/abs/2605.07634) | ArXiv cs.LG | AI 研究 |
-| 600 | [The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving](https://arxiv.org/abs/2605.23918) | ArXiv cs.LG | AI 研究 |
-| 601 | [What fixed Clifford entanglers cannot learn: parity selection rules for data re-uploading circuits](https://arxiv.org/abs/2606.11673) | ArXiv cs.LG | AI 研究 |
-| 602 | [Similarity Weights in Adaptive Conformal Inference: What Remains after Tuning the Step and Matching the Rank](https://arxiv.org/abs/2606.15950) | ArXiv cs.LG | AI 研究 |
-| 603 | [Kernel of Partition Paths: A Unified Representation for Tree Ensembles](https://arxiv.org/abs/2606.18853) | ArXiv cs.LG | AI 研究 |
-| 604 | [Beyond WMT: Building Compact Open-Source Models for Real-World Japanese-English Translation](https://arxiv.org/abs/2606.21413) | ArXiv cs.LG | AI 研究 |
-| 605 | [How Reliable Is Your Jailbreak Judge? Calibration and Adversarial Robustness of Automated ASR Scoring](https://arxiv.org/abs/2606.25487) | ArXiv cs.LG | AI 研究 |
-| 606 | [Bridging the NISQ and Fault-Tolerant Regimes: Generative-ML-Assisted Quantum Selected CI for Molecular Simulations](https://arxiv.org/abs/2606.30551) | ArXiv cs.LG | AI 研究 |
-| 607 | [Vertical Fusion: Condensing Internal Representations for Robust ViT Classification](https://arxiv.org/abs/2607.10391) | ArXiv cs.LG | AI 研究 |
-| 608 | [DART: A Degradation-Aware Recurrent Transformer for Archival Film Restoration](https://arxiv.org/abs/2607.21219) | ArXiv cs.LG | AI 研究 |
-| 609 | [Flipping Minds by Flipping Bits: Decision-Level Cognitive Hijacking of Large Language Models](https://arxiv.org/abs/2607.25227) | ArXiv cs.LG | AI 研究 |
-| 610 | [The Price of Intelligence: Same AI Rankings, Different Price Trends](https://arxiv.org/abs/2608.29843) | ArXiv cs.LG | AI 研究 |
-| 611 | [Vision-Language Models Hallucinate Objects by Misreading Real Ones](https://arxiv.org/abs/2609.00868) | ArXiv cs.LG | AI 研究 |
-| 612 | [Direct Topology Tracking in Continuous Implicit Models](https://arxiv.org/abs/2609.12157) | ArXiv cs.LG | AI 研究 |
-| 613 | [Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial](https://arxiv.org/abs/2609.13295) | ArXiv cs.LG | AI 研究 |
-| 614 | [A Wasserstein Trust-Region Method for Potential-Interaction Energies](https://arxiv.org/abs/2610.08883) | ArXiv cs.LG | AI 研究 |
-| 615 | [On the Convergence of Alternating Regret Matching Algorithms](https://arxiv.org/abs/2611.02521) | ArXiv cs.LG | AI 研究 |
-| 616 | [Toward universal excited-state machine-learned potentials: a local excitation Hamiltonian for size consistency and transferability](https://arxiv.org/abs/2611.11019) | ArXiv cs.LG | AI 研究 |
-| 617 | [Rescene-ESM: an Earth system model built around a frozen AI weather model](https://arxiv.org/abs/2611.11066) | ArXiv cs.LG | AI 研究 |
-| 618 | [KneeFS-Net: A Lightweight Deep Learning Model for Knee Osteoarthritis Severity Assessment with Cross-Domain External Validation](https://arxiv.org/abs/2611.19988) | ArXiv cs.LG | AI 研究 |
-| 619 | [CoSlice: Coordinated Multi-Agent Reinforcement Learning for 5G Network Slicing Allocation](https://arxiv.org/abs/2611.23909) | ArXiv cs.LG | AI 研究 |
-| 620 | [Black-Box Test-Time Personalization: Optimality and Collaboration](https://arxiv.org/abs/2611.40278) | ArXiv cs.LG | AI 研究 |
-| 621 | [Submodular Maximization over $p$-Systems in One Random Pass](https://arxiv.org/abs/2612.12415) | ArXiv cs.LG | AI 研究 |
-| 622 | [Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction](https://arxiv.org/abs/2612.24683) | ArXiv cs.LG | AI 研究 |
-| 623 | [A Polynomial Linearly-Convergent Ellipsoid Search Algorithm for Riemannian Optimization on Locally Symmetric Manifolds](https://arxiv.org/abs/2612.25727) | ArXiv cs.LG | AI 研究 |
-| 624 | [A Description is Worth a Million Clicks](https://arxiv.org/abs/2612.27582) | ArXiv cs.LG | AI 研究 |
-| 625 | [Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices](https://arxiv.org/abs/2612.30003) | ArXiv cs.LG | AI 研究 |
-| 626 | [CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models](https://arxiv.org/abs/2612.36925) | ArXiv cs.LG | AI 研究 |
-| 627 | [Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia](https://arxiv.org/abs/2612.43206) | ArXiv cs.LG | AI 研究 |
-| 628 | [Joint Coding from Masked Predictions](https://arxiv.org/abs/2612.43266) | ArXiv cs.LG | AI 研究 |
-| 629 | [SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition](https://arxiv.org/abs/2612.45140) | ArXiv cs.LG | AI 研究 |
-| 630 | [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) | TechCrunch AI | AI 产业 |
+| 1 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/) | TechCrunch AI | AI 产业 |
+| 2 | [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) | TechCrunch AI | AI 产业 |
+| 3 | [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) | The Verge AI | AI 产业 |
+| 4 | [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge AI | AI 产业 |
+| 5 | [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) | The Verge AI | AI 产业 |
+| 6 | [What This Year’s Special Reports Say About Where Chips Are Headed](https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/) | SemiEngineering | 半导体 |
+| 7 | [Can GlobalFoundries Take European-Developed FDX to North America?](https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/) | EE Times | 半导体 |
+| 8 | [Barcelona Researchers Press for Sovereign RISC-V Supercomputers](https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/) | EE Times | 半导体 |
+| 9 | [AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted) | Tom's Hardware | 芯片/市场 |
+| 10 | [Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test](https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test) | Tom's Hardware | 芯片/市场 |
+| 11 | [Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips](https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips) | Tom's Hardware | 芯片/市场 |
+| 12 | [Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design](https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design) | Tom's Hardware | 芯片/市场 |
+| 13 | [Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot](https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot) | Tom's Hardware | 芯片/市场 |
+| 14 | [Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors](https://www.tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review) | Tom's Hardware | 芯片/市场 |
+| 15 | [Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme](https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme) | Tom's Hardware | 芯片/市场 |
+| 16 | [AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype) | Tom's Hardware | 芯片/市场 |
+| 17 | [China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps](https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps) | Tom's Hardware | 芯片/市场 |
+| 18 | [Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks](https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks) | Tom's Hardware | 芯片/市场 |
+| 19 | [Broadcom's upcoming AI chip packages to consume 3,000W](https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots) | Tom's Hardware | 芯片/市场 |
+| 20 | [Developer brings legacy BIOS back to UEFI-only PCs with open-source tool](https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems) | Tom's Hardware | 芯片/市场 |
+| 21 | [Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards](https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first) | Tom's Hardware | 芯片/市场 |
+| 22 | [Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines](https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception) | Tom's Hardware | 芯片/市场 |
+| 23 | [Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models](https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen) | Tom's Hardware | 芯片/市场 |
+| 24 | [Intel’s First Nova Lake-H Laptop CPU On Geekbench Is The 16-Core Core Ultra 9 4950H, Running Inside Dell’s Pro Precision 5 14S](https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/) | Wccftech | 芯片/市场 |
+| 25 | [Wccftech’s Best Platform Games of 2026 – Indies and Revived Series Carry the Genre a Year Removed From Donkey Kong Bananza and Silksong](https://wccftech.com/wccftech-best-platform-games-2026/) | Wccftech | 芯片/市场 |
+| 26 | [Samsung Brings Upgraded 2027 Odyssey Lineup With 57-inch Dual-Mode Neo G9 Monitor, 45-inch OLEDs, And Up To 720 Hz On 49-Inch OLED Monitor](https://wccftech.com/samsung-brings-upgraded-2027-odyssey-lineup-with-57-inch-dual-mode-neo-g9-monitor/) | Wccftech | 芯片/市场 |
+| 27 | [PlayStation 6 Chip Reportedly Hits B0 Revision in AMD’s RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version](https://wccftech.com/playstation-6-chip-b0-revision-major-step/) | Wccftech | 芯片/市场 |
+| 28 | [SaveMyFrames Is a Free PC Gaming Optimization Hub That Helps You Boost FPS Without Sacrificing Visual Quality](https://wccftech.com/savemyframes-is-a-free-pc-gaming-optimization-hub-that-helps-you-boost-fps-without-sacrificing-visual-quality/) | Wccftech | 芯片/市场 |
+| 29 | [NVIDIA GPU Unlocking Craze Continues: GTX 1650 Gets 71% More CUDA Cores, RTX 4050 Laptop GPU Doubles AI Compute Throughput](https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/) | Wccftech | 芯片/市场 |
+| 30 | [NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame](https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/) | Wccftech | 芯片/市场 |
+| 31 | [Final Fantasy VII Remake Ray Tracing Mod From LuxSpieler Replaces Precomputed Soft Light, Shadows, Reflections, and Ambient Occlusion, but the Modder Admits a High Performance Cost](https://wccftech.com/final-fantasy-vii-remake-ray-tracing-mod-lighting-shadows-reflections/) | Wccftech | 芯片/市场 |
+| 32 | [Razer Viper Pro V2 Caught Fire And Melted While Charging, Owner Says His $2,500 PC Almost Went Up In Smoke, Along With His House, Because Of The Accident](https://wccftech.com/razer-viper-pro-v2-usb-c-melting-fire-hazard/) | Wccftech | 芯片/市场 |
+| 33 | [Final Fantasy Tactics Advance Is the Next Square Enix Game to Receive an Unofficial HD-2D Overhaul, as Its Visuals Are Being Rebuilt in Unity 6](https://wccftech.com/final-fantasy-tactics-advance-square-enix-unofficial-hd-2d-overhaul/) | Wccftech | 芯片/市场 |
+| 34 | [TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026](https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth/) | Wccftech | 芯片/市场 |
+| 35 | [FromSoftware’s Elden Ring Fan Expansion The Long Night Opens 4 New Realms Including Lothric, as Dark Souls Bosses Return Alongside Nightreign’s Nightlords](https://wccftech.com/fromsoftware-elden-ring-expansion-the-long-night-dark-souls-nightreign/) | Wccftech | 芯片/市场 |
+| 36 | [Supposed CPU-Z Screenshot Reveals 16+32+4 Core Configuration For Flagship Ultra 9 4990X BFC Alongside A Whopping 474 W TDP And Up To 5.7 GHz](https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/) | Wccftech | 芯片/市场 |
+| 37 | [NVIDIA Patents AI-Controlled Swiveling Coolant Nozzles To Snipe Hotspots That Liquid Baths Miss, Preventing Server Meltdowns](https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns/) | Wccftech | 芯片/市场 |
+| 38 | [Intel Flagship Nova Lake Core Ultra 9 4990X BFC Dismantles Ryzen 9 9950X3D2 And Threadripper 9960X In CPU-Z, While Also Breaking The 1,000 Points Single-Core Barrier](https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/) | Wccftech | 芯片/市场 |
+| 39 | [Star Citizen Will Get CIG’s Full Focus After Squadron 42’s Release, with RTGI, Star Hair, Maelstrom Physics and Much More on the Way](https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom/) | Wccftech | 芯片/市场 |
+| 40 | [Moore Threads MTT S180 Disappoints In 3DMark Speed Way Benchmark, Performs Way Below NVIDIA’s RTX 5080, Results On Par With An RTX 4060 Ti](https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/) | Wccftech | 芯片/市场 |
+| 41 | [Meta’s AI Chief Alexandr Wang Was Caught Calling Humans “Retards” In Leaked Audio; Issues Apology By Saying The Remarks Were “Totally Dumb And Wrong”](https://wccftech.com/meta-ai-chief-alexandr-wang-leaked-audio-apology/) | Wccftech | 芯片/市场 |
 
 ## 2026-12-29
 
@@ -656,8 +677,8 @@
 | 11 | [Enabling Next-Generation Industrial Robotics](https://www.eetimes.com/enabling-next-generation-industrial-robotics/) | EE Times | 半导体 |
 | 12 | [Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?](https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/) | EE Times | 半导体 |
 | 13 | [AI Demand Pushes Lead Times for Motion Control Components to 12 Months](https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/) | EE Times | 半导体 |
-| 14 | [Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks](https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks) | Tom's Hardware | 芯片/市场 |
-| 15 | [Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai) | Tom's Hardware | 芯片/市场 |
+| 14 | [Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware](https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks) | Tom's Hardware | 芯片/市场 |
+| 15 | [Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai) | Tom's Hardware | 芯片/市场 |
 | 16 | [Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low](https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599) | Tom's Hardware | 芯片/市场 |
 | 17 | [Mysterious PS3 disc error prevents pre-2010 games from running on original consoles](https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys) | Tom's Hardware | 芯片/市场 |
 | 18 | [Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea](https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed) | Tom's Hardware | 芯片/市场 |
@@ -677,67 +698,3 @@
 | 32 | [RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU](https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries) | Tom's Hardware | 芯片/市场 |
 | 33 | [Microsoft Support Technician Allegedly Used Unofficial Hacking Group’s PowerShell Script To Crack Customer’s Genuine Windows 11 Pro Copy](https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/) | Wccftech | 芯片/市场 |
 | 34 | [A 33x Efficiency Gain Without NVIDIA’s CUDA Chokehold: A New ‘GPNPU’ Hybrid AI Chip Cuts Memory Traffic By 99.6% Using OpenCL](https://wccftech.com/a-33x-efficiency-gain-without-nvidias-cuda-chokehold-a-new-gpnpu-hybrid-ai-chip-cuts-memory-traffic-by-99-6-using-opencl/) | Wccftech | 芯片/市场 |
-| 35 | [GIGABYTE Lines Up Seven Gaming Monitors For CES 2027, Four With 5th-Gen QD-OLED Panels, And Its First 24.5-inch OLED Panel](https://wccftech.com/gigabyte-announces-seven-new-gaming-monitors-ahead-of-ces/) | Wccftech | 芯片/市场 |
-| 36 | [Gears of War: Judgment Finally Runs Natively on PC Thanks to Modder OverkillLabs, Who Added Path Tracing, Frame Generation, HDR, Ultrawide Support and Much More](https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation/) | Wccftech | 芯片/市场 |
-| 37 | [Warhammer 40,000: Dark Heresy Slips From January 28 to February 25, Giving Owlcat More Time to Polish the cRPG But Placing It in a Busy Month](https://wccftech.com/warhammer-40000-dark-heresy-delayed-february-25-2027/) | Wccftech | 芯片/市场 |
-| 38 | [Grand Theft Auto VI Reportedly Sold 65.4 Million Copies, Out-Earning the Next 4 Holiday PlayStation 5 and Xbox Series X\|S Hits by 3.6x Combined](https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/) | Wccftech | 芯片/市场 |
-| 39 | [Samsung 980 PRO SSD Hits Premature Failure Locking Itself Into “Read-Only” Mode After 856 TB Writes, Samsung Refuses Replacement](https://wccftech.com/samsung-980-pro-ssd-hits-premature-failure-locking-itself-into-read-only-mode/) | Wccftech | 芯片/市场 |
-| 40 | [Intel Core Ultra 7 4850K Lands On CrossMark 2 With 24 Cores, After Beating The Core Ultra 9 285K And Ryzen 9 9950X In Geekbench](https://wccftech.com/intel-core-ultra-7-4850k-surfaces-on-bapco-crossmark-2/) | Wccftech | 芯片/市场 |
-| 41 | [Unsloth Squeezes Alibaba’s Qwen4 35B AI Into Just 16 GB of RAM, Delivering Near-FP8 Performance With Its New GGUFs](https://wccftech.com/unsloth-squeezes-alibabas-qwen4-35b-ai-into-just-16-gb-of-ram-delivering-near-fp8-performance-with-its-new-ggufs/) | Wccftech | 芯片/市场 |
-| 42 | [New Free Tool “Scorpion’s Rebar” Enables Resizable BAR On NVIDIA’s RTX 20 & GTX 16 GPUs From A USB Stick; No BIOS Flashing Required, 17% FPS Gain On RTX 2070](https://wccftech.com/enable-resizable-bar-rtx-20-gtx-16-without-bios-flash/) | Wccftech | 芯片/市场 |
-| 43 | [Killzone 3 Now Runs Natively on PC at Locked 120 FPS With HDR and Ultrawide Support, as Modder dodoflump Follows Up a Previous Killzone 2 Port](https://wccftech.com/killzone-3-native-pc-port-120-fps-hdr-ultrawide/) | Wccftech | 芯片/市场 |
-| 44 | [After AMD And NVIDIA, Intel’s Optional Telemetry Software Is Reportedly Writing 11.5 GB Of Data To SSDs Every Day](https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/) | Wccftech | 芯片/市场 |
-| 45 | [Wccftech’s Best Fighting Games of 2026 – Marvel’s Return Marks a Transitional Year Amid Street Fighter 6’s Dominance](https://wccftech.com/wccftechs-best-fighting-games-of-2026-marvels-return-marks-a-transitional-year-amid-street-fighter-6s-dominance/) | Wccftech | 芯片/市场 |
-| 46 | [Intel Nova Lake Reportedly Lets Enthusiasts Overclock The NPU In 50 MHz Steps, Despite Dropping The Dual-eCLK Setup Arrow Lake Offered](https://wccftech.com/intel-nova-lake-npu-overclocking-50-mhz-clock-adjustments-delivering-up-to-77-int8-tops/) | Wccftech | 芯片/市场 |
-| 47 | [Final Fantasy VII Rebirth Path Tracing Mod Adds Pitch-Dark Nights and Heavy Rain, as Catalyst Jokes the Art Style Is “Destroyed Even Further”](https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-pitch-dark-nights-heavy-rain/) | Wccftech | 芯片/市场 |
-| 48 | [Intel’s Future “Coral Rapids” & “Iron Rapids” CPUs Could Feature 3D-Stacked DRAM Directly On The Logic Die As SK Hynix Eyes “sHBM” Partnership](https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus/) | Wccftech | 芯片/市场 |
-| 49 | [Intel’s Xe5 GPU Architecture Will Reportedly Power “Explorer Island” Chips On 18A-P Around 2028, Leapfrogging Crescent Island’s Xe3P By Two Generations](https://wccftech.com/intel-xe5-gpu-architecture-next-gen-explorer-island-family-18a-p-process/) | Wccftech | 芯片/市场 |
-| 50 | [Square Enix Is Not Yet Done With Final Fantasy Tactics: The Ivalice Chronicles, As Game Director Confirms New “Content” For 2027](https://wccftech.com/square-enix-final-fantasy-tactics-the-ivalice-chronicles-new-content-2027/) | Wccftech | 芯片/市场 |
-| 51 | [VZMORE Transitions To LPCAMM2 For Its Upcoming AMD Medusa Point-Powered AX9 Max Gen 2 Mini PC](https://wccftech.com/vzmore-transitions-to-lpcamm2-for-its-upcoming-amd-medusa-point-powered-ax9-max-gen-2/) | Wccftech | 芯片/市场 |
-| 52 | [Resistance: Fall of Man Gets Native PC Port From Modder Simon3Sarkis, Running at Up to 240 FPS on PC With NVIDIA DLSS, HDR, and Ultrawide Support](https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss/) | Wccftech | 芯片/市场 |
-
-## 2026-12-28
-
-| # | 标题 | 来源 | 分类 |
-|---|------|------|------|
-| 1 | [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/) | TechCrunch AI | AI 产业 |
-| 2 | [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) | TechCrunch AI | AI 产业 |
-| 3 | [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) | TechCrunch AI | AI 产业 |
-| 4 | [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) | The Verge AI | AI 产业 |
-| 5 | [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) | The Verge AI | AI 产业 |
-| 6 | [AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)](https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/) | SemiEngineering | 半导体 |
-| 7 | [Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)](https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/) | SemiEngineering | 半导体 |
-| 8 | [Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)](https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/) | SemiEngineering | 半导体 |
-| 9 | [Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)](https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/) | SemiEngineering | 半导体 |
-| 10 | [Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)](https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/) | SemiEngineering | 半导体 |
-| 11 | [Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)](https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/) | SemiEngineering | 半导体 |
-| 12 | [Variable-Granularity HBM For More Efficient LLM Decoding (SNU)](https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/) | SemiEngineering | 半导体 |
-| 13 | [MacDermid Alpha Brings SiC, GaN Packaging Materials to India](https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/) | EE Times | 半导体 |
-| 14 | [From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement](https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/) | EE Times | 半导体 |
-| 15 | [US Navy highlights benefits of shipboard 3D printing for mission readiness](https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains) | Tom's Hardware | 芯片/市场 |
-| 16 | [AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program) | Tom's Hardware | 芯片/市场 |
-| 17 | [Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway](https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority) | Tom's Hardware | 芯片/市场 |
-| 18 | [China calls for ‘international cooperation’ in new all-encompassing 81-article law](https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017) | Tom's Hardware | 芯片/市场 |
-| 19 | [U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain](https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo) | Tom's Hardware | 芯片/市场 |
-| 20 | [US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors](https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies) | Tom's Hardware | 芯片/市场 |
-| 21 | [ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027](https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens) | Tom's Hardware | 芯片/市场 |
-| 22 | [Anthropic engineer says Claude 'should be allowed to kill in some circumstances'](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war) | Tom's Hardware | 芯片/市场 |
-| 23 | [Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, sensibly priced](https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review) | Tom's Hardware | 芯片/市场 |
-| 24 | [Unreleased Nintendo Switch 2 homebrew said to put PC games on the console](https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly) | Tom's Hardware | 芯片/市场 |
-| 25 | [Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash](https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data) | Tom's Hardware | 芯片/市场 |
-| 26 | [Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse) | Tom's Hardware | 芯片/市场 |
-| 27 | [Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo](https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump) | Tom's Hardware | 芯片/市场 |
-| 28 | [Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV](https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large) | Tom's Hardware | 芯片/市场 |
-| 29 | [Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713](https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices) | Tom's Hardware | 芯片/市场 |
-| 30 | [Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC](https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc) | Tom's Hardware | 芯片/市场 |
-| 31 | [Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell) | Tom's Hardware | 芯片/市场 |
-| 32 | [Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds) | Tom's Hardware | 芯片/市场 |
-| 33 | [SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target](https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply) | Tom's Hardware | 芯片/市场 |
-| 34 | [Samsung preps first 1,100 Hz QD-OLED panel for CES 2027](https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays) | Tom's Hardware | 芯片/市场 |
-| 35 | [Taiwan pulls 47 rooftop satellite antennas over China missile fears](https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases) | Tom's Hardware | 芯片/市场 |
-| 36 | [Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30%](https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly) | Tom's Hardware | 芯片/市场 |
-| 37 | [US data center permits jumped 83% to 2,080 in 2026, tracker says](https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects) | Tom's Hardware | 芯片/市场 |
-| 38 | [Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage](https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper) | Tom's Hardware | 芯片/市场 |
-| 39 | [Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing](https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate) | Tom's Hardware | 芯片/市场 |
-| 40 | [Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease](https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions) | Tom's Hardware | 芯片/市场 |
-| 41 | [Portable Commodore 64 "laptop" returns with genuine 40-year-old hardware](https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank) | Tom's Hardware | 芯片/市场 |
