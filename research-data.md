@@ -1,6 +1,6 @@
-# PubMed Research Feed — 2027-01-01 05:14:19 +0000
+# PubMed Research Feed — 2027-01-02 04:44:36 +0000
 
-共 **50** 篇文章（Plasmodium 25 · Malaria parasite 10 · Toxoplasma 23）
+共 **53** 篇文章（Plasmodium 25 · Malaria parasite 10 · Toxoplasma 25）
 
 ---
 
@@ -8,14 +8,15 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Metabolomics-guided Profiling of Antiplasmodial Metabolites From Dialium lopense Breteler Sawmill By-Products.](https://pubmed.ncbi.nlm.nih.gov/43262397/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.72075](https://doi.org/10.1002/cbdv.72075) |
-| 2 | [TLR7 Regulates B Cell Apoptosis in Plasmodium-Infected Mice.](https://pubmed.ncbi.nlm.nih.gov/43217930/) | Parasite immunology | Plasmodium · Malaria parasite | [10.1111/pim.70130](https://doi.org/10.1111/pim.70130) |
-| 3 | [Triclosan-Derived Mannich and Azo Adducts as Promising Antiplasmodials: Synthesis, Heme Binding, and Molecular Docking Studies.](https://pubmed.ncbi.nlm.nih.gov/43262096/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.72111](https://doi.org/10.1002/cbdv.72111) |
-| 4 | [Increased Plasmodium Detection using Sample-to-Answer Multipathogen PCR in Hospitalized Adults with Acute Febrile Illness, Uganda1.](https://pubmed.ncbi.nlm.nih.gov/43217720/) | Emerging infectious diseases | Plasmodium · Malaria parasite | [10.3201/eid3301.260535](https://doi.org/10.3201/eid3301.260535) |
-| 5 | [Design, Synthesis, Biological Evaluation, and Computational Investigation of Novel Tetrazole-Triazole Hybrids as Potential Antimalarial Agents.](https://pubmed.ncbi.nlm.nih.gov/43257589/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.72101](https://doi.org/10.1002/cbdv.72101) |
-| 6 | [Comparative Evaluation of Molecular and Serological Methods for Toxoplasma gondii Detection in Nulliparous Sheep in Western Türkiye.](https://pubmed.ncbi.nlm.nih.gov/43252326/) | Veterinary medicine and science | Toxoplasma | [10.1002/vms3.71306](https://doi.org/10.1002/vms3.71306) |
+| 1 | [TLR7 Regulates B Cell Apoptosis in Plasmodium-Infected Mice.](https://pubmed.ncbi.nlm.nih.gov/43217930/) | Parasite immunology | Plasmodium · Malaria parasite | [10.1111/pim.70130](https://doi.org/10.1111/pim.70130) |
+| 2 | [Increased Plasmodium Detection using Sample-to-Answer Multipathogen PCR in Hospitalized Adults with Acute Febrile Illness, Uganda1.](https://pubmed.ncbi.nlm.nih.gov/43217720/) | Emerging infectious diseases | Plasmodium · Malaria parasite | [10.3201/eid3301.260535](https://doi.org/10.3201/eid3301.260535) |
+| 3 | [Metabolomics-guided Profiling of Antiplasmodial Metabolites From Dialium lopense Breteler Sawmill By-Products.](https://pubmed.ncbi.nlm.nih.gov/43262397/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.72075](https://doi.org/10.1002/cbdv.72075) |
+| 4 | [Triclosan-Derived Mannich and Azo Adducts as Promising Antiplasmodials: Synthesis, Heme Binding, and Molecular Docking Studies.](https://pubmed.ncbi.nlm.nih.gov/43262096/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.72111](https://doi.org/10.1002/cbdv.72111) |
+| 5 | [Comparative Evaluation of Molecular and Serological Methods for Toxoplasma gondii Detection in Nulliparous Sheep in Western Türkiye.](https://pubmed.ncbi.nlm.nih.gov/43252326/) | Veterinary medicine and science | Toxoplasma | [10.1002/vms3.71306](https://doi.org/10.1002/vms3.71306) |
+| 6 | [Design, Synthesis, Biological Evaluation, and Computational Investigation of Novel Tetrazole-Triazole Hybrids as Potential Antimalarial Agents.](https://pubmed.ncbi.nlm.nih.gov/43257589/) | Chemistry & biodiversity | Plasmodium | [10.1002/cbdv.72101](https://doi.org/10.1002/cbdv.72101) |
 | 7 | [Correction to "Toxoplasma Gondii in Ethiopia: A Systematic Review and Meta-Analysis of Infection Prevalence and Associated Risk Factors in Humans and Animals".](https://pubmed.ncbi.nlm.nih.gov/43242278/) | Veterinary medicine and science | Toxoplasma | [10.1002/vms3.71376](https://doi.org/10.1002/vms3.71376) |
-| 8 | [Reactive Astrocyte-Associated IL-33 Signaling Contributes to a Protective Neuroimmune State During Chronic Toxoplasma gondii-Plasmodium berghei Coinfection.](https://pubmed.ncbi.nlm.nih.gov/43001678/) | Glia | Toxoplasma · Plasmodium | [10.1002/glia.70257](https://doi.org/10.1002/glia.70257) |
+| 8 | [Comprehensive Meta-Analysis of Phosphosites in the Protozoan Parasite Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43171518/) | Journal of proteome research | Toxoplasma | [10.1021/acs.jproteome.6c00764](https://doi.org/10.1021/acs.jproteome.6c00764) |
+| 9 | [Reactive Astrocyte-Associated IL-33 Signaling Contributes to a Protective Neuroimmune State During Chronic Toxoplasma gondii-Plasmodium berghei Coinfection.](https://pubmed.ncbi.nlm.nih.gov/43001678/) | Glia | Toxoplasma · Plasmodium | [10.1002/glia.70257](https://doi.org/10.1002/glia.70257) |
 
 ## 2027
 
@@ -28,8 +29,9 @@
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Spatiotemporal epidemiology of Toxoplasma gondii infection in pets reveals public health risks in modern urbanization processes.](https://pubmed.ncbi.nlm.nih.gov/43262517/) | PLoS neglected tropical diseases | Toxoplasma | [10.1371/journal.pntd.0014954](https://doi.org/10.1371/journal.pntd.0014954) |
-| 2 | [Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline.](https://pubmed.ncbi.nlm.nih.gov/43262411/) | PLoS computational biology | Plasmodium | [10.1371/journal.pcbi.1015040](https://doi.org/10.1371/journal.pcbi.1015040) |
+| 2 | [Malaria knowledge, prevention practices and factors associated with malaria knowledge among pregnant women attending antenatal care in southern Tanzania: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43265321/) | Transactions of the Royal Society of Tropical Medicine and Hygiene | Plasmodium | [10.1093/trstmh/trag152](https://doi.org/10.1093/trstmh/trag152) |
 | 3 | [Alterations in alpha-ketoglutarate metabolism modulate the growth and metabolic profiles of Toxoplasma gondii.](https://pubmed.ncbi.nlm.nih.gov/43261918/) | Microbiology spectrum | Toxoplasma | [10.1128/spectrum.02373-26](https://doi.org/10.1128/spectrum.02373-26) |
+| 4 | [Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline.](https://pubmed.ncbi.nlm.nih.gov/43262411/) | PLoS computational biology | Plasmodium | [10.1371/journal.pcbi.1015040](https://doi.org/10.1371/journal.pcbi.1015040) |
 
 ## 2026-12-30
 
@@ -53,17 +55,17 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Beyond Borders: Early Post-Transplant Malaria After Commercial Kidney Transplantation Abroad.](https://pubmed.ncbi.nlm.nih.gov/43251738/) | Transplant infectious disease : an official journal of the Transplantation Society | Plasmodium | [10.1111/tid.70369](https://doi.org/10.1111/tid.70369) |
-| 2 | [Feeding the parasite: nutrient transport in Toxoplasma.](https://pubmed.ncbi.nlm.nih.gov/43251337/) | Trends in parasitology | Toxoplasma | [10.1016/j.pt.2026.11.014](https://doi.org/10.1016/j.pt.2026.11.014) |
-| 3 | [Antiplasmodial activity of hepatitis C virus NS5A inhibitors.](https://pubmed.ncbi.nlm.nih.gov/43251654/) | Emerging microbes & infections | Plasmodium | [10.1080/22221751.2026.2782316](https://doi.org/10.1080/22221751.2026.2782316) |
-| 4 | [Cerebral toxoplasmosis in a patient receiving rituximab and chronic immunosuppressive therapy.](https://pubmed.ncbi.nlm.nih.gov/43251185/) | BMJ case reports | Toxoplasma | [10.1136/bcr-2026-278045](https://doi.org/10.1136/bcr-2026-278045) |
+| 1 | [Feeding the parasite: nutrient transport in Toxoplasma.](https://pubmed.ncbi.nlm.nih.gov/43251337/) | Trends in parasitology | Toxoplasma | [10.1016/j.pt.2026.11.014](https://doi.org/10.1016/j.pt.2026.11.014) |
+| 2 | [Cerebral toxoplasmosis in a patient receiving rituximab and chronic immunosuppressive therapy.](https://pubmed.ncbi.nlm.nih.gov/43251185/) | BMJ case reports | Toxoplasma | [10.1136/bcr-2026-278045](https://doi.org/10.1136/bcr-2026-278045) |
+| 3 | [Beyond Borders: Early Post-Transplant Malaria After Commercial Kidney Transplantation Abroad.](https://pubmed.ncbi.nlm.nih.gov/43251738/) | Transplant infectious disease : an official journal of the Transplantation Society | Plasmodium | [10.1111/tid.70369](https://doi.org/10.1111/tid.70369) |
+| 4 | [Antiplasmodial activity of hepatitis C virus NS5A inhibitors.](https://pubmed.ncbi.nlm.nih.gov/43251654/) | Emerging microbes & infections | Plasmodium | [10.1080/22221751.2026.2782316](https://doi.org/10.1080/22221751.2026.2782316) |
 
 ## 2026-12-26
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [The Portable Microhaplotype Object and Tools.](https://pubmed.ncbi.nlm.nih.gov/43242748/) | Bioinformatics (Oxford, England) | Plasmodium | [10.1093/bioinformatics/btag958](https://doi.org/10.1093/bioinformatics/btag958) |
-| 2 | [The apicoplast phosphate translocator (APT) from Toxoplasma gondii transports the precursors for isoprenoid synthesis (IPP and DMAPP) in vitro indicating a new potential role of this transporter.](https://pubmed.ncbi.nlm.nih.gov/43243194/) | Biochimica et biophysica acta. Biomembranes | Toxoplasma | [10.1016/j.bbamem.2026.184602](https://doi.org/10.1016/j.bbamem.2026.184602) |
+| 1 | [The apicoplast phosphate translocator (APT) from Toxoplasma gondii transports the precursors for isoprenoid synthesis (IPP and DMAPP) in vitro indicating a new potential role of this transporter.](https://pubmed.ncbi.nlm.nih.gov/43243194/) | Biochimica et biophysica acta. Biomembranes | Toxoplasma | [10.1016/j.bbamem.2026.184602](https://doi.org/10.1016/j.bbamem.2026.184602) |
+| 2 | [The Portable Microhaplotype Object and Tools.](https://pubmed.ncbi.nlm.nih.gov/43242748/) | Bioinformatics (Oxford, England) | Plasmodium | [10.1093/bioinformatics/btag958](https://doi.org/10.1093/bioinformatics/btag958) |
 
 ## 2026-12-25
 
@@ -71,11 +73,23 @@
 |---|------|------|------|-----|
 | 1 | [Architecture-Dependent Effects of Terminal Switching of Thiol Anchors and Methylene Blue Reporters in Electrochemical DNA-Based Sensors.](https://pubmed.ncbi.nlm.nih.gov/43050603/) | ACS sensors | Plasmodium | [10.1021/acssensors.6c03138](https://doi.org/10.1021/acssensors.6c03138) |
 
+## 2026-12-19
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Spontaneous splenic rupture in a patient with relapsed Plasmodium vivax malaria: A case report and review of literature.](https://pubmed.ncbi.nlm.nih.gov/43265090/) | IDCases | Plasmodium | [10.1016/j.idcr.2026.e02859](https://doi.org/10.1016/j.idcr.2026.e02859) |
+
 ## 2026-12-17
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
 | 1 | [Dodelate C: A sesquiterpene dimer from Dobinea delavayi disrupts glucose metabolism in artemisinin-resistant Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/43205727/) | Biochemical pharmacology | Plasmodium | [10.1016/j.bcp.2026.118748](https://doi.org/10.1016/j.bcp.2026.118748) |
+
+## 2026-12-16
+
+| # | 标题 | 期刊 | 主题 | DOI |
+|---|------|------|------|-----|
+| 1 | [Chemical-Genetic Screening Identifies Cyclopiazonic Acid-Sensitive Calcium Stores as a Potential Antimalarial Target in Plasmodium falciparum.](https://pubmed.ncbi.nlm.nih.gov/43264790/) | ACS omega | Plasmodium | [10.1021/acsomega.6c09617](https://doi.org/10.1021/acsomega.6c09617) |
 
 ## 2026-12-10
 
@@ -136,19 +150,13 @@
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Type III interferons (lambda) in parasitic infections: Balancing mucosal defense and immune modulation.](https://pubmed.ncbi.nlm.nih.gov/42880679/) | Microbial pathogenesis | Toxoplasma · Plasmodium | [10.1016/j.micpath.2026.108862](https://doi.org/10.1016/j.micpath.2026.108862) |
+| 1 | [Type III interferons (lambda) in parasitic infections: Balancing mucosal defense and immune modulation.](https://pubmed.ncbi.nlm.nih.gov/42880679/) | Microbial pathogenesis | Toxoplasma | [10.1016/j.micpath.2026.108862](https://doi.org/10.1016/j.micpath.2026.108862) |
 
-## 2026-10-01
-
-| # | 标题 | 期刊 | 主题 | DOI |
-|---|------|------|------|-----|
-| 1 | [Reliability of malaria rapid diagnostic tests (RDTs) in imported malaria: implications for diagnostic preparedness in a climate-sensitive mediterranean region.](https://pubmed.ncbi.nlm.nih.gov/42832844/) | Diagnostic microbiology and infectious disease | Plasmodium | [10.1016/j.diagmicrobio.2026.117680](https://doi.org/10.1016/j.diagmicrobio.2026.117680) |
-
-## 2026-09-14
+## 2026-09-03
 
 | # | 标题 | 期刊 | 主题 | DOI |
 |---|------|------|------|-----|
-| 1 | [Decoding Functional Plasticity of γδ T Cells in Mosquito-Borne Diseases.](https://pubmed.ncbi.nlm.nih.gov/42734257/) | Immunological investigations | Plasmodium | [10.1080/08820139.2026.2724898](https://doi.org/10.1080/08820139.2026.2724898) |
+| 1 | [Evidence and Consensus-Based Imaging Guidelines in Ocular Toxoplasmosis: Multimodal Imaging in Uveitis (MUV) Taskforce Report 14.](https://pubmed.ncbi.nlm.nih.gov/42685929/) | Ophthalmology. Retina | Toxoplasma | [10.1016/j.oret.2026.08.026](https://doi.org/10.1016/j.oret.2026.08.026) |
 
 ## 2026-08-27
 
